@@ -1,0 +1,1219 @@
+{
+  "custom_affect_scale": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/q_mood_custom_affect_scale_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "agitated": {
+        "description": "Indicates whether the participant appears agitated (restless, fidgety, pacing, or unable to sit still), typically recorded as present/absent or on the study\u2019s affect severity scale.",
+        "question": {
+          "en": "Agitated (restless, fidgety, pacing, cannot sit still)"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/agitated",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "concentrated": {
+        "description": "Self-rated level of concentration (ability to focus, not distracted or inattentive), recorded on the study's affect scale with higher values indicating greater concentration.",
+        "question": {
+          "en": "Concentrated (not distracted or inattentive)"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/concentrated",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "custom_affect_scale_completed_at": {
+        "description": "Date and time the participant completed the custom affect scale questionnaire, recorded as an ISO 8601 datetime (e.g., 2023-05-12T14:30:00+00:00).",
+        "question": {
+          "en": "Questionnaire Completed At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/custom_affect_scale_completed_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "custom_affect_scale_duration": {
+        "description": "Total time, in seconds, that the participant took to complete the questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/custom_affect_scale_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "custom_affect_scale_language": {
+        "description": "Language in which the custom affect scale was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Custom Affect Scale Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/custom_affect_scale_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "custom_affect_scale_origin": {
+        "description": "Origin of custom affect scale data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Custom Affect Scale Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/custom_affect_scale_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "custom_affect_scale_session_id": {
+        "description": "Unique alphanumeric identifier for the session when the custom affect scale was completed, used to link responses to a specific study visit or recording.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/custom_affect_scale_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "custom_affect_scale_started_at": {
+        "description": "Date and time when the custom affect scale questionnaire was started, recorded as an ISO 8601 date-time (YYYY-MM-DDThh:mm:ss, with time zone if available).",
+        "question": {
+          "en": "Questionnaire Started At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/custom_affect_scale_started_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "custom_affect_scale_via": {
+        "description": "Whether the custom affect scale was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "Custom Affect Scale via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/custom_affect_scale_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "desire_to_escape": {
+        "description": "Self-reported intensity of the desire to escape your thoughts and/or feelings, recorded as a numeric or Likert-style rating.",
+        "question": {
+          "en": "Desire to escape (your thoughts and/or feelings)"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/desire_to_escape",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "energetic": {
+        "description": "Self-reported level of feeling energetic at the time of assessment, recorded on a numeric/Likert scale with higher values indicating greater energy.",
+        "question": {
+          "en": "Energetic"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/energetic",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "irritated": {
+        "description": "Self-reported current level of irritation or anger directed at something or someone, recorded as an intensity on the study's affect scale (higher values indicate greater irritation/anger).",
+        "question": {
+          "en": "Irritated or angry (towards something or someone)"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/irritated",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "joyful": {
+        "description": "Self-reported level of feeling joyful at the time of assessment, recorded on the study's affect scale with higher values indicating greater joy.",
+        "question": {
+          "en": "Joyful"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/joyful",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "lack_of_pleasure": {
+        "description": "Participant's self-reported degree of lack of pleasure in activities they typically enjoy, recorded as a numeric (Likert-type) rating on the study's affect scale.",
+        "question": {
+          "en": "Lack of pleasure (in things you tend to enjoy)"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/lack_of_pleasure",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "lonely": {
+        "description": "Self-reported level of feeling lonely or socially isolated, recorded on an ordinal scale (ordered categories such as \"never\" to \"always\").",
+        "question": {
+          "en": "Lonely or isolated"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/lonely",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "motivated": {
+        "description": "Participant\u2019s current level of motivation or interest, recorded as a numeric score on the study\u2019s custom affect scale (higher scores indicate greater motivation).",
+        "question": {
+          "en": "Motivated or interested"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/motivated",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "relaxed": {
+        "description": "Self-reported degree to which the participant felt relaxed or calm at the time of assessment, typically recorded as a numeric or Likert rating with higher values indicating greater relaxation.",
+        "question": {
+          "en": "Relaxed or calm"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/relaxed",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "sad_or_down": {
+        "description": "Participant-reported experience of feeling \"sad or down,\" indicating presence and/or severity and typically recorded as a categorical or numeric rating (for example, yes/no or a 0\u20134 Likert scale).",
+        "question": {
+          "en": "Sad or down"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/sad_or_down",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "tired": {
+        "description": "Self-reported level of tiredness or fatigue recorded on the study's affect scale (e.g., numeric or Likert rating), with higher values indicating greater fatigue.",
+        "question": {
+          "en": "Tired or fatigued"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/tired",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "worried": {
+        "description": "Self-reported level of feeling worried or anxious at the time of assessment, recorded on a Likert-type scale (e.g., none/minimal to extreme/severe).",
+        "question": {
+          "en": "Worried or anxious"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "5"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "6"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "7"
+            },
+            "value": 7
+          },
+          {
+            "name": {
+              "en": "8"
+            },
+            "value": 8
+          },
+          {
+            "name": {
+              "en": "9"
+            },
+            "value": 9
+          },
+          {
+            "name": {
+              "en": "10"
+            },
+            "value": 10
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_custom_affect_scale/items/worried",
+        "valueType": [
+          "xsd:integer"
+        ]
+      }
+    }
+  }
+}

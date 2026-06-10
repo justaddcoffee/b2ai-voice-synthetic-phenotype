@@ -1,0 +1,1488 @@
+{
+  "muscle_tension_dysphonia": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/d_voice_muscle_tension_dysphonia_mtd_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_mtd_degree_b_1": {
+        "description": "Clinician-rated degree of breathiness in the participant\u2019s voice, recorded on an ordinal scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_b_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_mtd_degree_b_2": {
+        "description": "Perceptual degree of breathiness in the participant\u2019s voice, typically rated as none, mild, moderate, or severe.",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_b_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_comments": {
+        "description": "Free-text comments describing the participant\u2019s vocal resonance characteristics observed during the assessment (e.g., hypernasal, hyponasal, nasal emission, oral/mixed resonance).",
+        "question": {
+          "en": "Comments about resonance"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Normal"
+            },
+            "value": "normal"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_comments",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_comments_other": {
+        "description": "Free-text field to specify additional or alternative comments about the degree/severity of muscle tension dysphonia when \"Other\" is selected.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_comments_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_comments_other_2": {
+        "description": "Open-text field for noting any additional voice features observed with muscle tension dysphonia (e.g., diplophonia, vocal fry, falsetto, asthenia, aphonia, pitch instability, tremor, wet/gurgly quality).",
+        "question": {
+          "en": "Additional Features\n(for example, diplophonia, fry, falsetto, asthenia, aphonia, pitch instability, tremor, wet/gurgly, or other relevant terms):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_comments_other_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_l_1": {
+        "description": "Observer-rated loudness of the participant\u2019s voice during the exam, recorded as an ordinal/category rating (e.g., normal, decreased/hypophonic, or increased/hyperphonic).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_l_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_mtd_degree_l_2": {
+        "description": "Degree of pitch impairment associated with muscle tension dysphonia, recorded as an ordinal severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_l_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_legend": {
+        "description": "Legend for muscle tension dysphonia degree codes: C = Consistent, I = Intermittent, MI = Mildly Deviant, MO = Moderately Deviant, SE = Severely Deviant.",
+        "question": {
+          "en": "Legend:\u00a0C- Sonsistent I = IntermittentMI = Mildly DeviantMO = Moderately DeviantSE = Severely Deviant"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_legend",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_os_1": {
+        "description": "Clinician-rated overall severity of muscle tension dysphonia, recorded as a categorical severity level (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_os_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_mtd_degree_os_2": {
+        "description": "Clinician-rated overall severity of muscle tension dysphonia, recorded as a categorical severity level (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_os_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_p_1": {
+        "description": "Degree to which pitch is affected by muscle tension dysphonia, recorded categorically (e.g., none, mild, moderate, or severe).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_p_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_mtd_degree_p_2": {
+        "description": "Perceptual severity of pitch abnormality as assessed for muscle-tension dysphonia, recorded using the study\u2019s severity categories (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_p_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_r_1": {
+        "description": "Clinician-rated degree of vocal roughness, indicating how hoarse or gritty the voice sounds, recorded as an ordinal severity (e.g., none / mild / moderate / severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_r_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_mtd_degree_r_2": {
+        "description": "Perceptual rating of the severity of voice roughness, recorded as a categorical severity score (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_r_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_s_1": {
+        "description": "Degree of vocal strain associated with muscle tension dysphonia, recorded as an ordinal severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_s_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_mtd_degree_s_2": {
+        "description": "Perceptual degree of vocal strain observed during speech associated with muscle tension dysphonia, recorded as a severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_s_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_degree_text": {
+        "description": "Degree of dysphonia rated using the Consensus Auditory-Perceptual Evaluation of Voice (CAPE-V) visual-analog scale, recorded 0\u2013100 mm with higher values indicating greater severity.",
+        "question": {
+          "en": "Degree of dysphoniaCAPE-V scale"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_degree_text",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_ds": {
+        "description": "Whether the participant has a clinical diagnosis of muscle tension dysphonia (MTD), recorded with key responses such as \"Yes\" or \"No.\"",
+        "question": null,
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Primary MTD - neck muscles are tense with no abnormality in the larynx"
+            },
+            "value": "primaryMTD"
+          },
+          {
+            "name": {
+              "en": "Secondary MTD - abnormality in larynx causes the patient to overuse other muscles involved in voice production"
+            },
+            "value": "secondaryMTD"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_ds",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_etiology": {
+        "description": "Indicates the etiology of muscle tension dysphonia (select all that apply), such as primary/idiopathic, secondary to reflux, phonotrauma/voice misuse, neurologic disorders, psychological/stress-related, or iatrogenic causes.",
+        "question": {
+          "en": "What is the etiology? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Psychological and/or personality factors"
+            },
+            "value": "psychological_personality_factors"
+          },
+          {
+            "name": {
+              "en": "Environmental irritants"
+            },
+            "value": "environmental_irritants"
+          },
+          {
+            "name": {
+              "en": "Vocal misuse and abuse"
+            },
+            "value": "vocal_misuse_abuse"
+          },
+          {
+            "name": {
+              "en": "Compensation for underlying disease"
+            },
+            "value": "compensation_underlying_disease"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_etiology",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_etiology_other": {
+        "description": "Free-text field to specify any other etiological cause of muscle tension dysphonia (MTD) not covered by the predefined response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_etiology_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_gold_standard_diagnosis": {
+        "description": "Indicates whether the participant has a diagnosis of Muscle Tension Dysphonia (MTD); responses: \"yes\" or \"no\".",
+        "question": {
+          "en": "Does the participant have Muscle Tension Dysphonia (MTD)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_assessments": {
+        "description": "Indicates which assessments related to muscle tension dysphonia (MTD) or glottal source disorder (GSD) the participant received (select all that apply), for example perceptual voice evaluation, laryngeal imaging, acoustic analysis, or aerodynamic testing.",
+        "question": {
+          "en": "Did the participant have any of the following assessments? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Detailed case history"
+            },
+            "value": "detailed_case_history"
+          },
+          {
+            "name": {
+              "en": "Aural-perceptual evaluation"
+            },
+            "value": "aural_perceptual_evaluation"
+          },
+          {
+            "name": {
+              "en": "Flexible/Rigid laryngoscopy"
+            },
+            "value": "flexible_rigid_laryngoscopy"
+          },
+          {
+            "name": {
+              "en": "Voice/speech evaluation"
+            },
+            "value": "voice_speech_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_assessments",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_evaluations_2": {
+        "description": "Which methods were used to confirm the diagnosis (select all that apply), e.g., clinician examination, laryngoscopy or imaging, perceptual voice evaluation, acoustic analysis, and/or patient history/self\u2011report.",
+        "question": {
+          "en": "How was this confirmed? Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngoscopy/Stroboscopy"
+            },
+            "value": "laryngoscopy_stroboscopy"
+          },
+          {
+            "name": {
+              "en": "Voice Evaluation"
+            },
+            "value": "voice_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_evaluations_2",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_treatment": {
+        "description": "Whether the participant has undergone treatment for muscle tension dysphonia (Yes/No).",
+        "question": {
+          "en": "Has the participant undergone any treatment for this condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_treatment_other": {
+        "description": "Free-text description of any additional or other treatment(s) received for muscle tension dysphonia that were not captured by the predefined response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mtd_treatment_select": {
+        "description": "Indicates which treatments the participant has received for muscle tension dysphonia (select all that apply), e.g., voice therapy/exercises, injection treatments such as botulinum toxin, surgery, medications, or none.",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal hygiene and patient education"
+            },
+            "value": "vocal_hygiene_and_patient_education"
+          },
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Circumlaryngeal manual therapy"
+            },
+            "value": "circumlaryngeal_manual_therapy"
+          },
+          {
+            "name": {
+              "en": "Surgery for secondary organic lesions"
+            },
+            "value": "surgery_for_secondary_organic_lesions"
+          },
+          {
+            "name": {
+              "en": "Other medical treatment"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_etiology___compensation_underlying_disease": {
+        "description": "Indicates whether \"Compensation for underlying disease\" was selected as an etiology for muscle tension dysphonia (checked = present, unchecked = absent).",
+        "question": {
+          "en": "What is the etiology? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Psychological and/or personality factors"
+            },
+            "value": "psychological_personality_factors"
+          },
+          {
+            "name": {
+              "en": "Environmental irritants"
+            },
+            "value": "environmental_irritants"
+          },
+          {
+            "name": {
+              "en": "Vocal misuse and abuse"
+            },
+            "value": "vocal_misuse_abuse"
+          },
+          {
+            "name": {
+              "en": "Compensation for underlying disease"
+            },
+            "value": "compensation_underlying_disease"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_etiology",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_etiology___environmental_irritants": {
+        "description": "Indicates whether the participant selected \"Environmental irritants\" as a contributing cause of their muscle tension dysphonia (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "What is the etiology? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Psychological and/or personality factors"
+            },
+            "value": "psychological_personality_factors"
+          },
+          {
+            "name": {
+              "en": "Environmental irritants"
+            },
+            "value": "environmental_irritants"
+          },
+          {
+            "name": {
+              "en": "Vocal misuse and abuse"
+            },
+            "value": "vocal_misuse_abuse"
+          },
+          {
+            "name": {
+              "en": "Compensation for underlying disease"
+            },
+            "value": "compensation_underlying_disease"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_etiology",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_etiology___other": {
+        "description": "Indicates whether the participant selected \"Other\" as the etiology for muscle tension dysphonia (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "What is the etiology? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Psychological and/or personality factors"
+            },
+            "value": "psychological_personality_factors"
+          },
+          {
+            "name": {
+              "en": "Environmental irritants"
+            },
+            "value": "environmental_irritants"
+          },
+          {
+            "name": {
+              "en": "Vocal misuse and abuse"
+            },
+            "value": "vocal_misuse_abuse"
+          },
+          {
+            "name": {
+              "en": "Compensation for underlying disease"
+            },
+            "value": "compensation_underlying_disease"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_etiology",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_etiology___psychological_personality_factors": {
+        "description": "Indicates whether the participant\u2019s muscle tension dysphonia was attributed to psychological and/or personality factors (selected = yes, not selected = no).",
+        "question": {
+          "en": "What is the etiology? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Psychological and/or personality factors"
+            },
+            "value": "psychological_personality_factors"
+          },
+          {
+            "name": {
+              "en": "Environmental irritants"
+            },
+            "value": "environmental_irritants"
+          },
+          {
+            "name": {
+              "en": "Vocal misuse and abuse"
+            },
+            "value": "vocal_misuse_abuse"
+          },
+          {
+            "name": {
+              "en": "Compensation for underlying disease"
+            },
+            "value": "compensation_underlying_disease"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_etiology",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_etiology___vocal_misuse_abuse": {
+        "description": "Binary indicator (selected/not selected) denoting whether \"Vocal misuse and abuse\" was identified as an etiology for muscle tension dysphonia.",
+        "question": {
+          "en": "What is the etiology? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Psychological and/or personality factors"
+            },
+            "value": "psychological_personality_factors"
+          },
+          {
+            "name": {
+              "en": "Environmental irritants"
+            },
+            "value": "environmental_irritants"
+          },
+          {
+            "name": {
+              "en": "Vocal misuse and abuse"
+            },
+            "value": "vocal_misuse_abuse"
+          },
+          {
+            "name": {
+              "en": "Compensation for underlying disease"
+            },
+            "value": "compensation_underlying_disease"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_etiology",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_assessments___aural_perceptual_evaluation": {
+        "description": "Indicates whether the participant underwent an aural\u2011perceptual evaluation as one of the selected assessments (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Did the participant have any of the following assessments? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Detailed case history"
+            },
+            "value": "detailed_case_history"
+          },
+          {
+            "name": {
+              "en": "Aural-perceptual evaluation"
+            },
+            "value": "aural_perceptual_evaluation"
+          },
+          {
+            "name": {
+              "en": "Flexible/Rigid laryngoscopy"
+            },
+            "value": "flexible_rigid_laryngoscopy"
+          },
+          {
+            "name": {
+              "en": "Voice/speech evaluation"
+            },
+            "value": "voice_speech_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_assessments",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_assessments___detailed_case_history": {
+        "description": "Indicates whether the participant received a \"Detailed case history\" assessment as part of their evaluations (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Did the participant have any of the following assessments? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Detailed case history"
+            },
+            "value": "detailed_case_history"
+          },
+          {
+            "name": {
+              "en": "Aural-perceptual evaluation"
+            },
+            "value": "aural_perceptual_evaluation"
+          },
+          {
+            "name": {
+              "en": "Flexible/Rigid laryngoscopy"
+            },
+            "value": "flexible_rigid_laryngoscopy"
+          },
+          {
+            "name": {
+              "en": "Voice/speech evaluation"
+            },
+            "value": "voice_speech_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_assessments",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_assessments___flexible_rigid_laryngoscopy": {
+        "description": "Indicates whether the participant underwent a flexible or rigid laryngoscopy assessment (value true/checked = yes, false/unchecked = no).",
+        "question": {
+          "en": "Did the participant have any of the following assessments? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Detailed case history"
+            },
+            "value": "detailed_case_history"
+          },
+          {
+            "name": {
+              "en": "Aural-perceptual evaluation"
+            },
+            "value": "aural_perceptual_evaluation"
+          },
+          {
+            "name": {
+              "en": "Flexible/Rigid laryngoscopy"
+            },
+            "value": "flexible_rigid_laryngoscopy"
+          },
+          {
+            "name": {
+              "en": "Voice/speech evaluation"
+            },
+            "value": "voice_speech_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_assessments",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_assessments___voice_speech_evaluation": {
+        "description": "Indicates whether the participant underwent a voice/speech evaluation as one of the assessments (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Did the participant have any of the following assessments? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Detailed case history"
+            },
+            "value": "detailed_case_history"
+          },
+          {
+            "name": {
+              "en": "Aural-perceptual evaluation"
+            },
+            "value": "aural_perceptual_evaluation"
+          },
+          {
+            "name": {
+              "en": "Flexible/Rigid laryngoscopy"
+            },
+            "value": "flexible_rigid_laryngoscopy"
+          },
+          {
+            "name": {
+              "en": "Voice/speech evaluation"
+            },
+            "value": "voice_speech_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_assessments",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_evaluations_2___laryngoscopy_stroboscopy": {
+        "description": "Indicates whether laryngoscopy or stroboscopy was selected as a method used to confirm the diagnosis (recorded as selected = present or not selected = absent).",
+        "question": {
+          "en": "How was this confirmed? Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngoscopy/Stroboscopy"
+            },
+            "value": "laryngoscopy_stroboscopy"
+          },
+          {
+            "name": {
+              "en": "Voice Evaluation"
+            },
+            "value": "voice_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_evaluations_2",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_evaluations_2___voice_evaluation": {
+        "description": "Indicates whether a clinical voice evaluation (for example, a perceptual or acoustic assessment by a clinician) was used to confirm the diagnosis; the field is selected if a voice evaluation was performed.",
+        "question": {
+          "en": "How was this confirmed? Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngoscopy/Stroboscopy"
+            },
+            "value": "laryngoscopy_stroboscopy"
+          },
+          {
+            "name": {
+              "en": "Voice Evaluation"
+            },
+            "value": "voice_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_evaluations_2",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_evaluations___laryngologist": {
+        "description": "Indicates whether a laryngologist was selected as one of the clinicians who determined the diagnosis (yes if selected, no if not); this checkbox option is deprecated.",
+        "question": {
+          "en": "[DEPRECATED]\nDetermined by (Select all that apply):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngologist"
+            },
+            "value": "laryngologist"
+          },
+          {
+            "name": {
+              "en": "Speech-Language Pathology"
+            },
+            "value": "speech_language_pathology"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_evaluations",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_gold_standard_diagnosis_evaluations___speech_language_pathology": {
+        "description": "Indicates whether \"Speech\u2011Language Pathology\" was selected as a source that determined the diagnosis (true if chosen, false if not).",
+        "question": {
+          "en": "[DEPRECATED]\nDetermined by (Select all that apply):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngologist"
+            },
+            "value": "laryngologist"
+          },
+          {
+            "name": {
+              "en": "Speech-Language Pathology"
+            },
+            "value": "speech_language_pathology"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_gsd_evaluations",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_treatment_select___circumlaryngeal_manual_therapy": {
+        "description": "Indicates whether the participant selected \"Circumlaryngeal manual therapy\" as a treatment for muscle tension dysphonia (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal hygiene and patient education"
+            },
+            "value": "vocal_hygiene_and_patient_education"
+          },
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Circumlaryngeal manual therapy"
+            },
+            "value": "circumlaryngeal_manual_therapy"
+          },
+          {
+            "name": {
+              "en": "Surgery for secondary organic lesions"
+            },
+            "value": "surgery_for_secondary_organic_lesions"
+          },
+          {
+            "name": {
+              "en": "Other medical treatment"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_treatment_select___other": {
+        "description": "Indicates whether the participant checked \"Other medical treatment\" (yes/no) to report a medical treatment for muscle tension dysphonia that was not listed among the provided options.",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal hygiene and patient education"
+            },
+            "value": "vocal_hygiene_and_patient_education"
+          },
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Circumlaryngeal manual therapy"
+            },
+            "value": "circumlaryngeal_manual_therapy"
+          },
+          {
+            "name": {
+              "en": "Surgery for secondary organic lesions"
+            },
+            "value": "surgery_for_secondary_organic_lesions"
+          },
+          {
+            "name": {
+              "en": "Other medical treatment"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_treatment_select___surgery_for_secondary_organic_lesions": {
+        "description": "Indicates whether the participant reported receiving surgery for secondary organic lesions as a treatment for muscle tension dysphonia (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal hygiene and patient education"
+            },
+            "value": "vocal_hygiene_and_patient_education"
+          },
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Circumlaryngeal manual therapy"
+            },
+            "value": "circumlaryngeal_manual_therapy"
+          },
+          {
+            "name": {
+              "en": "Surgery for secondary organic lesions"
+            },
+            "value": "surgery_for_secondary_organic_lesions"
+          },
+          {
+            "name": {
+              "en": "Other medical treatment"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_treatment_select___vocal_hygiene_and_patient_education": {
+        "description": "Indicates whether the participant selected \"Vocal hygiene and patient education\" as a treatment for muscle tension dysphonia (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal hygiene and patient education"
+            },
+            "value": "vocal_hygiene_and_patient_education"
+          },
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Circumlaryngeal manual therapy"
+            },
+            "value": "circumlaryngeal_manual_therapy"
+          },
+          {
+            "name": {
+              "en": "Surgery for secondary organic lesions"
+            },
+            "value": "surgery_for_secondary_organic_lesions"
+          },
+          {
+            "name": {
+              "en": "Other medical treatment"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_mtd_treatment_select___voice_or_speech_therapy": {
+        "description": "Indicates whether the participant reported receiving voice/speech therapy as a treatment for muscle tension dysphonia (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal hygiene and patient education"
+            },
+            "value": "vocal_hygiene_and_patient_education"
+          },
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Circumlaryngeal manual therapy"
+            },
+            "value": "circumlaryngeal_manual_therapy"
+          },
+          {
+            "name": {
+              "en": "Surgery for secondary organic lesions"
+            },
+            "value": "surgery_for_secondary_organic_lesions"
+          },
+          {
+            "name": {
+              "en": "Other medical treatment"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_muscle_tension_dysphonia_mtd/items/diagnosis_mtd_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      }
+    }
+  }
+}

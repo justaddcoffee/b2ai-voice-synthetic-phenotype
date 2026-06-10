@@ -1,0 +1,1219 @@
+{
+  "precancerous_lesions": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/d_voice_precancerous_lesions_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_pl_degree_b_1": {
+        "description": "Degree of breathiness in the participant\u2019s voice, recorded as an ordinal severity rating (for example: none, mild, moderate, severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_b_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_pl_degree_b_2": {
+        "description": "Degree of breathiness in the participant\u2019s voice, recorded as an ordinal severity rating (e.g., none, mild, moderate, severe) indicating the amount of audible airflow or huskiness.",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_b_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_comments": {
+        "description": "Free-text comments describing resonance, allowing clinicians to record any observations or clarifications about resonance characteristics (for example quality, location, or severity).",
+        "question": {
+          "en": "Comments about resonance"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Normal"
+            },
+            "value": "normal"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_comments",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_comments_other": {
+        "description": "Free-text field to specify other comments or details about the degree/severity of the precancerous lesion when not covered by the predefined response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_comments_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_comments_other_2": {
+        "description": "Free-text field for listing any additional observed voice features or qualities (e.g., diplophonia, fry, falsetto, asthenia, aphonia, pitch instability, tremor, wet/gurgly) or other relevant terms.",
+        "question": {
+          "en": "Additional Features\n(for example, diplophonia, fry, falsetto, asthenia, aphonia, pitch instability, tremor, wet/gurgly, or other relevant terms):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_comments_other_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_l_1": {
+        "description": "Perceptual rating of voice loudness, recorded as a categorical assessment such as normal, decreased (soft), or increased (loud).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_l_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_pl_degree_l_2": {
+        "description": "Perceptual assessment of the subject's voice loudness, typically recorded as decreased, normal, or increased (or as a numeric rating on the study's scale when applicable).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_l_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_l_nature": {
+        "description": "Specifies the nature of the loudness abnormality, with typical response options such as decreased (hypophonia), increased (hyperphonia), intermittent, or variable loudness.",
+        "question": {
+          "en": "Loudness\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_l_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_legend": {
+        "description": "Legend mapping abbreviated codes for lesion degree: C = Consistent, I = Intermittent, MI = Mildly Deviant, MO = Moderately Deviant, SE = Severely Deviant.",
+        "question": {
+          "en": "Legend:C- Sonsistent I = IntermittentMI = Mildly DeviantMO = Moderately DeviantSE = Severely Deviant"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_legend",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_os_1": {
+        "description": "Overall severity of the precancerous lesion, recorded as a categorical rating (for example: none, mild, moderate, or severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_os_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_pl_degree_os_2": {
+        "description": "Overall clinical severity of the precancerous lesion at the assessed site, recorded categorically (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_os_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_p_1": {
+        "description": "Average vocal pitch (fundamental frequency) measured from the recording, reported in Hertz (Hz).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_p_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_pl_degree_p_2": {
+        "description": "Estimated average vocal pitch (fundamental frequency) of the participant's voice, reported in Hertz (Hz).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_p_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_p_nature": {
+        "description": "Describes the nature of any pitch abnormality in the participant\u2019s voice, recorded categorically (for example: high, low, monotone, or variable).",
+        "question": {
+          "en": "Pitch\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_p_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_r_1": {
+        "description": "Indicates the presence and severity of roughness, recorded as an ordinal rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_r_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_pl_degree_r_2": {
+        "description": "Clinician-rated degree of surface roughness of the precancerous lesion, recorded as a categorical rating (e.g., none, mild, moderate, or severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_r_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_s_1": {
+        "description": "Strain of the specimen or organism associated with the precancerous lesion, recorded as a free-text string (e.g., HPV16, E. coli O157:H7, or a laboratory mouse strain).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_s_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_pl_degree_s_2": {
+        "description": "Biological strain associated with the precancerous lesion (for example, viral strains such as HPV16 or HPV18), recorded as the strain name.",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_s_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_degree_text": {
+        "description": "Clinician-rated degree of dysphonia recorded as a numeric slider value from 0\u2013100, with an accompanying C/I classification and optional free-text entries for the nature of the dysphonia, additional features, and resonance (noted as \"normal\" or \"Other\" with free-text if Other).",
+        "question": {
+          "en": "Degree of dysphonia\n\nClinician places slider between 0 and 100; indicates C or I. \"Indicate the nature..\" and Additional features responses are free text. Comments about resonance: Indicate normal or Other, if other then free text"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_degree_text",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds_e": {
+        "description": "Indicates whether the participant has a clinical diagnosis of erythroplakia (a red, potentially precancerous lesion of the oral mucosa), recorded as Yes or No.",
+        "question": {
+          "en": "Erythroplakia"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "With dysplasia"
+            },
+            "value": "withDysplasia"
+          },
+          {
+            "name": {
+              "en": "Without dysplasia"
+            },
+            "value": "withoutDysplasia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_e",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds_e_wd_g": {
+        "description": "Indicates whether the participant has a diagnosis of erythroplakia with dysplasia (recorded as yes/no or present/absent).",
+        "question": {
+          "en": "Erythroplakia with dysplasia"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Low grade"
+            },
+            "value": "lowGrade"
+          },
+          {
+            "name": {
+              "en": "Moderate grade"
+            },
+            "value": "moderateGrade"
+          },
+          {
+            "name": {
+              "en": "High grade"
+            },
+            "value": "highGrade"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_e_wd_g",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds_k": {
+        "description": "Indicates whether the participant has a clinical diagnosis of keratosis (e.g., actinic or seborrheic), typically recorded as present/absent.",
+        "question": {
+          "en": "Keratosis"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "With dysplasia"
+            },
+            "value": "withDysplasia"
+          },
+          {
+            "name": {
+              "en": "Without dysplasia"
+            },
+            "value": "withoutDysplasia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_k",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds_k_wd_g": {
+        "description": "Indicates whether the participant had keratosis with dysplasia, a precancerous lesion, recorded as present or absent (yes/no).",
+        "question": {
+          "en": "Keratosis with dysplasia"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Low grade"
+            },
+            "value": "lowGrade"
+          },
+          {
+            "name": {
+              "en": "Moderate grade"
+            },
+            "value": "moderateGrade"
+          },
+          {
+            "name": {
+              "en": "High grade"
+            },
+            "value": "highGrade"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_k_wd_g",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds_l": {
+        "description": "Indicates whether leukoplakia \u2014 a white, potentially precancerous patch on the oral mucosa \u2014 is present on the left side of the mouth (e.g., recorded as present/absent/unknown).",
+        "question": {
+          "en": "Leukoplakia"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "With dysplasia"
+            },
+            "value": "withDysplasia"
+          },
+          {
+            "name": {
+              "en": "Without dysplasia"
+            },
+            "value": "withoutDysplasia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_l",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds_l_wd_g": {
+        "description": "Indicates whether the participant has been diagnosed with leukoplakia with epithelial dysplasia (a precancerous oral white patch), recorded as present/absent (yes/no).",
+        "question": {
+          "en": "Leukoplakia with dysplasia"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Low grade"
+            },
+            "value": "lowGrade"
+          },
+          {
+            "name": {
+              "en": "Moderate grade"
+            },
+            "value": "moderateGrade"
+          },
+          {
+            "name": {
+              "en": "High grade"
+            },
+            "value": "highGrade"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_l_wd_g",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds_other": {
+        "description": "Free-text field to specify any other precancerous lesion diagnosis not listed in the predefined choices (enter the diagnosis name or brief description).",
+        "question": {
+          "en": "Other, please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_etiology_other": {
+        "description": "Free-text entry listing any other irritants reported as contributing to the participant\u2019s precancerous lesion(s) (i.e., causes not covered by the predefined options).",
+        "question": {
+          "en": "Other irritants"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_etiology_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_gold_standard_diagnosis": {
+        "description": "Indicates whether the participant has a precancerous vocal fold lesion (Yes/No).",
+        "question": {
+          "en": "Does the participant have a precancerous vocal fold lesion?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_gold_standard_diagnosis_confirmation_method": {
+        "description": "Method(s) used to confirm the precancerous lesion diagnosis, allowing one or more selections (e.g., biopsy/histopathology, cytology, clinical examination, imaging, or laboratory/HPV testing).",
+        "question": {
+          "en": "How was this confirmed? Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngoscopy/Stroboscopy"
+            },
+            "value": "laryngoscopy_stroboscopy"
+          },
+          {
+            "name": {
+              "en": "Biopsy/Pathology Report"
+            },
+            "value": "biopsy_pathology"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment": {
+        "description": "Indicates whether the participant has undergone any treatment for this precancerous lesion (recorded as Yes/No).",
+        "question": {
+          "en": "Has the participant undergone any treatment for this condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_treatment_other": {
+        "description": "Free-text entry to describe any other treatment(s) received for precancerous lesions that are not listed among the predefined options.",
+        "question": {
+          "en": "Other, please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_pl_ds___erythroplakia": {
+        "description": "Indicates whether the participant selected erythroplakia as a diagnosis in the multi-select question (checked = yes, unchecked = no).",
+        "question": {
+          "en": "What is the diagnosis?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Erythroplakia"
+            },
+            "value": "erythroplakia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds___keratosis": {
+        "description": "Indicates whether keratosis (a precancerous skin lesion) was reported as a diagnosis for the participant; recorded as a checkbox (selected = yes, not selected = no).",
+        "question": {
+          "en": "What is the diagnosis?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Keratosis"
+            },
+            "value": "keratosis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds___leukoplakia": {
+        "description": "Checkbox indicating whether leukoplakia was selected as one of the participant's diagnoses (checked = leukoplakia selected/present; unchecked = not selected).",
+        "question": {
+          "en": "What is the diagnosis?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Leukoplakia"
+            },
+            "value": "leukoplakia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds___other": {
+        "description": "Boolean (checked/unchecked) indicating the participant selected \"Other\" to report a precancerous lesion diagnosis that was not listed among the provided options.",
+        "question": {
+          "en": "What is the diagnosis?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds_ll___both_vocal_folds": {
+        "description": "Checkbox indicating whether the participant reported lesion(s) on both vocal folds (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Location of lesion(s)\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Both vocal folds"
+            },
+            "value": "both_vocal_folds"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_ll",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds_ll___left_vocal_fold": {
+        "description": "Indicates whether the participant selected \"Left vocal fold\" as a reported location of precancerous lesion(s) (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Location of lesion(s)\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Left vocal fold"
+            },
+            "value": "left_vocal_fold"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_ll",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds_ll___right_vocal_fold": {
+        "description": "Indicates whether one or more precancerous lesions were located on the participant\u2019s right vocal fold (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Location of lesion(s)\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Right vocal fold"
+            },
+            "value": "right_vocal_fold"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_ll",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds_ll___subglottal_areas": {
+        "description": "Indicates whether the participant reported lesion(s) located in the subglottal areas (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Location of lesion(s)\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Subglottal areas"
+            },
+            "value": "subglottal_areas"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_ll",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_ds_ll___ventricular_folds": {
+        "description": "Indicates whether the participant reported the lesion location as the ventricular folds (right or left); recorded as a checkbox (selected = yes, unselected = no).",
+        "question": {
+          "en": "Location of lesion(s)\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Ventricular folds (right or left)"
+            },
+            "value": "ventricular_folds"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_ds_ll",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_etiology___laryngopharyngeal_reflux": {
+        "description": "Indicates whether the participant reported laryngopharyngeal reflux as a risk factor for precancerous lesions (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does the participant have the following risk factors?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngopharyngeal reflux"
+            },
+            "value": "laryngopharyngeal_reflux"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_etiology___other_irritants": {
+        "description": "Indicates whether the participant selected \"Other irritants\" as a risk factor for precancerous lesions (checkbox; checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does the participant have the following risk factors?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other irritants"
+            },
+            "value": "other_irritants"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_etiology___past_or_present_smoking": {
+        "description": "Indicates whether the participant reported past or current smoking as a risk factor for the precancerous lesion (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does the participant have the following risk factors?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Past or present smoking"
+            },
+            "value": "past_or_present_smoking"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_gold_standard_diagnosis_confirmation_method___biopsy_pathology": {
+        "description": "Indicates whether a biopsy or pathology report was selected as a method used to confirm the participant's diagnosis (binary: selected / not selected).",
+        "question": {
+          "en": "How was this confirmed? Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngoscopy/Stroboscopy"
+            },
+            "value": "laryngoscopy_stroboscopy"
+          },
+          {
+            "name": {
+              "en": "Biopsy/Pathology Report"
+            },
+            "value": "biopsy_pathology"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_pl_gold_standard_diagnosis_confirmation_method___laryngoscopy_stroboscopy": {
+        "description": "Binary flag indicating whether the diagnosis was confirmed by laryngoscopy or stroboscopy (checked = yes, unchecked = no).",
+        "question": {
+          "en": "How was this confirmed? Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngoscopy/Stroboscopy"
+            },
+            "value": "laryngoscopy_stroboscopy"
+          },
+          {
+            "name": {
+              "en": "Biopsy/Pathology Report"
+            },
+            "value": "biopsy_pathology"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment_select___laser_ablation": {
+        "description": "Indicates whether the participant received laser ablation as a treatment (response: selected = yes, not selected = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laser ablation"
+            },
+            "value": "laser_ablation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment_select___laser_resection": {
+        "description": "Indicates whether the participant underwent laser resection (i.e., removal of tissue using a laser), with the box checked = yes and unchecked = no.",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laser resection"
+            },
+            "value": "laser_resection"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment_select___microlaryngeal_surgery_without_laser": {
+        "description": "Indicates whether the participant underwent microlaryngeal surgery without use of a laser (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Microlaryngeal surgery without laser"
+            },
+            "value": "microlaryngeal_surgery_without_laser"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment_select___other": {
+        "description": "Checkbox indicating whether the participant selected \"Other\" as a treatment option for the question \"What treatments did the participant undergo?\" (checked = yes, unchecked = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment_select___radiotherapy_persistent_or_recurrent_lesions": {
+        "description": "Indicates whether the participant reported receiving radiotherapy specifically for persistent or recurrent precancerous lesions (yes = selected, no = not selected).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Radiotherapy for persistent or recurrent lesions"
+            },
+            "value": "radiotherapy_persistent_or_recurrent_lesions"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment_select___surveillance_only": {
+        "description": "Indicates whether the participant selected \"Surveillance only (previous diagnosis)\", meaning they were managed with monitoring rather than receiving active treatment (checkbox = selected/true or not selected/false).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Surveillance only (previous diagnosis)"
+            },
+            "value": "surveillance_only"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_pl_treatment_select___voice_or_speech_therapy": {
+        "description": "Indicates whether the participant underwent voice or speech therapy as a treatment (checkbox: selected = yes, unselected = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_precancerous_lesions/items/diagnosis_pl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

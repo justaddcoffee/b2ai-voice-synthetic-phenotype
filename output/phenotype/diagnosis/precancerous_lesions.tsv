@@ -1,0 +1,237 @@
+participant_id	session_id	diagnosis_pl_degree_b_1	diagnosis_pl_degree_b_2	diagnosis_pl_degree_comments	diagnosis_pl_degree_comments_other	diagnosis_pl_degree_comments_other_2	diagnosis_pl_degree_l_1	diagnosis_pl_degree_l_2	diagnosis_pl_degree_l_nature	diagnosis_pl_degree_legend	diagnosis_pl_degree_os_1	diagnosis_pl_degree_os_2	diagnosis_pl_degree_p_1	diagnosis_pl_degree_p_2	diagnosis_pl_degree_p_nature	diagnosis_pl_degree_r_1	diagnosis_pl_degree_r_2	diagnosis_pl_degree_s_1	diagnosis_pl_degree_s_2	diagnosis_pl_degree_text	diagnosis_pl_ds_e	diagnosis_pl_ds_e_wd_g	diagnosis_pl_ds_k	diagnosis_pl_ds_k_wd_g	diagnosis_pl_ds_l	diagnosis_pl_ds_l_wd_g	diagnosis_pl_ds_other	diagnosis_pl_etiology_other	diagnosis_pl_gold_standard_diagnosis	diagnosis_pl_gold_standard_diagnosis_confirmation_method	diagnosis_pl_treatment	diagnosis_pl_treatment_other	diagnosis_pl_ds___erythroplakia	diagnosis_pl_ds___keratosis	diagnosis_pl_ds___leukoplakia	diagnosis_pl_ds___other	diagnosis_pl_ds_ll___both_vocal_folds	diagnosis_pl_ds_ll___left_vocal_fold	diagnosis_pl_ds_ll___right_vocal_fold	diagnosis_pl_ds_ll___subglottal_areas	diagnosis_pl_ds_ll___ventricular_folds	diagnosis_pl_etiology___laryngopharyngeal_reflux	diagnosis_pl_etiology___other_irritants	diagnosis_pl_etiology___past_or_present_smoking	diagnosis_pl_gold_standard_diagnosis_confirmation_method___biopsy_pathology	diagnosis_pl_gold_standard_diagnosis_confirmation_method___laryngoscopy_stroboscopy	diagnosis_pl_treatment_select___laser_ablation	diagnosis_pl_treatment_select___laser_resection	diagnosis_pl_treatment_select___microlaryngeal_surgery_without_laser	diagnosis_pl_treatment_select___other	diagnosis_pl_treatment_select___radiotherapy_persistent_or_recurrent_lesions	diagnosis_pl_treatment_select___surveillance_only	diagnosis_pl_treatment_select___voice_or_speech_therapy
+8777bef2-7b09-4ecd-9908-fdb258bda3d0	ses-baseline																																	Unchecked																			
+d554cc1a-efe5-4b7a-a77b-f5abca8846bd	ses-baseline																																	Unchecked													Unchecked						
+341e583a-eb2a-474b-b30d-a7b025765847	ses-baseline																																																Unchecked			Unchecked	
+d5aeba9f-c910-4b65-81e8-0e9ad15097e7	ses-baseline																																				Unchecked																
+6d4032aa-a74a-4991-99dc-e7fa5cfd8d64	ses-baseline																																						Unchecked														
+531b6b20-3a51-465f-a885-c5ed941ec4ab	ses-baseline																																							Unchecked													
+9fa79fa9-2dc0-47dc-a5a6-3885a96ae445	ses-baseline																																							Unchecked										Unchecked			
+92425dec-8998-43bf-adfc-00414c66b9a2	ses-baseline																																																				Unchecked
+d46aa720-946b-4e5d-b05d-ab5a97a9dbc6	ses-baseline																																																			Unchecked	
+5f1b7887-0021-4419-971b-7ddfe19c05e4	ses-baseline															15.0																	Unchecked																				
+b05c05d8-9531-4538-95a3-07008cec31b9	ses-baseline																																Unchecked																Unchecked				
+7f10bd3f-cbf9-4875-9716-308af292d058	ses-baseline																																	Unchecked																			
+a888cb36-8beb-4872-aa98-d1d33be59ddb	ses-baseline																																											Unchecked									
+6cf61de9-40a8-4d10-87d6-e3935a1c8711	ses-baseline																																					Unchecked															
+d46aa720-946b-4e5d-b05d-ab5a97a9dbc6	ses-baseline																																		Unchecked				Unchecked														
+0482bc77-1077-4525-9a4c-f1fefc0cb6ce	ses-baseline																																																Unchecked				
+19d4e811-ff85-47cd-b9be-ce0c3c907e03	ses-baseline																																																				Unchecked
+858195ee-f541-4fe3-914f-dfbf3b374fae	ses-baseline																																																				Unchecked
+e96ef2c0-eb50-4b1d-afb5-81aaf9a1f2df	ses-baseline																																					Unchecked															
+d46aa720-946b-4e5d-b05d-ab5a97a9dbc6	ses-baseline																																								Unchecked												
+a0ed0636-e598-4946-9eb9-19e744636155	ses-baseline																																		Unchecked																		
+c3ea3934-6183-45b7-bd9a-6a55d89b2cde	ses-baseline																																			Unchecked		Unchecked															
+7c169ccc-e21a-41f1-a5d6-8a797d194583	ses-baseline																																	Unchecked														Unchecked		Unchecked			
+eed0e4a4-c915-4ada-9d23-9e0c56fa0d37	ses-baseline																																			Unchecked																	
+ecc63817-d3f5-4766-893c-d47b8382e96d	ses-baseline																																	Unchecked																			
+6578f0f4-864c-488b-b8b0-f983daae253e	ses-baseline																																															Unchecked					
+eed0e4a4-c915-4ada-9d23-9e0c56fa0d37	ses-baseline																																										Unchecked										
+858195ee-f541-4fe3-914f-dfbf3b374fae	ses-baseline																																									Unchecked											
+1b07b18b-26f9-405b-a466-29442306a7fe	ses-baseline																																						Unchecked														
+92425dec-8998-43bf-adfc-00414c66b9a2	ses-baseline																																																Unchecked				
+f4e50c4c-0746-4d73-a9c6-8e6f55f00f10	ses-baseline																																											Unchecked									
+ec0d9ed5-0083-4ff7-af85-7ddcc1e5142c	ses-baseline																																																			Unchecked	
+1a7a86df-e379-40ab-a644-9821aac7be63	ses-baseline																																				Unchecked																
+f1dca83e-750d-4eb8-9e27-45b93b9dd5ae	ses-baseline																																									Unchecked											
+fa6befa4-dece-4987-8612-67572aa6234b	ses-baseline																																					Unchecked															
+ea72fe62-b508-4dca-8cd1-51803cd1c3f2	ses-baseline																																											Unchecked									
+7afccc36-c15f-46ae-8d1b-db15d4e6b7b9	ses-baseline																																							Unchecked								Unchecked					
+fbccbc13-a9a8-4151-8fd0-5c5d65e073ec	ses-baseline																																					Unchecked															
+e179e555-9dfd-4842-b0be-dbbfdcc0426b	ses-baseline																																																	Unchecked			
+324cd5d0-9234-478b-b418-936cdcb81ad7	ses-baseline																																									Unchecked											
+f2f58f0a-4ffb-46b2-b95f-c4950ad82a83	ses-baseline																																	Unchecked																			
+daa7c187-8f36-4b2a-a4bc-7d2c3f6f09b2	ses-baseline																																				Unchecked							Unchecked									
+e96a891a-4d74-4e7a-8395-e60b03d3bfe6	ses-baseline																																																	Unchecked			
+a174f1ca-5009-4745-8c41-b28c5ea23805	ses-baseline																																																Unchecked				
+6cd653a3-21f1-4129-9c0f-d0213a1ffac8	ses-baseline																																	Unchecked																	Unchecked		
+a33afb95-ab9b-4729-af0d-c64649f63669	ses-baseline																																							Unchecked													
+58eb0e00-21cc-4f94-a415-b81e4856d297	ses-baseline																																																			Unchecked	
+c1aae2e4-32fd-4a33-9ec6-1b8a77cab4c9	ses-baseline																																																		Unchecked		
+29ff3e95-6edc-413d-8fa3-ddc34fb02a52	ses-baseline																																																				Unchecked
+268ddca6-c5af-48cc-a132-3dc11eead9ec	ses-baseline																																Unchecked				Unchecked																
+1a7a86df-e379-40ab-a644-9821aac7be63	ses-baseline																																						Unchecked			Unchecked											
+b0447797-b571-436d-9d6e-bbff73bcc2de	ses-baseline																																																			Unchecked	
+28cc3eda-66eb-4731-b5fa-e59f2cbaf801	ses-baseline																																			Unchecked								Unchecked							Unchecked		
+0aeebf70-44a5-4537-af1b-1c24840f104d	ses-baseline																																																				Unchecked
+e5f51e03-8083-4325-b8f3-19bf35bfa2e5	ses-baseline																																				Unchecked				Unchecked						Unchecked						
+c4f63734-541a-4862-85fd-2d985eea5fa2	ses-baseline																																							Unchecked													
+c4f63734-541a-4862-85fd-2d985eea5fa2	ses-baseline																																																		Unchecked		
+d3d7e2fd-df1f-4dd3-b6b4-3ee8de293f80	ses-baseline																																									Unchecked											
+81fbe094-a262-4d10-b0ea-24d598a5fbac	ses-baseline																																				Unchecked			Unchecked													
+93e51af0-bff0-43de-a061-f744f2bc2c6f	ses-baseline																																														Unchecked						
+25753413-7675-4b82-8a36-7c71cf0e762a	ses-baseline																																										Unchecked							Unchecked			
+5fc4f3e1-24a5-4749-993a-d56a4e3c1e7c	ses-baseline																																		Unchecked																		
+dbcdf154-498f-4260-8627-4603860cdb1e	ses-baseline																																															Unchecked					
+35a762ae-e88a-4dbb-bc98-6157f6b549ac	ses-baseline																																				Unchecked																
+2de86669-cc1f-45ef-9d31-a7eabd68f247	ses-baseline																																																Unchecked				
+19d4e811-ff85-47cd-b9be-ce0c3c907e03	ses-baseline																																	Unchecked																			
+8c2c0a8f-396c-4fe9-93b0-afd0677afc97	ses-baseline																																	Unchecked																			
+01401050-e9dd-486e-b0d4-0001ee7f861d	ses-baseline																																														Unchecked						
+2b1c662a-59e0-4b69-9161-a2fd4636890b	ses-baseline																																								Unchecked												
+38f9ac08-4c68-473b-a8cf-273d575ca9a8	ses-baseline																																														Unchecked						
+48984210-19a7-4b56-abd2-401f7dbfdf31	ses-baseline																																						Unchecked														
+dbd7641f-f3db-4d08-8f63-2e0e7bbb8f3d	ses-baseline																																																Unchecked				
+9227a6c1-33e3-4c0a-980c-47529f63ada4	ses-baseline																																																			Unchecked	
+2b1c662a-59e0-4b69-9161-a2fd4636890b	ses-baseline																																			Unchecked																	
+1b07b18b-26f9-405b-a466-29442306a7fe	ses-baseline																																			Unchecked																	Unchecked
+68e4e374-f442-435f-8fd4-8a7c7023732a	ses-baseline																																																				Unchecked
+022c62b4-1b02-43f1-90cf-301b61eb406c	ses-baseline																																										Unchecked										
+f9988983-ebb5-434c-a20e-461e77f24cad	ses-baseline																																										Unchecked										
+a0ed0636-e598-4946-9eb9-19e744636155	ses-baseline																																																		Unchecked		
+c9b77a28-1257-451b-aed2-06b038c19d2e	ses-baseline																																									Unchecked											
+a174f1ca-5009-4745-8c41-b28c5ea23805	ses-baseline																																									Unchecked											
+4c55b481-e8a5-41fe-94c3-61d64f7a0ae2	ses-baseline																																														Unchecked						
+e96ef2c0-eb50-4b1d-afb5-81aaf9a1f2df	ses-baseline																																						Unchecked														
+b96f1f84-35dd-47b6-a9eb-b44439a6a248	ses-baseline																																																	Unchecked			
+faaca476-b026-4db9-9127-1a216936cdf8	ses-baseline																																																	Unchecked			
+3a744c68-53bc-438b-b5c8-7525150504d9	ses-baseline																																																			Unchecked	
+b5a39a2e-6023-4d70-abd4-f9ca4cbd40ce	ses-baseline																																															Unchecked					
+7ea1b9b0-86a3-416d-8f5b-9bca83e5e03a	ses-baseline																																					Unchecked															
+8e9349f8-64f6-4558-ac9b-4d15c7649a80	ses-baseline																																	Unchecked																			
+0482bc77-1077-4525-9a4c-f1fefc0cb6ce	ses-baseline																																				Unchecked		Unchecked														
+3bbc69ef-babd-499e-add2-1c9376ed62c6	ses-baseline																																	Unchecked																			
+92425dec-8998-43bf-adfc-00414c66b9a2	ses-baseline																																				Unchecked																
+efd153f9-bf8a-4520-a4d0-2b52c735449b	ses-baseline																																	Unchecked																			
+b781fe5a-8963-4f04-b5ff-e3646f7dceb5	ses-baseline																																						Unchecked														
+f286ac55-5737-4c8f-8219-534f8c67a438	ses-baseline																																					Unchecked		Unchecked													
+3667f1d6-e11a-4c36-b14d-c52976890cc9	ses-baseline																																	Unchecked																			
+ecc63817-d3f5-4766-893c-d47b8382e96d	ses-baseline																																														Unchecked						
+49d831ec-f348-43de-8202-15f659196b02	ses-baseline																																															Unchecked					
+ba749edd-38d9-4f87-8742-c71010177050	ses-baseline																																				Unchecked					Unchecked											
+b96f1f84-35dd-47b6-a9eb-b44439a6a248	ses-baseline																																						Unchecked														
+3e55cedf-26a8-41f8-9704-12160fa43305	ses-baseline																																					Unchecked															
+e60414b2-5541-47ca-893c-984a5c7296eb	ses-baseline																																					Unchecked															
+7b0a740a-7888-4857-8947-a4233bb22c3a	ses-baseline																																										Unchecked										
+62485abf-d6cd-45f7-bd4f-70f0621ee640	ses-baseline																																		Unchecked																		
+ef935207-5e70-4eff-a256-d648ce9e894a	ses-baseline																																				Unchecked	Unchecked															
+a58d1e3f-dc63-4211-ab71-ad0a2797733c	ses-baseline																																					Unchecked															
+ea72fe62-b508-4dca-8cd1-51803cd1c3f2	ses-baseline																																						Unchecked												Unchecked		
+fa6befa4-dece-4987-8612-67572aa6234b	ses-baseline																																	Unchecked					Unchecked			Unchecked							Unchecked				Unchecked
+d554cc1a-efe5-4b7a-a77b-f5abca8846bd	ses-baseline																																									Unchecked										Unchecked	
+ef935207-5e70-4eff-a256-d648ce9e894a	ses-baseline																																																			Unchecked	
+19d4e811-ff85-47cd-b9be-ce0c3c907e03	ses-baseline																																				Unchecked	Unchecked															
+49d831ec-f348-43de-8202-15f659196b02	ses-baseline																																						Unchecked														
+e2c46f82-a12c-4c5d-81f4-309235700f02	ses-baseline																																							Unchecked													
+8777bef2-7b09-4ecd-9908-fdb258bda3d0	ses-baseline																																										Unchecked										
+022c62b4-1b02-43f1-90cf-301b61eb406c	ses-baseline																																														Unchecked						
+4c55b481-e8a5-41fe-94c3-61d64f7a0ae2	ses-baseline																																																			Unchecked	
+1b07b18b-26f9-405b-a466-29442306a7fe	ses-baseline																																																	Unchecked			
+fa6befa4-dece-4987-8612-67572aa6234b	ses-baseline																																									Unchecked											
+a33afb95-ab9b-4729-af0d-c64649f63669	ses-baseline																																			Unchecked																	
+f1dca83e-750d-4eb8-9e27-45b93b9dd5ae	ses-baseline																																	Unchecked																			
+a58d1e3f-dc63-4211-ab71-ad0a2797733c	ses-baseline																																									Unchecked	Unchecked										Unchecked
+967fa9ab-5ca9-4b80-ad18-f091cff896eb	ses-baseline																																		Unchecked																		
+a6772d59-3a27-44bb-b49a-eff195e22de3	ses-baseline																																		Unchecked																		
+b1fe4758-940f-4ffc-8ad2-2c1054f14e95	ses-baseline																																			Unchecked																	
+9fa79fa9-2dc0-47dc-a5a6-3885a96ae445	ses-baseline																																																	Unchecked			
+e5f51e03-8083-4325-b8f3-19bf35bfa2e5	ses-baseline																																																				Unchecked
+efd153f9-bf8a-4520-a4d0-2b52c735449b	ses-baseline																																											Unchecked									
+9227a6c1-33e3-4c0a-980c-47529f63ada4	ses-baseline																																						Unchecked				Unchecked										
+2cb188fe-4e19-4da1-a1f4-1f9f254fd1fd	ses-baseline																																Unchecked																				
+5da3c0da-f5d0-45cb-a352-cacf58b5d9ef	ses-baseline																																															Unchecked					
+3e55cedf-26a8-41f8-9704-12160fa43305	ses-baseline																																							Unchecked													
+1965766f-6d91-4d87-a573-88d002a3bbc4	ses-baseline																																										Unchecked										
+01401050-e9dd-486e-b0d4-0001ee7f861d	ses-baseline																																										Unchecked										
+9a657e0d-2416-4af8-bf88-5ad2e15f2641	ses-baseline																																											Unchecked									
+f2f58f0a-4ffb-46b2-b95f-c4950ad82a83	ses-baseline																																																			Unchecked	
+2af5afbc-82b1-4656-a203-a8d29b69d3ab	ses-baseline																																											Unchecked									
+49479d75-3486-4874-824d-32ac08ff520b	ses-baseline																																		Unchecked																		
+531b6b20-3a51-465f-a885-c5ed941ec4ab	ses-baseline																																Unchecked							Unchecked													
+858195ee-f541-4fe3-914f-dfbf3b374fae	ses-baseline																																								Unchecked							Unchecked					
+b55bad76-91e4-45e9-8f57-51cdb31c6a3c	ses-baseline																																																	Unchecked			
+f2f58f0a-4ffb-46b2-b95f-c4950ad82a83	ses-baseline																																																Unchecked				
+2558e9da-8a1c-45c1-a1fe-85af7846a0d2	ses-baseline																																						Unchecked														
+a58d1e3f-dc63-4211-ab71-ad0a2797733c	ses-baseline																																																Unchecked				
+531b6b20-3a51-465f-a885-c5ed941ec4ab	ses-baseline																																																Unchecked				
+6acb19ed-d008-49cd-813e-bc1a79e81389	ses-baseline																																						Unchecked														
+3132b52d-a9f8-4ebe-bf19-bab838f8c96b	ses-baseline																																					Unchecked															
+25753413-7675-4b82-8a36-7c71cf0e762a	ses-baseline																																								Unchecked								Unchecked				
+6da38787-f826-4ca7-9541-59bd5909b808	ses-baseline																																															Unchecked					
+a174f1ca-5009-4745-8c41-b28c5ea23805	ses-baseline																																																	Unchecked			
+a6772d59-3a27-44bb-b49a-eff195e22de3	ses-baseline																																										Unchecked										
+b28b611d-90eb-443f-b26c-61a1001e5d50	ses-baseline																																		Unchecked									Unchecked			Unchecked						
+6578f0f4-864c-488b-b8b0-f983daae253e	ses-baseline																																		Unchecked																		
+8ebb9893-bc28-46df-bf50-562c5b60bf5d	ses-baseline																																																		Unchecked		
+38f9ac08-4c68-473b-a8cf-273d575ca9a8	ses-baseline																																																			Unchecked	
+66a03988-159c-4a3a-954b-7b4fc8320b51	ses-baseline																																																		Unchecked		
+5da3c0da-f5d0-45cb-a352-cacf58b5d9ef	ses-baseline																																																Unchecked			Unchecked	
+341e583a-eb2a-474b-b30d-a7b025765847	ses-baseline																																							Unchecked													
+6d4032aa-a74a-4991-99dc-e7fa5cfd8d64	ses-baseline																																									Unchecked											
+faaca476-b026-4db9-9127-1a216936cdf8	ses-baseline																																									Unchecked											
+c48a280c-a821-42f6-8a4e-eb679a3980bb	ses-baseline																																			Unchecked																	
+e1e28fbd-d650-4f86-8f4c-a04cc8ac7a37	ses-baseline																																							Unchecked													
+5fc4f3e1-24a5-4749-993a-d56a4e3c1e7c	ses-baseline																																						Unchecked	Unchecked			Unchecked										
+967fa9ab-5ca9-4b80-ad18-f091cff896eb	ses-baseline																																															Unchecked					Unchecked
+3bbc69ef-babd-499e-add2-1c9376ed62c6	ses-baseline																																										Unchecked										
+a0ed0636-e598-4946-9eb9-19e744636155	ses-baseline																																									Unchecked											
+2c95136b-0efb-4d67-8fdf-113a8af5ac12	ses-baseline																																									Unchecked											
+b442b86a-36ec-4f66-9d99-e27e1e07805a	ses-baseline																																		Unchecked																		
+9a657e0d-2416-4af8-bf88-5ad2e15f2641	ses-baseline																																									Unchecked											
+9c6e4508-5a33-4e3c-9058-b21503c5966e	ses-baseline																																		Unchecked								Unchecked										
+e60414b2-5541-47ca-893c-984a5c7296eb	ses-baseline																																							Unchecked													
+b1fe4758-940f-4ffc-8ad2-2c1054f14e95	ses-baseline																																	Unchecked															Unchecked				
+6acb19ed-d008-49cd-813e-bc1a79e81389	ses-baseline																																			Unchecked																	
+f1f28406-6b67-4836-9b7d-39e42f6dc508	ses-baseline																																			Unchecked																	
+b064fa6f-e663-4cba-8a21-6f627d78037b	ses-baseline																																														Unchecked						
+a174f1ca-5009-4745-8c41-b28c5ea23805	ses-baseline																																							Unchecked													
+ef935207-5e70-4eff-a256-d648ce9e894a	ses-baseline																																									Unchecked											
+daa7c187-8f36-4b2a-a4bc-7d2c3f6f09b2	ses-baseline																																														Unchecked						
+268ddca6-c5af-48cc-a132-3dc11eead9ec	ses-baseline																																																Unchecked			Unchecked	
+48292811-cb0d-43f6-90f9-86ce25e3b7da	ses-baseline																																			Unchecked																	
+6980ce82-b88d-4c5b-b6a6-8ed166dc9eb3	ses-baseline																																				Unchecked																
+7c169ccc-e21a-41f1-a5d6-8a797d194583	ses-baseline																																																		Unchecked		
+8777bef2-7b09-4ecd-9908-fdb258bda3d0	ses-baseline																																						Unchecked														
+5563d805-d9ba-4c30-bf94-a55bb277132e	ses-baseline																																											Unchecked									
+6cf61de9-40a8-4d10-87d6-e3935a1c8711	ses-baseline																																		Unchecked								Unchecked							Unchecked			
+4ce6a1af-c123-41b7-a438-c58a41d1a3d7	ses-baseline																																									Unchecked											
+c3ea3934-6183-45b7-bd9a-6a55d89b2cde	ses-baseline																																								Unchecked	Unchecked					Unchecked						
+9fe57c3e-dc46-45ce-86c2-87c9a717dc02	ses-baseline																																				Unchecked																
+c48a280c-a821-42f6-8a4e-eb679a3980bb	ses-baseline																																Unchecked																				
+93e51af0-bff0-43de-a061-f744f2bc2c6f	ses-baseline																																						Unchecked										Unchecked				
+93e51af0-bff0-43de-a061-f744f2bc2c6f	ses-baseline																																					Unchecked										Unchecked					
+b076f63b-b218-4549-a531-7c33652de45b	ses-baseline																																Unchecked																				
+d1ff7764-7953-4596-b0bb-0e1022acc036	ses-baseline																																					Unchecked															
+b2c85f00-fe89-443c-8f59-15483fde6bb8	ses-baseline																																				Unchecked																
+bec2817b-7b2b-42fa-a719-c350b82cdd8b	ses-baseline																																		Unchecked																Unchecked		
+83393828-77d3-4d66-827c-dcb6b13979c4	ses-baseline																																														Unchecked						
+8598874d-aca2-45ec-8340-445eda830a83	ses-baseline																																Unchecked							Unchecked													
+f4e50c4c-0746-4d73-a9c6-8e6f55f00f10	ses-baseline																																															Unchecked					
+b55bad76-91e4-45e9-8f57-51cdb31c6a3c	ses-baseline																																																		Unchecked		
+734ba5db-8e4d-485e-9755-0f23a1450c55	ses-baseline																																	Unchecked																			
+f1f28406-6b67-4836-9b7d-39e42f6dc508	ses-baseline																																															Unchecked					
+7b0a740a-7888-4857-8947-a4233bb22c3a	ses-baseline																																Unchecked																				
+b5a39a2e-6023-4d70-abd4-f9ca4cbd40ce	ses-baseline																																							Unchecked													
+28cc3eda-66eb-4731-b5fa-e59f2cbaf801	ses-baseline																																																			Unchecked	
+62485abf-d6cd-45f7-bd4f-70f0621ee640	ses-baseline																																Unchecked											Unchecked					Unchecked				
+fbccbc13-a9a8-4151-8fd0-5c5d65e073ec	ses-baseline																																				Unchecked																
+1ce2db0c-505b-4bab-8cfd-04f1d5e08c4d	ses-baseline																																														Unchecked						
+4ce6a1af-c123-41b7-a438-c58a41d1a3d7	ses-baseline																																	Unchecked													Unchecked						
+e2c46f82-a12c-4c5d-81f4-309235700f02	ses-baseline																																			Unchecked	Unchecked																
+bcf75f58-596e-4f20-b78f-dfdd70a6c748	ses-baseline																																	Unchecked		Unchecked																	
+7cd07b02-7470-4533-b03c-43cef12d132e	ses-baseline																																														Unchecked						
+f1f28406-6b67-4836-9b7d-39e42f6dc508	ses-baseline																																			Unchecked													Unchecked				
+48292811-cb0d-43f6-90f9-86ce25e3b7da	ses-baseline																																Unchecked											Unchecked									
+a174f1ca-5009-4745-8c41-b28c5ea23805	ses-baseline																																																				Unchecked
+f1dca83e-750d-4eb8-9e27-45b93b9dd5ae	ses-baseline																																					Unchecked															
+1a7a86df-e379-40ab-a644-9821aac7be63	ses-baseline																																									Unchecked	Unchecked										
+9fe57c3e-dc46-45ce-86c2-87c9a717dc02	ses-baseline																																														Unchecked						
+2558e9da-8a1c-45c1-a1fe-85af7846a0d2	ses-baseline																																		Unchecked																		
+2495936e-6c52-414f-af58-6e0d0abca13a	ses-baseline																																							Unchecked													
+1ce2db0c-505b-4bab-8cfd-04f1d5e08c4d	ses-baseline																																			Unchecked																Unchecked	
+2de86669-cc1f-45ef-9d31-a7eabd68f247	ses-baseline																																Unchecked	Unchecked															Unchecked		Unchecked		
+f4e50c4c-0746-4d73-a9c6-8e6f55f00f10	ses-baseline																																																				Unchecked
+9a657e0d-2416-4af8-bf88-5ad2e15f2641	ses-baseline																																				Unchecked																
+01401050-e9dd-486e-b0d4-0001ee7f861d	ses-baseline																																											Unchecked									
+f286ac55-5737-4c8f-8219-534f8c67a438	ses-baseline																																																Unchecked				
+a174f1ca-5009-4745-8c41-b28c5ea23805	ses-baseline																																	Unchecked																			
+2558e9da-8a1c-45c1-a1fe-85af7846a0d2	ses-baseline																																															Unchecked				Unchecked	
+943a8bbc-bba0-4853-825c-10cae1b26ddd	ses-baseline																																																			Unchecked	
+6d4032aa-a74a-4991-99dc-e7fa5cfd8d64	ses-baseline																																				Unchecked																
+faaca476-b026-4db9-9127-1a216936cdf8	ses-baseline																																		Unchecked																		
+732461ea-eac2-41bc-b52e-e2ec2a7b5c6a	ses-baseline																																																		Unchecked		
+ca1b69b7-444d-411f-861b-7ff00b4eb9fa	ses-baseline																																Unchecked			Unchecked																	
+68e4e374-f442-435f-8fd4-8a7c7023732a	ses-baseline																																			Unchecked																	
+5f1b7887-0021-4419-971b-7ddfe19c05e4	ses-baseline																																											Unchecked									
+2c95136b-0efb-4d67-8fdf-113a8af5ac12	ses-baseline																																											Unchecked									
+be90540d-b349-4244-99ad-7fe92067a590	ses-baseline																																	Unchecked																			Unchecked
+83393828-77d3-4d66-827c-dcb6b13979c4	ses-baseline																																																	Unchecked			

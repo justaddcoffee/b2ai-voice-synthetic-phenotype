@@ -1,0 +1,615 @@
+{
+  "dyspnea_index": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/q_resp_dyspnea_index_di_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "di_air_in": {
+        "description": "Self-reported difficulty inhaling (trouble getting air in), typically rated on a symptom severity or frequency scale (e.g., never to always).",
+        "question": {
+          "en": "I have trouble getting air in."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_air_in",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_breathing_stresses_me": {
+        "description": "Self-reported degree to which the participant's breathing problem causes them stress, recorded on a response scale indicating level of agreement or frequency.",
+        "question": {
+          "en": "My breathing problem makes me feel stressed."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_breathing_stresses_me",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_breathing_worse_stress": {
+        "description": "Indicates whether the participant reports their breathing worsens during stressful situations, typically recorded on an ordinal frequency scale (e.g., never, sometimes, often, always).",
+        "question": {
+          "en": "My breathing gets worse with stress."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_breathing_worse_stress",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_effort_breathe": {
+        "description": "Participant's self-reported agreement with the statement \"It takes more effort to breathe than it used to,\" typically recorded on a Likert scale (e.g., strongly disagree to strongly agree).",
+        "question": {
+          "en": "It takes more effort to breathe than it used to."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_effort_breathe",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_exercise": {
+        "description": "Self-reported measure of how much the participant\u2019s shortness of breath worsens during exercise or physical activity, rated on an ordinal scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "My shortness of breath gets worse with exercise or physical activity."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_exercise",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_restrict_personal_social_life": {
+        "description": "Self-reported measure of how much the participant agrees that their breathing problem causes them to restrict personal and social activities, typically recorded on a Likert agreement or frequency scale.",
+        "question": {
+          "en": "My breathing problem causes me to restrict my personal and social life."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_restrict_personal_social_life",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_sound_breathing_in": {
+        "description": "Self-reported frequency of audible/noisy inhalation (making sound when breathing in), typically recorded with ordinal responses such as never, sometimes, often, or always.",
+        "question": {
+          "en": "I make sound/noise breathing in."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_sound_breathing_in",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_strain": {
+        "description": "Participant's self-reported degree of breathing difficulty, indicating agreement with the statement \"I have to strain to breathe,\" typically recorded on a Likert-type scale (e.g., none to severe).",
+        "question": {
+          "en": "I have to strain to breathe."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_strain",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_tightness_throat": {
+        "description": "Participant-reported severity of throat tightness experienced during breathing problems, typically rated on a scale from none/mild to severe.",
+        "question": {
+          "en": "I feel tightness in my throat when I am having my breathing problem."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_tightness_throat",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "di_weather_changes": {
+        "description": "Participant-rated agreement with the statement that changes in the weather affect their breathing, recorded on a Likert scale (e.g., Strongly disagree to Strongly agree).",
+        "question": {
+          "en": "Changes in the weather affect my breathing problem."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/di_weather_changes",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dyspnea_index_completed_at": {
+        "description": "Date and time when the dyspnea index questionnaire was completed, recorded as a timestamp (ISO 8601 format, e.g., YYYY-MM-DDThh:mm:ss\u00b1hh:mm).",
+        "question": {
+          "en": "Questionnaire Completed At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/dyspnea_index_completed_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dyspnea_index_duration": {
+        "description": "Total time, in seconds, taken to complete the dyspnea index questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/dyspnea_index_duration",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dyspnea_index_language": {
+        "description": "Language in which the Dyspnea Index questionnaire was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Dyspnea Index (DI) Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/dyspnea_index_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "dyspnea_index_origin": {
+        "description": "Origin of Dyspnea Index data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Dyspnea Index (DI) Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/dyspnea_index_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dyspnea_index_session_id": {
+        "description": "Unique alphanumeric identifier for each dyspnea assessment session, used to link questionnaire responses to a specific session.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/dyspnea_index_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dyspnea_index_started_at": {
+        "description": "Date and time when the dyspnea index questionnaire was started, recorded as an ISO 8601 timestamp (e.g., 2023-05-01T14:30:00) with timezone information if available.",
+        "question": {
+          "en": "Questionnaire Started At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/dyspnea_index_started_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dyspnea_index_via": {
+        "description": "Whether the Dyspnea Index questionnaire was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "Dyspnea Index (DI) via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_dyspnea_index_di/items/dyspnea_index_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

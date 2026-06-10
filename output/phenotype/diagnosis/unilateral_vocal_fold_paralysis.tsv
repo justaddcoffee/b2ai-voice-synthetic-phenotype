@@ -1,0 +1,21 @@
+participant_id	session_id	diagnosis_degree_b	diagnosis_degree_b_2	diagnosis_degree_l	diagnosis_degree_l_2	diagnosis_degree_os	diagnosis_degree_os_2	diagnosis_degree_p	diagnosis_degree_p_2	diagnosis_degree_r	diagnosis_degree_r_2	diagnosis_degree_s	diagnosis_degree_s_2	diagnosis_uvfp_ds	diagnosis_uvfp_etiology_other	diagnosis_uvfp_latrogenic_other	diagnosis_uvfp_treatment	diagnosis_uvfp_treatment_select	diagnosis_uvfp_treatment_surgery	diagnosis_uvfp_treatment_surgery_other	diagnosis_uvfp_treatment_surgery_thyroplasty	diagnosis_uvfp_treatment_surgery_vfia	diagnosis_uvfp_degree_legend	diagnosis_uvfp_degree_text	diagnosis_uvfp_dse	diagnosis_uvfp_etiology	diagnosis_uvfp_gold_standard_diagnosis	diagnosis_uvfp_iatrogenic	diagnosis_uvfp_tumor	diagnosis_uvfp_treatment_select___other	diagnosis_uvfp_treatment_select___speech_therapy	diagnosis_uvfp_treatment_select___surgery	diagnosis_uvfp_treatment_surgery___arytenoid_adduction	diagnosis_uvfp_treatment_surgery___other	diagnosis_uvfp_treatment_surgery___thyroplasty	diagnosis_uvfp_treatment_surgery___vocal_fold_injection_augmentation	diagnosis_uvfp_treatment_surgery_thyroplasty___goretex	diagnosis_uvfp_treatment_surgery_thyroplasty___silastic	diagnosis_uvfp_treatment_surgery_vfia___caha	diagnosis_uvfp_treatment_surgery_vfia___fat_injection	diagnosis_uvfp_treatment_surgery_vfia___gel	diagnosis_uvfp_treatment_surgery_vfia___hyaluronic_acid_augmentation
+3bbc69ef-babd-499e-add2-1c9376ed62c6	ses-baseline																								Small																	
+3132b52d-a9f8-4ebe-bf19-bab838f8c96b	ses-baseline		Consistent																																							
+fa6befa4-dece-4987-8612-67572aa6234b	ses-baseline												Consistent																													
+a58d1e3f-dc63-4211-ab71-ad0a2797733c	ses-baseline						Consistent																																			
+b96f1f84-35dd-47b6-a9eb-b44439a6a248	ses-baseline																										Yes															
+f286ac55-5737-4c8f-8219-534f8c67a438	ses-baseline									20.0																																
+11ec42cc-34e4-443d-9a91-9d33dca0cb31	ses-baseline						Consistent																																			
+f2f58f0a-4ffb-46b2-b95f-c4950ad82a83	ses-baseline																									Iatrogenic (surgery/intubation)																
+fdf560ee-c636-4261-a82b-1cf9a677ce8a	ses-baseline								Consistent																																	
+e1e28fbd-d650-4f86-8f4c-a04cc8ac7a37	ses-baseline												Intermittent																													
+29ff3e95-6edc-413d-8fa3-ddc34fb02a52	ses-baseline	31.0																																								
+4ce6a1af-c123-41b7-a438-c58a41d1a3d7	ses-baseline				Consistent																																					
+b2c85f00-fe89-443c-8f59-15483fde6bb8	ses-baseline																											Intubation														
+49d831ec-f348-43de-8202-15f659196b02	ses-baseline							28.0																																		
+268ddca6-c5af-48cc-a132-3dc11eead9ec	ses-baseline								Consistent																																	
+e6e030fd-a6d1-4b8a-94a8-fa1e598cabd8	ses-baseline				Consistent																																					
+858195ee-f541-4fe3-914f-dfbf3b374fae	ses-baseline										Intermittent																															
+01401050-e9dd-486e-b0d4-0001ee7f861d	ses-baseline						Consistent																																			
+9fe57c3e-dc46-45ce-86c2-87c9a717dc02	ses-baseline																									Iatrogenic (surgery/intubation)																
+be90540d-b349-4244-99ad-7fe92067a590	ses-baseline																										Yes															

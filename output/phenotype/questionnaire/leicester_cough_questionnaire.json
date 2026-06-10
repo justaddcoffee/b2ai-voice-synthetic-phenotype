@@ -1,0 +1,1220 @@
+{
+  "leicester_cough_questionnaire": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/q_resp_leicester_cough_questionnaire_lcq_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "lcq_anxious": {
+        "description": "Self-reported extent to which the participant's cough made them feel anxious in the past two weeks, rated on a 7-point scale (lower = greater anxiety/impact, higher = less or no anxiety).",
+        "question": {
+          "en": "In the last 2 weeks, my cough has made me feel anxious."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_anxious",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_bout": {
+        "description": "Self-reported average number of coughing bouts per day over the past two weeks (numeric count, times/day).",
+        "question": {
+          "en": "In the last 2 weeks, how many times a day have you had a coughing bout?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_bout",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_chest_stomach_pains": {
+        "description": "Whether the participant experienced chest or stomach pains caused by their cough in the past two weeks (yes/no).",
+        "question": {
+          "en": "In the last 2 weeks, have you had chest or stomach pains as a result of your cough?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_chest_stomach_pains",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_embarrassed": {
+        "description": "How often during the past 2 weeks the participant felt embarrassed by their coughing, recorded on a categorical frequency scale (e.g., never \u2192 always).",
+        "question": {
+          "en": "How often during the last 2 weeks have you felt embarrassed by your coughing?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_embarrassed",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_energy": {
+        "description": "Participant self-report of whether they have had a lot of energy in the past two weeks, recorded as the participant's categorical response (e.g., yes/no or a Likert-style option).",
+        "question": {
+          "en": "In the last 2 weeks, have you had a lot of energy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_energy",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_exposure_paint": {
+        "description": "Self-reported frequency with which exposure to paint or fumes caused coughing in the past two weeks, recorded on a Likert scale (e.g., Never to Every time).",
+        "question": {
+          "en": "In the last 2 weeks, exposure to paint or fumes has made me cough."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_exposure_paint",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_fed_up": {
+        "description": "Self-reported frequency in the past 2 weeks that the participant\u2019s cough made them feel \u201cfed up,\u201d recorded on the Leicester Cough Questionnaire 7\u2011point Likert scale (1 = high frequency/impact, 7 = no impact).",
+        "question": {
+          "en": "In the last 2 weeks, my cough has made me feel fed up."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_fed_up",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_felt_in_control": {
+        "description": "Participant-reported degree of perceived control over their cough during the past two weeks, recorded on an ordered (Likert) response scale with higher values indicating greater control.",
+        "question": {
+          "en": "In the last 2 weeks, have you felt in control of your cough?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_felt_in_control",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_frustrated": {
+        "description": "Self-report of how much the participant's cough made them feel frustrated over the past two weeks, recorded on a multi-point agreement scale (e.g., strongly disagree to strongly agree).",
+        "question": {
+          "en": "In the last 2 weeks, my cough has made me feel frustrated."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_frustrated",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_hoarse_voice": {
+        "description": "Whether the participant experienced a hoarse voice caused by their cough in the past two weeks (recorded as Yes/No).",
+        "question": {
+          "en": "In the last 2 weeks, have you suffered from a hoarse voice as a result of your cough?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_hoarse_voice",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_interfere_job": {
+        "description": "Self-reported degree to which the participant\u2019s cough has interfered with their job or other daily tasks over the past two weeks, recorded as an ordinal (Likert) response indicating level of interference.",
+        "question": {
+          "en": "In the last 2 weeks, my cough has interfered with my job or other daily tasks."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_interfere_job",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_interfere_life": {
+        "description": "Self-reported extent to which the participant's cough interfered with overall enjoyment of life in the past 2 weeks, rated on a 7-point scale (1 = all of the time to 7 = not at all), with higher scores indicating less interference.",
+        "question": {
+          "en": "In the last 2 weeks, I felt that my cough interfered with the overall enjoyment of my life."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_interfere_life",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_interrupt_conversation": {
+        "description": "How often in the past two weeks the participant\u2019s cough interrupted conversations or telephone calls, rated on the LCQ 7-point Likert scale (higher scores = less disruption).",
+        "question": {
+          "en": "In the last 2 weeks, my cough has interrupted conversation or telephone calls."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_interrupt_conversation",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_other_people": {
+        "description": "Participant's self-reported level of concern that, in the past two weeks, other people think something is wrong with them because of their cough (recorded on a Likert scale, e.g., \"Not at all\" to \"Very much\").",
+        "question": {
+          "en": "In the last 2 weeks, have you been concerned that other people think something is wrong with you, because of your cough?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_other_people",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_partner": {
+        "description": "Self-reported frequency over the past two weeks of feeling that the participant's cough annoyed their partner, family, or friends, rated on a 7\u2011point scale (1 = all of the time to 7 = not at all), with higher scores indicating less impact.",
+        "question": {
+          "en": "In the last 2 weeks, I feel that my cough has annoyed my partner, family, or friends."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_partner",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_serious_illness": {
+        "description": "Indicates whether, in the past two weeks, the participant worried that their cough might indicate a serious illness (response: Yes/No).",
+        "question": {
+          "en": "In the last 2 weeks, have you worried that your cough may indicate serious illness?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_serious_illness",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_sleep": {
+        "description": "Indicates whether and to what extent the participant's cough disturbed their sleep over the past two weeks, recorded as the Leicester Cough Questionnaire sleep item with categorical levels of disturbance.",
+        "question": {
+          "en": "In the last 2 weeks, has your cough disturbed your sleep?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_sleep",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_sputum_phlegm": {
+        "description": "Indicates whether and to what extent the participant was bothered by sputum (phlegm) production when coughing over the past two weeks, recorded as a self-reported severity/frequency response.",
+        "question": {
+          "en": "In the last 2 weeks, have you been bothered by sputum (phlegm) production when you cough?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_sputum_phlegm",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "lcq_tired": {
+        "description": "Indicates whether the participant has felt tired because of their cough in the past two weeks (Yes/No).",
+        "question": {
+          "en": "In the last 2 weeks, have you been tired because of your cough?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None of the time"
+            },
+            "value": "noneOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Hardly any of the time"
+            },
+            "value": "hardlyAnyOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A little of the time"
+            },
+            "value": "aLittleOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Some of the time"
+            },
+            "value": "someOfTheTime"
+          },
+          {
+            "name": {
+              "en": "A good bit of the time"
+            },
+            "value": "aGoodBitOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": "allOfTheTime"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/lcq_tired",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "leicester_cough_duration": {
+        "description": "Total time, in seconds, that the participant took to complete the Leicester Cough Questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/leicester_cough_duration",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "leicester_cough_language": {
+        "description": "Language in which the Leicester Cough Questionnaire was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Leicester Cough Questionnaire (LCQ) Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/leicester_cough_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "leicester_cough_origin": {
+        "description": "Origin of Leicester Cough Questionnaire data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Leicester Cough Questionnaire (LCQ) Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/leicester_cough_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "leicester_cough_session_id": {
+        "description": "Alphanumeric identifier for the specific Leicester Cough Questionnaire session, unique to each questionnaire completion and used to link responses to the corresponding participant visit or recording.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/leicester_cough_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "leicester_cough_via": {
+        "description": "Whether the Leicester Cough Questionnaire was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "Leicester Cough Questionnaire (LCQ) via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_resp_leicester_cough_questionnaire_lcq/items/leicester_cough_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

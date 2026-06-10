@@ -1,0 +1,262 @@
+{
+  "psychiatric_history": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/q_mood_participant_history_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "mph_active_psy_medical_problems": {
+        "description": "Open-ended text field listing any current (active) psychiatric disorders and medical conditions the participant has (e.g., major depression, generalized anxiety disorder, diabetes), including diagnoses and brief descriptors.",
+        "question": {
+          "en": "Please list any active psychiatric problems and medical problems."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_active_psy_medical_problems",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_current_medication": {
+        "description": "Participant-reported current psychiatric medications, listing each medication name, dose (include units, e.g., mg or mcg), and how many times per day it is taken.",
+        "question": {
+          "en": "Please list any current psychiatric medications (to the best of your recollection), including medication names, dosage, and how many times per day."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_current_medication",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_describe_psychotherapy": {
+        "description": "Free-text summary of the participant\u2019s psychotherapy history, including dates or timeframes, reasons for seeking therapy, types of therapy, durations, and any notable outcomes.",
+        "question": {
+          "en": "Please briefly describe your psychotherapy history (e.g., dates, reasons for seeking therapy, etc.)."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_describe_psychotherapy",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_duration": {
+        "description": "Total time, in seconds, that the participant took to complete the questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "mph_hist_psy_medical_problems": {
+        "description": "Free-text list of the participant's past psychiatric diagnoses and medical conditions (e.g., depression, bipolar disorder, hypertension, diabetes).",
+        "question": {
+          "en": "Please list any historical psychiatric problems and medical problems."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_hist_psy_medical_problems",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_language": {
+        "description": "Language in which the mood participant history questionnaire was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Mood Participant History Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "mph_origin": {
+        "description": "Origin of mood participant history data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Mood Participant History Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_prescribed_medication": {
+        "description": "Indicates whether the participant has ever been prescribed medication for mental or emotional problems (e.g., antidepressants, anxiolytics, antipsychotics, mood stabilizers); responses: Yes or No.",
+        "question": {
+          "en": "Have you ever been prescribed medication for mental or emotional problems (e.g., antidepressants, anxiolytics, antipsychotics, mood stabilizers, etc.)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_prescribed_medication",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_previous_medication": {
+        "description": "Participant self-reported list of prior psychiatric medications, including medication names, approximate dates taken, and the reason each was discontinued.",
+        "question": {
+          "en": "Please list any previous psychiatric medications (to the best of your recollection), including medication names,\napproximate dates you were taking them, and why they were discontinued."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_previous_medication",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_see_mental_health_professional": {
+        "description": "Whether the participant has ever received talk therapy from a mental health professional (e.g., social worker, psychiatrist); response typically yes/no.",
+        "question": {
+          "en": "Have you ever seen a mental health professional for talk therapy (could include social workers, psychiatrists, etc.)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_see_mental_health_professional",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_session_id": {
+        "description": "Unique alphanumeric identifier for the participant's session (the specific visit or recording) used to link data to that session.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mph_via": {
+        "description": "Whether the mood participant history questionnaire was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "Mood Participant History via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_participant_history/items/mph_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "vhi10": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/q_generic_voice_handicap_index_vhi10_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "ask_whats_wrong_voice": {
+        "description": "Participant's brief, verbatim description of how others have asked what's wrong with their voice (short free-text response, e.g., \"hoarse,\" \"breathy,\" \"nasal\").",
+        "question": {
+          "en": "People ask, \"What's wrong with your voice?\""
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/ask_whats_wrong_voice",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "left_out_convo": {
+        "description": "Self-reported agreement with the statement \"I feel left out of conversations because of my voice,\" typically rated on a 5-point scale from 0 (never) to 4 (always).",
+        "question": {
+          "en": "I feel left out of conversations because of my voice."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/left_out_convo",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "strain_voice": {
+        "description": "How often the participant feels they must strain to produce their voice, rated on a 0\u20134 scale with higher values indicating greater frequency/severity.",
+        "question": {
+          "en": "I feel as though I have to strain to produce voice."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/strain_voice",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "tough_to_understand": {
+        "description": "How often the respondent\u2019s voice makes it hard for others to understand them in noisy settings, rated on a frequency scale (e.g., never to always).",
+        "question": {
+          "en": "People have difficulty understanding me in a noisy room."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/tough_to_understand",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "vhi_10_calc_score": {
+        "description": "Total Voice Handicap Index-10 (VHI-10) score, calculated as the sum of the 10 items (range 0\u201340 points), with higher scores indicating greater self-perceived voice handicap.",
+        "question": null,
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/vhi_10_calc_score",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "vhi_duration": {
+        "description": "Total time in seconds taken to complete the 10-item Voice Handicap Index (VHI\u201110) questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/vhi_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "vhi_language": {
+        "description": "Language in which the VHI-10 questionnaire was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "VHI-10 Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/vhi_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "vhi_origin": {
+        "description": "Origin of VHI-10 data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "VHI-10 Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/vhi_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "vhi_session_id": {
+        "description": "Unique alphanumeric identifier for this VHI-10 (Voice Handicap Index) assessment session.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/vhi_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "vhi_via": {
+        "description": "Whether the VHI-10 questionnaire was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "VHI-10 via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/vhi_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "voice_clarity": {
+        "description": "Extent to which the participant experiences unpredictable voice clarity, rated on a frequency Likert scale (e.g., never to always).",
+        "question": {
+          "en": "The clarity of my voice is unpredictable."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/voice_clarity",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "voice_difficult_hear": {
+        "description": "Participant's rating of how much their voice makes it difficult for others to hear them, typically scored on a 0\u20134 Likert scale (0 = never, 4 = always).",
+        "question": {
+          "en": "My voice makes it difficult for people to hear me."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/voice_difficult_hear",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "voice_handicapped": {
+        "description": "Self-reported agreement with the statement \"My voice makes me feel handicapped,\" rated on a 5-point scale from \"Never\" to \"Always\" (higher scores indicate greater perceived voice-related handicap).",
+        "question": {
+          "en": "My voice makes me feel handicapped."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/voice_handicapped",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "voice_lose_income": {
+        "description": "Self-reported frequency that the respondent's voice problem causes loss of income, rated 0\u20134 (0 = Never, 1 = Almost never, 2 = Sometimes, 3 = Almost always, 4 = Always).",
+        "question": {
+          "en": "My voice problem causes me to lose income."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/voice_lose_income",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "voice_restrict_social": {
+        "description": "Self-reported agreement that voice problems restrict personal and social life, rated on a 5-point ordinal scale from \"Never\" to \"Always\" (scored 0\u20134).",
+        "question": {
+          "en": "My voice difficulties restrict personal and social life."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/voice_restrict_social",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "voice_upsetting": {
+        "description": "How much the participant is upset by their voice problem, rated on a 0\u20134 Likert scale (0 = never, 1 = almost never, 2 = sometimes, 3 = almost always, 4 = always).",
+        "question": {
+          "en": "My voice problem upsets me."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          },
+          {
+            "name": {
+              "en": "Almost Never"
+            },
+            "value": "almostNever"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Almost Always"
+            },
+            "value": "almostAlways"
+          },
+          {
+            "name": {
+              "en": "Always"
+            },
+            "value": "always"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_voice_handicap_index_vhi10/items/voice_upsetting",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

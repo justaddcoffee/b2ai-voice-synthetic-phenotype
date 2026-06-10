@@ -1,0 +1,1544 @@
+{
+  "unexplained_chronic_cough": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/d_resp_unexplained_chronic_cough_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_ucc_at": {
+        "description": "Indicates whether the participant has undergone any treatment for their unexplained chronic cough (response: Yes/No).",
+        "question": {
+          "en": "Has the participant undergone any treatment for this condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not Certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_at_s": {
+        "description": "Which diagnoses apply to the participant\u2019s unexplained chronic cough\u2014select any and all relevant options from the provided list (multiple selections allowed).",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Therapeutic trial of multimodality speech pathology therapy"
+            },
+            "value": "multimodality_speech_pathology_therapy"
+          },
+          {
+            "name": {
+              "en": "Therapeutic trial of gabapentin/amitriptyline or other neuromodulator"
+            },
+            "value": "neuromodulator"
+          },
+          {
+            "name": {
+              "en": "Unilateral or bilateral superior laryngeal nerve block"
+            },
+            "value": "superior_laryngeal_nerve_block"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_at_s",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_at_s_other": {
+        "description": "Free-text field to specify an \"Other\" diagnosis related to unexplained chronic cough when none of the provided diagnostic options apply.",
+        "question": {
+          "en": "Please Specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_at_s_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_atot": {
+        "description": "Which tests were used to evaluate the participant\u2019s unexplained chronic cough (multiple selections allowed), e.g., chest X\u2011ray or CT, pulmonary function tests (spirometry), ENT/laryngoscopy, 24\u2011hr pH/impedance testing, bronchoscopy, allergy testing, or therapeutic trials (PPI, inhaled steroids).",
+        "question": {
+          "en": "How was it investigated? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Trial of proton pump inhibitor"
+            },
+            "value": "trial_of_proton_pump_inhibitor"
+          },
+          {
+            "name": {
+              "en": "pH-impedance probe or Bravo probe"
+            },
+            "value": "phimpedance_probe_or_bravo_probe"
+          },
+          {
+            "name": {
+              "en": "EGD/TNE"
+            },
+            "value": "egd_or_tne"
+          },
+          {
+            "name": {
+              "en": "Other (H2-blocker, lifestyle change, alginates)"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_atot",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_cuae": {
+        "description": "Indicates whether the participant\u2019s chronic cough remained unexplained after clinical evaluation and any therapeutic interventions (response: Yes/No).",
+        "question": {
+          "en": "Has the chronic cough remained unexplained after evaluation and therapeutic intervention?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_cuae",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_cxcob": {
+        "description": "Lists which characteristics or possible causes of the participant\u2019s unexplained chronic cough apply, recorded as one or more selected options.",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Chest X-ray"
+            },
+            "value": "chest_xray"
+          },
+          {
+            "name": {
+              "en": "CT Chest"
+            },
+            "value": "ct_chest"
+          },
+          {
+            "name": {
+              "en": "Bronchoscopy"
+            },
+            "value": "bronchoscopy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_cxcob",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_gediapc": {
+        "description": "Indicates whether gastro\u2011esophageal disease (e.g., GERD) was investigated as a possible cause of the participant\u2019s cough; responses typically Yes/No/Unknown.",
+        "question": {
+          "en": "Has gastro-esophageal disease been investigated as a possible cause of the cough?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_gediapc",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_hcxob": {
+        "description": "Indicates whether the participant has undergone any of the following procedures: chest x\u2011ray, chest CT, or bronchoscopy (response: Yes/No).",
+        "question": {
+          "en": "Has the participant had a chest x-ray, CT chest or bronchoscopy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hcxob",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_hsoe": {
+        "description": "Whether the participant has a history of tobacco smoking or workplace exposures (e.g., dust, fumes, chemicals), recorded as yes/no/unknown.",
+        "question": {
+          "en": "Does the participant have a history of smoking or occupational exposures?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hsoe",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_hspd": {
+        "description": "Lists any past or current pulmonary diseases the participant has (multiple selections allowed), for example asthma, COPD, bronchiectasis, pulmonary fibrosis, or \"none.\"",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_huatot": {
+        "description": "Indicates whether the participant has undergone any allergy testing or allergy therapy (e.g., skin or blood testing, immunotherapy, or allergy medications); responses typically Yes, No, or Unknown.",
+        "question": {
+          "en": "Has the participant undergone allergy testing or allergy therapy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_huatot",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_hurada": {
+        "description": "Whether the participant underwent evaluation for bronchial hyperresponsiveness and eosinophilic bronchitis (sputum eosinophil count or exhaled nitric oxide) or received a therapeutic corticosteroid trial (Yes/No).",
+        "question": {
+          "en": "Has the participant undergone assessment that includes bronchial hyperresponsiveness and eosinophilic bronchitis (sputum eosinophilia or exhaled nitric oxide), or a therapeutic corticosteroid trial?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hurada",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_huse": {
+        "description": "Indicates whether the participant has undergone spirometry (pulmonary function) testing; expected responses include \"Yes\", \"No\", or \"Unknown.\"",
+        "question": {
+          "en": "Has the participant undergone spirometry evaluation (pulmonary function tests)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_huse",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_oai": {
+        "description": "Whether the participant is currently taking an ACE inhibitor (e.g., lisinopril, captopril), recorded as Yes/No (or Unknown if not known).",
+        "question": {
+          "en": "Is the participant on ACE-inhibitors (example: lisinopril; captopril)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_oai",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_pdapc": {
+        "description": "Indicates whether postnasal drainage was evaluated or treated as a possible cause of the cough (e.g., with nasal sprays or antihistamines); recorded as Yes/No.",
+        "question": {
+          "en": "Has postnasal drainage been addressed as a potential cause of the cough (through nasal sprays and antihistamines)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_pdapc",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_gold_standard_diagnosis": {
+        "description": "Whether the participant has an unexplained chronic cough persisting for more than eight weeks (yes/no).",
+        "question": {
+          "en": "Does the participant have Unxeplained Chronic Cough for  longer than eight weeks?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_persisted",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_rada": {
+        "description": "Result of the RADA diagnostic assessment for unexplained chronic cough, recorded as \"positive\", \"negative\", or \"indeterminate\".",
+        "question": {
+          "en": "Result"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Positive for reactive airway disease"
+            },
+            "value": "positive"
+          },
+          {
+            "name": {
+              "en": "Negative for reactive airway disease"
+            },
+            "value": "negative"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_rada",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ucc_at_s___multimodality_speech_pathology_therapy": {
+        "description": "Indicates whether the participant received a therapeutic trial of multimodality speech pathology therapy (selected = yes; not selected = no).",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Therapeutic trial of multimodality speech pathology therapy"
+            },
+            "value": "multimodality_speech_pathology_therapy"
+          },
+          {
+            "name": {
+              "en": "Therapeutic trial of gabapentin/amitriptyline or other neuromodulator"
+            },
+            "value": "neuromodulator"
+          },
+          {
+            "name": {
+              "en": "Unilateral or bilateral superior laryngeal nerve block"
+            },
+            "value": "superior_laryngeal_nerve_block"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_at_s",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_at_s___neuromodulator": {
+        "description": "Indicates whether the participant reported undergoing a therapeutic trial of gabapentin, amitriptyline, or another neuromodulator for unexplained chronic cough (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Therapeutic trial of multimodality speech pathology therapy"
+            },
+            "value": "multimodality_speech_pathology_therapy"
+          },
+          {
+            "name": {
+              "en": "Therapeutic trial of gabapentin/amitriptyline or other neuromodulator"
+            },
+            "value": "neuromodulator"
+          },
+          {
+            "name": {
+              "en": "Unilateral or bilateral superior laryngeal nerve block"
+            },
+            "value": "superior_laryngeal_nerve_block"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_at_s",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_at_s___other": {
+        "description": "Indicates whether the participant selected \"Other\" as a diagnosis option for unexplained chronic cough; recorded as a checkbox (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Therapeutic trial of multimodality speech pathology therapy"
+            },
+            "value": "multimodality_speech_pathology_therapy"
+          },
+          {
+            "name": {
+              "en": "Therapeutic trial of gabapentin/amitriptyline or other neuromodulator"
+            },
+            "value": "neuromodulator"
+          },
+          {
+            "name": {
+              "en": "Unilateral or bilateral superior laryngeal nerve block"
+            },
+            "value": "superior_laryngeal_nerve_block"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_at_s",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_at_s___superior_laryngeal_nerve_block": {
+        "description": "Indicates whether the participant selected \"Unilateral or bilateral superior laryngeal nerve block\" as an option (yes = selected, no = not selected).",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Therapeutic trial of multimodality speech pathology therapy"
+            },
+            "value": "multimodality_speech_pathology_therapy"
+          },
+          {
+            "name": {
+              "en": "Therapeutic trial of gabapentin/amitriptyline or other neuromodulator"
+            },
+            "value": "neuromodulator"
+          },
+          {
+            "name": {
+              "en": "Unilateral or bilateral superior laryngeal nerve block"
+            },
+            "value": "superior_laryngeal_nerve_block"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_at_s",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_atot___egd_or_tne": {
+        "description": "Indicates whether the participant underwent esophagogastroduodenoscopy (EGD) or transnasal endoscopy (TNE) as part of the diagnostic investigation (present if selected).",
+        "question": {
+          "en": "How was it investigated? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Trial of proton pump inhibitor"
+            },
+            "value": "trial_of_proton_pump_inhibitor"
+          },
+          {
+            "name": {
+              "en": "pH-impedance probe or Bravo probe"
+            },
+            "value": "phimpedance_probe_or_bravo_probe"
+          },
+          {
+            "name": {
+              "en": "EGD/TNE"
+            },
+            "value": "egd_or_tne"
+          },
+          {
+            "name": {
+              "en": "Other (H2-blocker, lifestyle change, alginates)"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_atot",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_atot___other": {
+        "description": "Indicates whether the participant selected \"Other (H2\u2011blocker, lifestyle change, alginates)\" as a method used to investigate their unexplained chronic cough (yes = selected, no = not selected).",
+        "question": {
+          "en": "How was it investigated? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Trial of proton pump inhibitor"
+            },
+            "value": "trial_of_proton_pump_inhibitor"
+          },
+          {
+            "name": {
+              "en": "pH-impedance probe or Bravo probe"
+            },
+            "value": "phimpedance_probe_or_bravo_probe"
+          },
+          {
+            "name": {
+              "en": "EGD/TNE"
+            },
+            "value": "egd_or_tne"
+          },
+          {
+            "name": {
+              "en": "Other (H2-blocker, lifestyle change, alginates)"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_atot",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_atot___phimpedance_probe_or_bravo_probe": {
+        "description": "Indicates whether a pH-impedance probe or Bravo probe was used to investigate the participant\u2019s condition (option selected = yes, unselected = no).",
+        "question": {
+          "en": "How was it investigated? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Trial of proton pump inhibitor"
+            },
+            "value": "trial_of_proton_pump_inhibitor"
+          },
+          {
+            "name": {
+              "en": "pH-impedance probe or Bravo probe"
+            },
+            "value": "phimpedance_probe_or_bravo_probe"
+          },
+          {
+            "name": {
+              "en": "EGD/TNE"
+            },
+            "value": "egd_or_tne"
+          },
+          {
+            "name": {
+              "en": "Other (H2-blocker, lifestyle change, alginates)"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_atot",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_atot___trial_of_proton_pump_inhibitor": {
+        "description": "Indicates whether a therapeutic trial of a proton pump inhibitor was used as part of the investigation of the participant\u2019s unexplained chronic cough (checked = yes).",
+        "question": {
+          "en": "How was it investigated? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Trial of proton pump inhibitor"
+            },
+            "value": "trial_of_proton_pump_inhibitor"
+          },
+          {
+            "name": {
+              "en": "pH-impedance probe or Bravo probe"
+            },
+            "value": "phimpedance_probe_or_bravo_probe"
+          },
+          {
+            "name": {
+              "en": "EGD/TNE"
+            },
+            "value": "egd_or_tne"
+          },
+          {
+            "name": {
+              "en": "Other (H2-blocker, lifestyle change, alginates)"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_atot",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_cxcob___bronchoscopy": {
+        "description": "Indicates whether the participant selected \"Bronchoscopy\" (checked = yes, unchecked = no) as a chosen option for the diagnosis/assessment of unexplained chronic cough.",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Chest X-ray"
+            },
+            "value": "chest_xray"
+          },
+          {
+            "name": {
+              "en": "CT Chest"
+            },
+            "value": "ct_chest"
+          },
+          {
+            "name": {
+              "en": "Bronchoscopy"
+            },
+            "value": "bronchoscopy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_cxcob",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_cxcob___chest_xray": {
+        "description": "Indicates whether the participant selected \"Chest X\u2011ray\" as a response option for the diagnosis question about unexplained chronic cough (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Chest X-ray"
+            },
+            "value": "chest_xray"
+          },
+          {
+            "name": {
+              "en": "CT Chest"
+            },
+            "value": "ct_chest"
+          },
+          {
+            "name": {
+              "en": "Bronchoscopy"
+            },
+            "value": "bronchoscopy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_cxcob",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_cxcob___ct_chest": {
+        "description": "Indicates whether the participant selected \"CT Chest\" (chest CT scan) as a diagnostic option\u2014checked if selected, unchecked if not.",
+        "question": {
+          "en": "Select all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Chest X-ray"
+            },
+            "value": "chest_xray"
+          },
+          {
+            "name": {
+              "en": "CT Chest"
+            },
+            "value": "ct_chest"
+          },
+          {
+            "name": {
+              "en": "Bronchoscopy"
+            },
+            "value": "bronchoscopy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_cxcob",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___asthma": {
+        "description": "Binary flag indicating whether the participant selected \"Asthma\" as a reported pulmonary disease (1 = selected/yes, 0 = not selected/no).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___bronchiectasis": {
+        "description": "Indicates whether the participant reported a history of bronchiectasis as a pulmonary disease (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___copd": {
+        "description": "Indicates whether the participant reported a history of chronic obstructive pulmonary disease (COPD) as a pulmonary diagnosis (checkbox: yes if selected, no if not).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___idiopathic_pulmonary_fibrosis": {
+        "description": "Indicates whether the participant reported a history of idiopathic pulmonary fibrosis as a pulmonary disease (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___lung_cancer": {
+        "description": "Indicates whether the participant reported a history of lung cancer (checked = yes; unchecked = no).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___other": {
+        "description": "Indicates whether the participant selected \"Other\" for the question \"Does the participant have a history of pulmonary disease? (Select all that apply)\" (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___pulmonary_granuloma": {
+        "description": "Indicates whether the participant has a history of pulmonary granuloma (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_ucc_hspd___tb_infection": {
+        "description": "Indicates whether the participant reported a history of tuberculosis (TB) infection as a pulmonary disease (checkbox: selected = reported, not selected = not reported).",
+        "question": {
+          "en": "Does the participant have a history of pulmonary disease? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Lung cancer"
+            },
+            "value": "lung_cancer"
+          },
+          {
+            "name": {
+              "en": "COPD"
+            },
+            "value": "copd"
+          },
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          },
+          {
+            "name": {
+              "en": "TB infection"
+            },
+            "value": "tb_infection"
+          },
+          {
+            "name": {
+              "en": "Bronchiectasis"
+            },
+            "value": "bronchiectasis"
+          },
+          {
+            "name": {
+              "en": "Pulmonary granuloma"
+            },
+            "value": "pulmonary_granuloma"
+          },
+          {
+            "name": {
+              "en": "Idiopathic pulmonary fibrosis"
+            },
+            "value": "idiopathic_pulmonary_fibrosis"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_resp_unexplained_chronic_cough/items/diagnosis_ucc_hspd",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      }
+    }
+  }
+}

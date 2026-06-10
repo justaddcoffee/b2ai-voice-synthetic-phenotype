@@ -1,0 +1,55 @@
+{
+  "pediatric_healthy": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_d_healthy_developmentallytypical_childre/pediatric_d_healthy_developmentallytypical_childre_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_healthy_developmentally_typical_children_ci": {
+        "description": "Indicates whether the child is currently healthy and developmentally typical based on clinical assessment (yes/no, with option for unknown), i.e., whether a visit code such as ICD\u201110 Z00.129 would apply.",
+        "question": {
+          "en": "Can you confirm that based on the current clinical status this child is healthy and developmentally-typical at this time? (e.g., could this code (ICD 10 Z00. 129) be applied for a visit at this time)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_d_healthy_developmentallytypical_childre/items/diagnosis_healthy_developmentally_typical_children_ci",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

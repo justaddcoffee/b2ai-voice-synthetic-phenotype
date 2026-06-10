@@ -1,0 +1,59 @@
+participant_id	session_id	stroop_duration	stroop_item_color_1	stroop_item_color_10	stroop_item_color_11	stroop_item_color_12	stroop_item_color_13	stroop_item_color_14	stroop_item_color_15	stroop_item_color_2	stroop_item_color_3	stroop_item_color_4	stroop_item_color_5	stroop_item_color_6	stroop_item_color_7	stroop_item_color_8	stroop_item_color_9	stroop_item_correct_1	stroop_item_correct_10	stroop_item_correct_11	stroop_item_correct_12	stroop_item_correct_13	stroop_item_correct_14	stroop_item_correct_15	stroop_item_correct_2	stroop_item_correct_3	stroop_item_correct_4	stroop_item_correct_5	stroop_item_correct_6	stroop_item_correct_7	stroop_item_correct_8	stroop_item_correct_9	stroop_item_stimulus_1	stroop_item_stimulus_10	stroop_item_stimulus_11	stroop_item_stimulus_12	stroop_item_stimulus_13	stroop_item_stimulus_14	stroop_item_stimulus_15	stroop_item_stimulus_2	stroop_item_stimulus_3	stroop_item_stimulus_4	stroop_item_stimulus_5	stroop_item_stimulus_6	stroop_item_stimulus_7	stroop_item_stimulus_8	stroop_item_stimulus_9	stroop_item_time_1	stroop_item_time_10	stroop_item_time_11	stroop_item_time_12	stroop_item_time_13	stroop_item_time_14	stroop_item_time_15	stroop_item_time_2	stroop_item_time_3	stroop_item_time_4	stroop_item_time_5	stroop_item_time_6	stroop_item_time_7	stroop_item_time_8	stroop_item_time_9	stroop_language	stroop_origin	stroop_recording_acoustic_task_id	stroop_session_id	stroop_via
+e5f51e03-8083-4325-b8f3-19bf35bfa2e5	ses-baseline																																															0.0																			
+7f10bd3f-cbf9-4875-9716-308af292d058	ses-baseline																																		blue																																
+93e51af0-bff0-43de-a061-f744f2bc2c6f	ses-baseline																																						purple																												
+ecc63817-d3f5-4766-893c-d47b8382e96d	ses-baseline																																												green																						
+1b07b18b-26f9-405b-a466-29442306a7fe	ses-baseline																																								blue																										
+daa7c187-8f36-4b2a-a4bc-7d2c3f6f09b2	ses-baseline																																				brown																														
+48292811-cb0d-43f6-90f9-86ce25e3b7da	ses-baseline																																									blue																									
+4c55b481-e8a5-41fe-94c3-61d64f7a0ae2	ses-baseline																																	red																																	
+b064fa6f-e663-4cba-8a21-6f627d78037b	ses-baseline																																																											30.0							
+a33afb95-ab9b-4729-af0d-c64649f63669	ses-baseline																																					red																													
+28cc3eda-66eb-4731-b5fa-e59f2cbaf801	ses-baseline																																																												35.0						
+e5f51e03-8083-4325-b8f3-19bf35bfa2e5	B0AE4C93-435B-4B1D-989D-4085644771A0																																																																	B0AE4C93-435B-4B1D-989D-4085644771A0	
+324cd5d0-9234-478b-b418-936cdcb81ad7	ses-baseline												purple																																																						
+b0447797-b571-436d-9d6e-bbff73bcc2de	ses-baseline	154.0																																																																	
+ba749edd-38d9-4f87-8742-c71010177050	ses-baseline																																										green																								
+9227a6c1-33e3-4c0a-980c-47529f63ada4	ses-baseline																																																					70.0													
+4ce6a1af-c123-41b7-a438-c58a41d1a3d7	ses-baseline													red																																																					
+3a744c68-53bc-438b-b5c8-7525150504d9	ses-baseline																																	blue														0.0																			
+2495936e-6c52-414f-af58-6e0d0abca13a	ses-baseline	155.0																																																																	
+daa7c187-8f36-4b2a-a4bc-7d2c3f6f09b2	ses-baseline																																																					70.0													
+c9b77a28-1257-451b-aed2-06b038c19d2e	ses-baseline																																																	50.0										30.0							
+2b1c662a-59e0-4b69-9161-a2fd4636890b	ses-baseline																																																																1ABCE68E-F660-4DE2-8871-BAB98A813C48		
+efd153f9-bf8a-4520-a4d0-2b52c735449b	ses-baseline					green																																																													
+3667f1d6-e11a-4c36-b14d-c52976890cc9	ses-baseline				purple																																																														
+fa6befa4-dece-4987-8612-67572aa6234b	ses-baseline									blue																																																									
+b55bad76-91e4-45e9-8f57-51cdb31c6a3c	ses-baseline																																	brown																																	
+3a744c68-53bc-438b-b5c8-7525150504d9	ses-baseline									blue																																																									
+8598874d-aca2-45ec-8340-445eda830a83	ses-baseline																																																													40.0					
+5da3c0da-f5d0-45cb-a352-cacf58b5d9ef	ses-baseline											purple																																																							
+ec0d9ed5-0083-4ff7-af85-7ddcc1e5142c	ses-baseline						red																																																												
+5514fa1d-0551-46b5-aac2-30f6cf0e06f3	ses-baseline																																																							10.0											
+c275eec0-367b-49e1-96ba-73a349df3361	ses-baseline										red																																																								
+5fc4f3e1-24a5-4749-993a-d56a4e3c1e7c	ses-baseline																																			blue																															
+28cc3eda-66eb-4731-b5fa-e59f2cbaf801	ses-baseline			green																																																															
+b05c05d8-9531-4538-95a3-07008cec31b9	ses-baseline																																																	50.0																	
+3132b52d-a9f8-4ebe-bf19-bab838f8c96b	ses-baseline					brown																																																													
+fef8f989-e8a1-429e-8406-679f47215263	ses-baseline					green																																																													
+531b6b20-3a51-465f-a885-c5ed941ec4ab	ses-baseline			green										green																																																					
+be90540d-b349-4244-99ad-7fe92067a590	ses-baseline																																	brown																																	
+8ebb9893-bc28-46df-bf50-562c5b60bf5d	09E64686-7FEC-4A52-A62B-B0F1CF266B2C																																																																	09E64686-7FEC-4A52-A62B-B0F1CF266B2C	
+341e583a-eb2a-474b-b30d-a7b025765847	ses-baseline																																																				65.0														
+f1dca83e-750d-4eb8-9e27-45b93b9dd5ae	ses-baseline											purple																																																							
+e60414b2-5541-47ca-893c-984a5c7296eb	ses-baseline								purple																																																										
+5563d805-d9ba-4c30-bf94-a55bb277132e	ses-baseline																green																																																		
+29ff3e95-6edc-413d-8fa3-ddc34fb02a52	ses-baseline																																																									20.0									
+133372ef-aab7-4c8e-8ec5-d042408b14b2	ses-baseline																																																										25.0								
+9227a6c1-33e3-4c0a-980c-47529f63ada4	ses-baseline																																						red																												
+6d4032aa-a74a-4991-99dc-e7fa5cfd8d64	ses-baseline																																																			60.0															
+ba749edd-38d9-4f87-8742-c71010177050	ses-baseline																																																												35.0						
+49d831ec-f348-43de-8202-15f659196b02	ses-baseline														brown																																																				
+3a744c68-53bc-438b-b5c8-7525150504d9	ses-baseline																																										oooo																								
+68e4e374-f442-435f-8fd4-8a7c7023732a	ses-baseline									green																																																									
+858195ee-f541-4fe3-914f-dfbf3b374fae	ses-baseline															purple																																																			
+a6772d59-3a27-44bb-b49a-eff195e22de3	ses-baseline			green																																																60.0															
+e2c46f82-a12c-4c5d-81f4-309235700f02	ses-baseline						brown																																																												
+57a6b97b-7e36-40dd-9845-55ce7f218a60	ses-baseline																																																					70.0													
+0ee1e1e1-0e86-42cc-9e9d-2cafd9f1e01c	ses-baseline																																								red																										
+8e9349f8-64f6-4558-ac9b-4d15c7649a80	ses-baseline																																			purple																															

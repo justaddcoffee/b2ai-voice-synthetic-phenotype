@@ -1,0 +1,1124 @@
+{
+  "glottic_insufficiency": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/d_voice_glottic_insufficiency_presbyphonia_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_gi_gold_standard_diagnosis": {
+        "description": "Indicates whether glottic insufficiency was confirmed on laryngoscopy or stroboscopy (response: Yes/No).",
+        "question": {
+          "en": "Does the participant have glottic insufficiency confirmed by laryngoscopy/stroboscopy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnois_gi_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_d": {
+        "description": "Primary clinician diagnosis of glottic insufficiency (type of vocal fold closure impairment), for example presbyphonia, vocal fold atrophy, or vocal fold paralysis.",
+        "question": {
+          "en": "What is the glottic insufficiency diagnosis?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal fold atrophy related to aging (Presbyphonia)"
+            },
+            "value": "vocalFoldAtrophyRelatedToAging"
+          },
+          {
+            "name": {
+              "en": "Vocal fold atrophy related to other cause"
+            },
+            "value": "vocalFoldAtrophyRelatedToOtherCause"
+          },
+          {
+            "name": {
+              "en": "Bilateral sulcus"
+            },
+            "value": "bilateralSulcus"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_d",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_d_aoc": {
+        "description": "Clinical diagnosis of the type or cause of glottic insufficiency (e.g., presbyphonia/vocal fold atrophy, unilateral or bilateral vocal fold paralysis or paresis, scarring/immobility, or other).",
+        "question": {
+          "en": "What is the glottic insufficiency diagnosis?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Severe illness"
+            },
+            "value": "severeIllness"
+          },
+          {
+            "name": {
+              "en": "Rapid weight loss"
+            },
+            "value": "rapidWeightLoss"
+          },
+          {
+            "name": {
+              "en": "Hormonal changes"
+            },
+            "value": "hormonalChanges"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_d_aoc",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_d_aoc_other": {
+        "description": "Free-text entry to specify any \"Other\" diagnosis related to glottic insufficiency or presbyphonia when the predefined diagnosis options do not apply.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_d_aoc_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_d_other": {
+        "description": "If the participant's glottic insufficiency or presbyphonia diagnosis is not listed among the options, enter the specific diagnosis here as free-text.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_d_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_b_1": {
+        "description": "Clinician-rated degree of breathiness in the patient's voice, recorded on an ordinal scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_b_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_gi_degree_b_2": {
+        "description": "Perceptual degree of breathiness in the participant\u2019s voice, rated qualitatively (e.g., none, mild, moderate, or severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_b_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_comments": {
+        "description": "Free-text comments describing the participant\u2019s vocal resonance during assessment (for example: hypernasal, hyponasal, cul-de-sac, mixed, or normal).",
+        "question": {
+          "en": "Comments about resonance"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Normal"
+            },
+            "value": "normal"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_comments",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_comments_other": {
+        "description": "Free-text field to specify any other comments about the degree of glottic insufficiency/presbyphonia that are not covered by the provided response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_comments_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_comments_other_2": {
+        "description": "Free-text notes capturing any additional voice features observed, for example diplophonia, vocal fry, falsetto, asthenia, aphonia, pitch instability, tremor, or a wet/gurgly quality, or other relevant descriptors.",
+        "question": {
+          "en": "Additional Features\n(for example, diplophonia, fry, falsetto, asthenia, aphonia, pitch instability, tremor, wet/gurgly, or other relevant terms):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_comments_other_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_l_1": {
+        "description": "Clinician-rated loudness of the patient's voice during assessment, recorded as a categorical severity score (e.g., normal, mildly reduced, moderately reduced, severely reduced).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_l_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_gi_degree_l_2": {
+        "description": "Clinician-rated vocal loudness during the assessment, recorded categorically (e.g., normal, decreased/soft, or increased/loud).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_l_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_l_nature": {
+        "description": "Describes the nature of the loudness abnormality in the voice, using categorical descriptors such as decreased (soft), increased (loud), or variable/intermittent.",
+        "question": {
+          "en": "Loudness\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_l_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_legend": {
+        "description": "Legend mapping shorthand codes for the degree of glottic insufficiency/presbyphonia: C = Consistent, I = Intermittent, MI = Mildly Deviant, MO = Moderately Deviant, SE = Severely Deviant.",
+        "question": {
+          "en": "Legend:\u00a0C- Sonsistent I = IntermittentMI = Mildly DeviantMO = Moderately DeviantSE = Severely Deviant"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_legend",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_os_1": {
+        "description": "Clinician-assessed overall severity of glottic insufficiency/presbyphonia for the visit, recorded as a categorical rating (e.g., none, mild, moderate, or severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_os_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_gi_degree_os_2": {
+        "description": "Overall severity of glottic insufficiency/presbyphonia, recorded as an ordinal rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_os_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_p_1": {
+        "description": "Perceptual pitch of the voice, rated as normal, high (elevated), or low (lowered) relative to expected norms.",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_p_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_gi_degree_p_2": {
+        "description": "Pitch \u2014 the clinician- or patient-assessed voice pitch, recorded categorically as low, normal, or high.",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_p_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_p_nature": {
+        "description": "Describes the nature of any pitch abnormality in the voice, e.g., increased (high), decreased (low), monotone, or variable/unstable.",
+        "question": {
+          "en": "Pitch\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_p_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_r_1": {
+        "description": "Clinician-rated degree of voice roughness, recorded on an ordinal severity scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_r_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_gi_degree_r_2": {
+        "description": "Clinician-rated perceptual severity of vocal roughness, recorded on a categorical severity scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_r_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_s_1": {
+        "description": "Observer-rated degree of vocal strain during phonation, recorded categorically (none, mild, moderate, or severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_s_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_gi_degree_s_2": {
+        "description": "Degree of vocal strain associated with glottic insufficiency/presbyphonia, recorded as a categorical severity rating (none, mild, moderate, or severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_s_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_degree_text": {
+        "description": "Clinician-rated degree of dysphonia using the CAPE-V visual analog scale (0\u2013100, with higher scores indicating greater voice severity).",
+        "question": {
+          "en": "Degree of dysphonia\n\nCAPE-V scale"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_degree_text",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_dogg": {
+        "description": "Estimated degree of glottic gap observed during phonation on laryngoscopy, recorded as a categorical rating (e.g., none, minimal, mild, moderate, severe).",
+        "question": {
+          "en": "Please assess degree of glottic gap:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Small"
+            },
+            "value": "small"
+          },
+          {
+            "name": {
+              "en": "Moderate"
+            },
+            "value": "moderate"
+          },
+          {
+            "name": {
+              "en": "Large"
+            },
+            "value": "large"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_dogg",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_slogg": {
+        "description": "Multi-select field recording the observed shape and location of the glottic gap on laryngoscopic exam (e.g., anterior, posterior, midline, hourglass/spindle, or irregular), allowing multiple selections.",
+        "question": {
+          "en": "Please assess shape/location of glottic gap. Choose all that apply."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Spindle shaped"
+            },
+            "value": "spindle_shaped"
+          },
+          {
+            "name": {
+              "en": "Anterior Glottic gap"
+            },
+            "value": "anterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Posterior glottic gap"
+            },
+            "value": "posterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Asymmetric"
+            },
+            "value": "asymmetric"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_slogg",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_treatment": {
+        "description": "Indicates whether the participant has received any treatment for their glottic insufficiency/presbyphonia (e.g., voice therapy, surgery, injections), typically recorded as Yes or No (with possible Unknown/Not applicable).",
+        "question": {
+          "en": "Has the participant undergone any treatment for their condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_treatment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_treatment_other": {
+        "description": "Free-text entry specifying the \"Other\" treatment for glottic insufficiency/presbyphonia when the provided treatment options do not apply.",
+        "question": {
+          "en": "Other, please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_treatment_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_gi_treatment_select": {
+        "description": "List of treatments the participant has received for glottic insufficiency/presbyphonia, allowing multiple selections (e.g., voice therapy, vocal fold injection, medialization surgery, none, or other).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Injection laryngoplasty"
+            },
+            "value": "injection_laryngoplasty"
+          },
+          {
+            "name": {
+              "en": "Bilateral medialization thyroplasty"
+            },
+            "value": "bilateral_medialization_thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_slogg___anterior_glottic_gap": {
+        "description": "Indicates whether an anterior glottic gap\u2014an opening at the front of the vocal folds\u2014was observed during assessment of glottic gap shape/location (checkbox: selected = yes).",
+        "question": {
+          "en": "Please assess shape/location of glottic gap. Choose all that apply."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Spindle shaped"
+            },
+            "value": "spindle_shaped"
+          },
+          {
+            "name": {
+              "en": "Anterior Glottic gap"
+            },
+            "value": "anterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Posterior glottic gap"
+            },
+            "value": "posterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Asymmetric"
+            },
+            "value": "asymmetric"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_slogg",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_slogg___asymmetric": {
+        "description": "Indicates whether the glottic gap was assessed as asymmetric (checkbox; selected = asymmetric present, not selected = absent/not indicated).",
+        "question": {
+          "en": "Please assess shape/location of glottic gap. Choose all that apply."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Spindle shaped"
+            },
+            "value": "spindle_shaped"
+          },
+          {
+            "name": {
+              "en": "Anterior Glottic gap"
+            },
+            "value": "anterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Posterior glottic gap"
+            },
+            "value": "posterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Asymmetric"
+            },
+            "value": "asymmetric"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_slogg",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_slogg___posterior_glottic_gap": {
+        "description": "Indicates whether a posterior glottic gap (a gap at the back/posterior part of the vocal folds) was identified as the shape/location of the glottic gap, recorded as present or absent.",
+        "question": {
+          "en": "Please assess shape/location of glottic gap. Choose all that apply."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Spindle shaped"
+            },
+            "value": "spindle_shaped"
+          },
+          {
+            "name": {
+              "en": "Anterior Glottic gap"
+            },
+            "value": "anterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Posterior glottic gap"
+            },
+            "value": "posterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Asymmetric"
+            },
+            "value": "asymmetric"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_slogg",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_slogg___spindle_shaped": {
+        "description": "Indicates whether the glottic gap was recorded as spindle-shaped (narrowest at the middle and wider at the ends), captured as checked = present or unchecked = absent.",
+        "question": {
+          "en": "Please assess shape/location of glottic gap. Choose all that apply."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Spindle shaped"
+            },
+            "value": "spindle_shaped"
+          },
+          {
+            "name": {
+              "en": "Anterior Glottic gap"
+            },
+            "value": "anterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Posterior glottic gap"
+            },
+            "value": "posterior_glottic_gap"
+          },
+          {
+            "name": {
+              "en": "Asymmetric"
+            },
+            "value": "asymmetric"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_slogg",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_treatment_select___bilateral_medialization_thyroplasty": {
+        "description": "Checkbox indicating whether the participant selected \"Bilateral medialization thyroplasty\" as a reported treatment for glottic insufficiency (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Injection laryngoplasty"
+            },
+            "value": "injection_laryngoplasty"
+          },
+          {
+            "name": {
+              "en": "Bilateral medialization thyroplasty"
+            },
+            "value": "bilateral_medialization_thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_treatment_select___injection_laryngoplasty": {
+        "description": "Indicates whether the participant selected \"Injection laryngoplasty\" as a treatment option for glottic insufficiency/presbyphonia (yes = selected, no = not selected).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Injection laryngoplasty"
+            },
+            "value": "injection_laryngoplasty"
+          },
+          {
+            "name": {
+              "en": "Bilateral medialization thyroplasty"
+            },
+            "value": "bilateral_medialization_thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_treatment_select___other": {
+        "description": "Indicates whether the participant selected \"Other\" as a treatment option for glottic insufficiency/presbyphonia in the multi-select diagnosis_gi_treatment_select question (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Injection laryngoplasty"
+            },
+            "value": "injection_laryngoplasty"
+          },
+          {
+            "name": {
+              "en": "Bilateral medialization thyroplasty"
+            },
+            "value": "bilateral_medialization_thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_gi_treatment_select___voice_or_speech_therapy": {
+        "description": "Indicates whether the participant selected \"Voice/speech therapy\" as a treatment option (yes = selected, no = not selected).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Injection laryngoplasty"
+            },
+            "value": "injection_laryngoplasty"
+          },
+          {
+            "name": {
+              "en": "Bilateral medialization thyroplasty"
+            },
+            "value": "bilateral_medialization_thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_glottic_insufficiency_presbyphonia/items/diagnosis_gi_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      }
+    }
+  }
+}

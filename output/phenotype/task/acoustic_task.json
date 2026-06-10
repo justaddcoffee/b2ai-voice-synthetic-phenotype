@@ -1,0 +1,207 @@
+{
+  "acoustic_task": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/acoustic_task_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "acoustic_task_cohort": {
+        "description": "Participant's cohort assignment for the acoustic task, recorded as a categorical label (e.g., \"Cohort A\", \"Cohort B\", \"pilot\").",
+        "question": {
+          "en": "Acoustic Task Cohort"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_cohort",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "acoustic_task_duration": {
+        "description": "Total length of the acoustic task recording, measured in seconds.",
+        "question": {
+          "en": "Acoustic Task Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "acoustic_task_id": {
+        "description": "Alphanumeric identifier for the specific acoustic task performed during the session (e.g., sustained vowel phonation, read passage, sentence repetition).",
+        "question": {
+          "en": "Acoustic Task ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "acoustic_task_language": {
+        "description": "Language in which the acoustic task was administered (1 = English; 3 = Spanish); populated automatically by the system.",
+        "question": {
+          "en": "Acoustic Task Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "acoustic_task_name": {
+        "description": "Short descriptive name of the acoustic task performed during the recording (e.g., \"sustained vowel,\" \"reading passage,\" \"spontaneous speech,\" or \"diadochokinetic syllables\").",
+        "question": {
+          "en": "Acoustic Task Name"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_name",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "acoustic_task_origin": {
+        "description": "Origin of acoustic task data collection \u2014 Bridge2AI mobile app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Acoustic Task Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "acoustic_task_session_id": {
+        "description": "Unique alphanumeric identifier for the participant session/visit during which the acoustic task was recorded, used to link recordings and data from the same session.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "acoustic_task_status": {
+        "description": "Indicates the completion status of the participant's acoustic task, with typical responses such as completed, in progress, not started, or failed.",
+        "question": {
+          "en": "Acoustic Task Status"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Skipped"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Completed"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_status",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "acoustic_task_via": {
+        "description": "Whether the acoustic task was completed by a data collector on the participant's behalf (dataCollector) or directly by the participant (participant); populated automatically.",
+        "question": {
+          "en": "Acoustic Task via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/acoustic_task/items/acoustic_task_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

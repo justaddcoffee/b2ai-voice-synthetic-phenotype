@@ -1,0 +1,2206 @@
+{
+  "stroop": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/q_neuro_wordcolor_stroop_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "stroop_duration": {
+        "description": "Total time to complete the word\u2013color Stroop questionnaire, recorded as a numeric value in seconds.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_duration",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_1": {
+        "description": "Color (ink) of the first Stroop stimulus, recorded as a color name (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 1\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_1",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_10": {
+        "description": "Color of the text displayed for Stroop task item 10, recorded as a color label (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 10\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_10",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_11": {
+        "description": "Name of the ink color displayed for stimulus/item 11 in the Stroop task (recorded as a color name, e.g., red, blue, green, yellow).",
+        "question": {
+          "en": "Item 11\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_11",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_12": {
+        "description": "Color of item 12 in the word\u2013color Stroop task, recorded as a color name (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 12\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_12",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_13": {
+        "description": "Color of Stroop item 13 as presented during the task, recorded as a color name (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 13\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_13",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_14": {
+        "description": "Color of Stroop task item 14, recorded as the displayed color name (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 14\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_14",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_15": {
+        "description": "The displayed ink color for Stroop task item 15, recorded as a categorical value (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 15\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_15",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_2": {
+        "description": "Ink color displayed for Stroop task item 2, recorded as a color name (e.g., \"red\", \"green\", \"blue\", \"yellow\").",
+        "question": {
+          "en": "Item 2\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_3": {
+        "description": "Displayed ink color of the third Stroop task item, recorded as a color name (e.g., red, blue, green, yellow).",
+        "question": {
+          "en": "Item 3\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_3",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_4": {
+        "description": "Displayed color of the fourth Stroop task item, recorded as a color name (e.g., red, blue, green, yellow).",
+        "question": {
+          "en": "Item 4\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_4",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_5": {
+        "description": "The ink color of Stroop task item 5, recorded as a color name (e.g., red, blue, green, yellow).",
+        "question": {
+          "en": "Item 5\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_5",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_6": {
+        "description": "Ink/printed color of Stroop task item 6 as presented, recorded using color names (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 6\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_6",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_7": {
+        "description": "Color of the stimulus for item 7 in the word\u2013color Stroop task, recorded as a categorical label (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 7\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_7",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_8": {
+        "description": "Color of the stimulus for Stroop item 8, recorded as a color name (e.g., \"red\", \"blue\", \"green\", \"yellow\").",
+        "question": {
+          "en": "Item 8\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_8",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_color_9": {
+        "description": "The ink color of the 9th Stroop stimulus, recorded as the color name (e.g., red, green, blue, yellow).",
+        "question": {
+          "en": "Item 9\nColor"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_color_9",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_1": {
+        "description": "Whether the participant's response to item 1 of the word\u2013color Stroop task was correct, recorded as a binary value (e.g., 1 = correct, 0 = incorrect or Yes/No).",
+        "question": {
+          "en": "Item 1\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_1",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_10": {
+        "description": "Indicates whether the participant's response to Stroop task item 10 was correct, recorded as a binary value (correct vs. incorrect, e.g., 1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 10\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_10",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_11": {
+        "description": "Whether the participant's response to item 11 of the word\u2013color Stroop task was correct (1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 11\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_11",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_12": {
+        "description": "Whether the participant's response to Stroop task item 12 was correct (binary: correct vs. incorrect; often coded 1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 12\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_12",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_13": {
+        "description": "Indicates whether the participant's response to Stroop task item 13 was correct (binary: 1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 13\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_13",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_14": {
+        "description": "Indicates whether the participant responded correctly to Stroop task item 14 (1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 14\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_14",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_15": {
+        "description": "Indicates whether the participant's response to Stroop task item 15 was correct (binary: yes/no; commonly coded 1=correct, 0=incorrect).",
+        "question": {
+          "en": "Item 15\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_15",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_2": {
+        "description": "Binary indicator of whether the participant's response to Stroop test item 2 was correct (correct vs. incorrect; often recorded as 1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 2\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_3": {
+        "description": "Indicates whether the participant's response to Item 3 of the word\u2013color Stroop task was correct (Yes/No).",
+        "question": {
+          "en": "Item 3\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_3",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_4": {
+        "description": "Indicates whether the participant\u2019s response to Stroop task item 4 was correct, recorded as a binary value (1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 4\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_4",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_5": {
+        "description": "Whether the participant's response to item 5 of the word\u2013color Stroop task was correct (binary: correct vs. incorrect; typically recorded as Yes/No or 1/0).",
+        "question": {
+          "en": "Item 5\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_5",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_6": {
+        "description": "Whether the participant's response to Stroop task item 6 was correct, recorded as a binary value (correct vs. incorrect).",
+        "question": {
+          "en": "Item 6\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_6",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_7": {
+        "description": "Indicates whether the participant's response to Stroop test item 7 was correct (yes/no; correct/incorrect).",
+        "question": {
+          "en": "Item 7\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_7",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_8": {
+        "description": "Indicator of whether the participant's response to Stroop task item 8 was correct (yes/no).",
+        "question": {
+          "en": "Item 8\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_8",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_correct_9": {
+        "description": "Indicates whether the participant's response to Stroop test item 9 was correct (binary; 1 = correct, 0 = incorrect).",
+        "question": {
+          "en": "Item 9\nCorrect?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_correct_9",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_1": {
+        "description": "Text string recording the stimulus presented for Stroop item 1 (e.g., the printed word and/or its ink color, such as \"RED\" shown in blue).",
+        "question": {
+          "en": "Item 1\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_1",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_10": {
+        "description": "The stimulus shown on Stroop trial 10, recorded as the displayed word and its font color (e.g., word=\"RED\", color=\"blue\").",
+        "question": {
+          "en": "Item 10\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_10",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_11": {
+        "description": "Text of the stimulus presented on Stroop task item 11 (e.g., the displayed word and/or its font color), recorded as a text string.",
+        "question": {
+          "en": "Item 11\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_11",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_12": {
+        "description": "The stimulus presented on item 12 of the Stroop word\u2013color task, recorded as the displayed word or ink color label (for example \"RED\" or \"blue\").",
+        "question": {
+          "en": "Item 12\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_12",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_13": {
+        "description": "The stimulus presented on Stroop task trial 13, recorded as a text string describing the displayed word and its ink color (e.g., \"BLUE in red\").",
+        "question": {
+          "en": "Item 13\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_13",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_14": {
+        "description": "The exact stimulus presented for item 14 of the word\u2013color Stroop task, recorded as the displayed text or color label (string).",
+        "question": {
+          "en": "Item 14\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_14",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_15": {
+        "description": "The text of the stimulus presented on Stroop task item 15 (e.g., the displayed word or color name).",
+        "question": {
+          "en": "Item 15\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_15",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_2": {
+        "description": "The stimulus presented for Stroop task item 2, recorded as the displayed word or colored text (text string).",
+        "question": {
+          "en": "Item 2\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_3": {
+        "description": "The text of the stimulus presented for item 3 of the word\u2013color Stroop task (e.g., the displayed word or color name), recorded as a text string.",
+        "question": {
+          "en": "Item 3\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_3",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_4": {
+        "description": "The stimulus shown on Stroop task item 4, recorded as the displayed text or color label (string), e.g., a color word such as \"RED\" or a color patch identifier.",
+        "question": {
+          "en": "Item 4\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_4",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_5": {
+        "description": "The stimulus shown for item 5 of the Stroop word\u2013color task, recorded as the displayed word or color name (text).",
+        "question": {
+          "en": "Item 5\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_5",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_6": {
+        "description": "The stimulus shown for Stroop task item 6, recorded as the displayed content (for example the color word and/or its ink color).",
+        "question": {
+          "en": "Item 6\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_6",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_7": {
+        "description": "The stimulus shown for Stroop test item 7, recorded as the displayed word and its ink color (e.g., \"RED\" printed in blue) as a text string.",
+        "question": {
+          "en": "Item 7\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_7",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_8": {
+        "description": "The text of the stimulus presented for item 8 of the word\u2013color Stroop task (the displayed word or color), recorded as a text string.",
+        "question": {
+          "en": "Item 8\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_8",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_stimulus_9": {
+        "description": "Text of the stimulus presented for Stroop item 9, indicating the displayed word and its ink color (stored as a text string).",
+        "question": {
+          "en": "Item 9\nStimulus"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "oooo"
+            },
+            "value": "oooo"
+          },
+          {
+            "name": {
+              "en": "red"
+            },
+            "value": "red"
+          },
+          {
+            "name": {
+              "en": "green"
+            },
+            "value": "green"
+          },
+          {
+            "name": {
+              "en": "blue"
+            },
+            "value": "blue"
+          },
+          {
+            "name": {
+              "en": "purple"
+            },
+            "value": "purple"
+          },
+          {
+            "name": {
+              "en": "brown"
+            },
+            "value": "brown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_stimulus_9",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_1": {
+        "description": "Start time of Item 1 in the Stroop task, recorded as a timestamp (e.g., ISO 8601) or as elapsed seconds from task onset.",
+        "question": {
+          "en": "Item 1\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_1",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_10": {
+        "description": "Start time for Stroop task item 10, recorded as a timestamp indicating when that trial began (e.g., ISO 8601 datetime or seconds since task onset).",
+        "question": {
+          "en": "Item 10\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_10",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_11": {
+        "description": "Start time of Stroop item 11 in the word\u2013color task, given as a timestamp in seconds relative to the task onset.",
+        "question": {
+          "en": "Item 11\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_11",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_12": {
+        "description": "Start time (in seconds) of Stroop task item 12, reported as the timestamp relative to the beginning of the Stroop task.",
+        "question": {
+          "en": "Item 12\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_12",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_13": {
+        "description": "Start time for Stroop task Item 13, recorded as a timestamp or time offset (e.g., seconds) indicating when that trial began.",
+        "question": {
+          "en": "Item 13\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_13",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_14": {
+        "description": "Start time of item 14 in the word\u2013color Stroop task, recorded either as an absolute timestamp (ISO 8601) or as elapsed seconds from task onset.",
+        "question": {
+          "en": "Item 14\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_14",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_15": {
+        "description": "Start time (onset) of Stroop task Item 15, given in seconds relative to the beginning of the task.",
+        "question": {
+          "en": "Item 15\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_15",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_2": {
+        "description": "Start time for Stroop task item 2: the timestamp indicating when item 2 began (e.g., seconds from task onset).",
+        "question": {
+          "en": "Item 2\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_3": {
+        "description": "Start time of Stroop task Item 3, recorded as a timestamp (typically in seconds or milliseconds) relative to the task onset.",
+        "question": {
+          "en": "Item 3\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_3",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_4": {
+        "description": "Start time of Stroop item 4, recorded as a numeric timestamp in seconds relative to the task onset.",
+        "question": {
+          "en": "Item 4\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_4",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_5": {
+        "description": "Start time, in seconds from task onset, when item 5 of the word\u2013color Stroop task began.",
+        "question": {
+          "en": "Item 5\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_5",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_6": {
+        "description": "Start time (in seconds) when item 6 was presented during the Stroop word\u2013color task, measured relative to the task onset.",
+        "question": {
+          "en": "Item 6\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_6",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_7": {
+        "description": "Start time of Stroop task item 7, given as a timestamp in seconds relative to the beginning of the task.",
+        "question": {
+          "en": "Item 7\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_7",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_8": {
+        "description": "Start time of Stroop task item 8, recorded as a timestamp relative to the task start (e.g., seconds or milliseconds).",
+        "question": {
+          "en": "Item 8\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_8",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_item_time_9": {
+        "description": "Start time for Stroop task item 9, recorded as a timestamp (e.g., seconds elapsed since task onset or hh:mm:ss clock time).",
+        "question": {
+          "en": "Item 9\nTime Start"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_item_time_9",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_language": {
+        "description": "Language in which the word-color Stroop task was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Word-Color Stroop Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "stroop_origin": {
+        "description": "Origin of Stroop task data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Word-Color Stroop Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_recording_acoustic_task_id": {
+        "description": "Unique alphanumeric identifier for the acoustic recording of the Stroop task, used to link the audio file to the participant and session.",
+        "question": {
+          "en": "Acoustic Task ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_recording_acoustic_task_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_session_id": {
+        "description": "Alphanumeric identifier for the participant\u2019s Stroop task session used to link this file to the specific visit/assessment.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "stroop_via": {
+        "description": "Whether the word-color Stroop task was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "Word-Color Stroop via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_neuro_wordcolor_stroop/items/stroop_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,953 @@
+{
+  "huntingtons_disease": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/d_neuro_huntingtons_disease_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_hd_gold_standard_diagnosis": {
+        "description": "Indicates whether the participant has a clinical diagnosis of Huntington's Disease (HD), recorded as Yes, No, or Unknown.",
+        "question": {
+          "en": "Does the participant have Huntington's Disease (HD)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/diagnosis_hd_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_hd_gold_standard_diagnosis_confirmation_method": {
+        "description": "Method(s) used to confirm the participant's Huntington's disease diagnosis (select all that apply), for example genetic testing (HTT CAG repeat), clinical neurologic/psychiatric examination, family history, neuroimaging, or postmortem neuropathology.",
+        "question": {
+          "en": "How was this confirmed? Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Genetic Testing"
+            },
+            "value": "genetic_testing"
+          },
+          {
+            "name": {
+              "en": "Consistent clinical presentation with genetically confirmed family history"
+            },
+            "value": "consistent_clinical_presentation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/diagnosis_hd_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_activities_of_daily_living": {
+        "description": "Participant's level of independence in everyday self-care, household, and mobility tasks, recorded as a numeric score or categorical rating indicating degree of difficulty or impairment.",
+        "question": {
+          "en": "Activities of daily living:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0 = total care"
+            },
+            "value": "totalCare"
+          },
+          {
+            "name": {
+              "en": "1 = gross tasks only"
+            },
+            "value": "grossTasksOnly"
+          },
+          {
+            "name": {
+              "en": "2 = minimal impairment"
+            },
+            "value": "minimalImpairment"
+          },
+          {
+            "name": {
+              "en": "3 = normal"
+            },
+            "value": "normal"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_activities_of_daily_living",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_antidepressant_specify": {
+        "description": "Name of the antidepressant medication selected, recorded as the specific drug name (free-text; include brand or generic name).",
+        "question": {
+          "en": "Antidepressant selected. Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_antidepressant_specify",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_any_treatment": {
+        "description": "Indicates whether the participant has ever received any treatment for Huntington's disease (response: Yes or No).",
+        "question": {
+          "en": "Has the participant undergone any treatment for Huntington's disease?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_any_treatment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_cag_repeat_length": {
+        "description": "Count of CAG trinucleotide repeats in the HTT (huntingtin) gene, reported as an integer number of repeats per allele.",
+        "question": {
+          "en": "What is the CAG repeat length?"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_cag_repeat_length",
+        "valueType": [
+          "xsd:decimal"
+        ]
+      },
+      "hd_cag_repeat_length_known": {
+        "description": "Whether the participant's HTT gene CAG trinucleotide repeat length has been determined (response options: yes, no, or unknown).",
+        "question": {
+          "en": "Is the CAG repeat length known?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_cag_repeat_length_known",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_care_level": {
+        "description": "Participant's current level of care, e.g., independent, family/home caregiver support, assisted living, or skilled nursing/long\u2011term care facility.",
+        "question": {
+          "en": "Care level:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0 = full time skilled nursing"
+            },
+            "value": "fullTimeSkilledNursing"
+          },
+          {
+            "name": {
+              "en": "1 = home or chronic care"
+            },
+            "value": "homeOrChronicCare"
+          },
+          {
+            "name": {
+              "en": "2 = home"
+            },
+            "value": "home"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_care_level",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_dcl": {
+        "description": "Clinician-rated Diagnostic Confidence Level (DCL): a 0\u20134 scale indicating how confident the rater is that observed motor signs reflect Huntington\u2019s disease (0 = no abnormalities, 1 = nonspecific motor findings, 2 = possible HD, 3 = probable HD, 4 = definite/unequivocal HD).",
+        "question": {
+          "en": "DCL (Diagnostic Confidence Level)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_dcl",
+        "valueType": [
+          "xsd:decimal"
+        ]
+      },
+      "hd_disease_subtype": {
+        "description": "Clinical subtype of Huntington\u2019s disease as reported or diagnosed (for example motor-predominant, cognitive-predominant, psychiatric/behavioral-predominant, or juvenile-onset).",
+        "question": {
+          "en": "Disease Subtype"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Pediatric Onset"
+            },
+            "value": "pediatricOnset"
+          },
+          {
+            "name": {
+              "en": "Juvenile Onset"
+            },
+            "value": "juvenileOnset"
+          },
+          {
+            "name": {
+              "en": "Adult Onset"
+            },
+            "value": "adultOnset"
+          },
+          {
+            "name": {
+              "en": "Late Onset"
+            },
+            "value": "lateOnset"
+          },
+          {
+            "name": {
+              "en": "Unknown"
+            },
+            "value": "unknown"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_disease_subtype",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_domestic_chores": {
+        "description": "Participant's level of ability to perform domestic chores, recorded as categorical ratings of independence (for example: independent, requires assistance, or dependent).",
+        "question": {
+          "en": "Domestic chores:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0 = unable"
+            },
+            "value": "unable"
+          },
+          {
+            "name": {
+              "en": "1 = impaired"
+            },
+            "value": "impaired"
+          },
+          {
+            "name": {
+              "en": "2 = normal"
+            },
+            "value": "normal"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_domestic_chores",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_finances": {
+        "description": "Participant-reported financial impact of Huntington\u2019s disease, recorded as severity categories (e.g., none/mild/moderate/severe) or free-text description of costs, income loss, and related expenses.",
+        "question": {
+          "en": "Finances:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0 = unable"
+            },
+            "value": "unable"
+          },
+          {
+            "name": {
+              "en": "1 = major assistance"
+            },
+            "value": "majorAssistance"
+          },
+          {
+            "name": {
+              "en": "2 = slight assistance"
+            },
+            "value": "slightAssistance"
+          },
+          {
+            "name": {
+              "en": "3 = normal"
+            },
+            "value": "normal"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_finances",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_medications_selection": {
+        "description": "Participant-reported Huntington\u2019s disease medications (select all that apply), with space to specify medication names and details such as dose, frequency, and duration.",
+        "question": {
+          "en": "Please select all that apply and provide further details if available"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Neuroleptic"
+            },
+            "value": "neuroleptic"
+          },
+          {
+            "name": {
+              "en": "VMAT2 inhibitor"
+            },
+            "value": "vmat2_inhibitor"
+          },
+          {
+            "name": {
+              "en": "Antidepressant"
+            },
+            "value": "antidepressant"
+          },
+          {
+            "name": {
+              "en": "Benzodiazepine"
+            },
+            "value": "benzodiazepine"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_medications_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_motor_exam": {
+        "description": "Clinician-performed motor exam documenting the presence and severity of Huntington\u2019s disease motor signs, recorded as a numeric motor score or as categorical severity (e.g., normal, mild, moderate, severe).",
+        "question": {
+          "en": "Motor Exam"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_motor_exam",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_neuroleptic_specify": {
+        "description": "Free-text entry specifying the neuroleptic medication(s) selected (include drug name and dose if applicable).",
+        "question": {
+          "en": "Neuroleptic selected. Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_neuroleptic_specify",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_occupation": {
+        "description": "Participant's current occupation or primary job, recorded as free-text (e.g., job title or role) with common responses such as \"retired\", \"student\", or \"unemployed\".",
+        "question": {
+          "en": "Occupation"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0 = unable"
+            },
+            "value": "unable"
+          },
+          {
+            "name": {
+              "en": "1 = marginal work only"
+            },
+            "value": "marginalWorkOnly"
+          },
+          {
+            "name": {
+              "en": "2 = reduced capacity for usual job"
+            },
+            "value": "reducedCapacityForUsualJob"
+          },
+          {
+            "name": {
+              "en": "3 = normal"
+            },
+            "value": "normal"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_occupation",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_slp_therapy_selection": {
+        "description": "Specifies which prior or current speech\u2011language pathology (SLP) therapies the participant has received or is currently receiving, with multiple therapy types selectable.",
+        "question": {
+          "en": "Prior or current SLP therapy selected. Please select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Prior"
+            },
+            "value": "prior"
+          },
+          {
+            "name": {
+              "en": "Current"
+            },
+            "value": "current"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_slp_therapy_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_total": {
+        "description": "Numeric total score summarizing the Huntington's Disease clinical assessment (reported in points), with higher values typically indicating greater disease severity.",
+        "question": null,
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_total",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "hd_total_func_cap_rating_scale": {
+        "description": "Total Functional Capacity (TFC) score for Huntington's disease: an integer from 0\u201313 assessing overall functional abilities (occupation, finances, domestic chores, activities of daily living, and care needs), with higher scores indicating better functioning.",
+        "question": {
+          "en": "HD Total Functional Capacity Rating Scale"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_total_func_cap_rating_scale",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "hd_type_of_treatment": {
+        "description": "Type of treatment received for Huntington's disease, with options such as pharmacologic (medication), surgical, rehabilitative/supportive (physical, occupational, speech therapy), experimental/clinical trial, or none.",
+        "question": {
+          "en": "Please select the type of treatment:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          },
+          {
+            "name": {
+              "en": "Prior or current SLP therapy"
+            },
+            "value": "slp_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_type_of_treatment",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_uhdrs_speech_training": {
+        "description": "Indicates whether the participant has received speech training or therapy as part of the UHDRS assessment, recorded as Yes/No.",
+        "question": {
+          "en": "UHDRS speech training"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_uhdrs_speech_training",
+        "valueType": [
+          "xsd:decimal"
+        ]
+      },
+      "hd_uhdrs_total_chorea_score": {
+        "description": "Total UHDRS chorea score: sum of chorea severity ratings across seven body regions (each 0\u20134), range 0\u201328, with higher scores indicating greater chorea severity.",
+        "question": {
+          "en": "UHDRS total chorea score"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_uhdrs_total_chorea_score",
+        "valueType": [
+          "xsd:decimal"
+        ]
+      },
+      "hd_uhdrs_total_motor_score": {
+        "description": "Total motor score from the Unified Huntington\u2019s Disease Rating Scale (UHDRS), an integer score from 0\u2013124 representing overall motor impairment severity (higher scores indicate greater motor dysfunction).",
+        "question": {
+          "en": "UHDRS total motor score"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_uhdrs_total_motor_score",
+        "valueType": [
+          "xsd:decimal"
+        ]
+      },
+      "hd_vmat2_inhibitor_specify": {
+        "description": "Name of the VMAT2 inhibitor selected for the participant, specified as the drug name (e.g., tetrabenazine, deutetrabenazine, valbenazine).",
+        "question": {
+          "en": "VMAT2 inhibitor selected. Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_vmat2_inhibitor_specify",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_hd_gold_standard_diagnosis_confirmation_method___consistent_clinical_presentation": {
+        "description": "Indicates the participant\u2019s diagnosis was confirmed by a clinical presentation consistent with Huntington\u2019s disease together with a family history that has been genetically confirmed.",
+        "question": {
+          "en": "How was this confirmed? Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Genetic Testing"
+            },
+            "value": "genetic_testing"
+          },
+          {
+            "name": {
+              "en": "Consistent clinical presentation with genetically confirmed family history"
+            },
+            "value": "consistent_clinical_presentation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/diagnosis_hd_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_hd_gold_standard_diagnosis_confirmation_method___genetic_testing": {
+        "description": "Indicates whether the participant reported that genetic testing was used to confirm the diagnosis (checkbox: checked = genetic testing selected, unchecked = not selected).",
+        "question": {
+          "en": "How was this confirmed? Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Genetic Testing"
+            },
+            "value": "genetic_testing"
+          },
+          {
+            "name": {
+              "en": "Consistent clinical presentation with genetically confirmed family history"
+            },
+            "value": "consistent_clinical_presentation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/diagnosis_hd_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_medications_selection___antidepressant": {
+        "description": "Indicates whether the participant selected \"Antidepressant\" as one of their reported medications (yes = selected, no = not selected).",
+        "question": {
+          "en": "Please select all that apply and provide further details if available"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Neuroleptic"
+            },
+            "value": "neuroleptic"
+          },
+          {
+            "name": {
+              "en": "VMAT2 inhibitor"
+            },
+            "value": "vmat2_inhibitor"
+          },
+          {
+            "name": {
+              "en": "Antidepressant"
+            },
+            "value": "antidepressant"
+          },
+          {
+            "name": {
+              "en": "Benzodiazepine"
+            },
+            "value": "benzodiazepine"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_medications_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_medications_selection___benzodiazepine": {
+        "description": "Checkbox indicating whether the participant selected \"Benzodiazepine\" as a medication they take (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Please select all that apply and provide further details if available"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Neuroleptic"
+            },
+            "value": "neuroleptic"
+          },
+          {
+            "name": {
+              "en": "VMAT2 inhibitor"
+            },
+            "value": "vmat2_inhibitor"
+          },
+          {
+            "name": {
+              "en": "Antidepressant"
+            },
+            "value": "antidepressant"
+          },
+          {
+            "name": {
+              "en": "Benzodiazepine"
+            },
+            "value": "benzodiazepine"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_medications_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_medications_selection___neuroleptic": {
+        "description": "Indicates whether the participant selected \"Neuroleptic\" as one of their Huntington's disease\u2013related medications (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Please select all that apply and provide further details if available"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Neuroleptic"
+            },
+            "value": "neuroleptic"
+          },
+          {
+            "name": {
+              "en": "VMAT2 inhibitor"
+            },
+            "value": "vmat2_inhibitor"
+          },
+          {
+            "name": {
+              "en": "Antidepressant"
+            },
+            "value": "antidepressant"
+          },
+          {
+            "name": {
+              "en": "Benzodiazepine"
+            },
+            "value": "benzodiazepine"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_medications_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_medications_selection___vmat2_inhibitor": {
+        "description": "Checkbox indicating whether the participant reported taking a VMAT2 inhibitor medication (e.g., tetrabenazine or deutetrabenazine); checked = selected, unchecked = not selected.",
+        "question": {
+          "en": "Please select all that apply and provide further details if available"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Neuroleptic"
+            },
+            "value": "neuroleptic"
+          },
+          {
+            "name": {
+              "en": "VMAT2 inhibitor"
+            },
+            "value": "vmat2_inhibitor"
+          },
+          {
+            "name": {
+              "en": "Antidepressant"
+            },
+            "value": "antidepressant"
+          },
+          {
+            "name": {
+              "en": "Benzodiazepine"
+            },
+            "value": "benzodiazepine"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_medications_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_slp_therapy_selection___current": {
+        "description": "Indicates whether the participant selected \"Current\" for SLP therapy\u2014i.e., whether they are currently receiving speech-language pathology therapy (selected = yes, not selected = no).",
+        "question": {
+          "en": "Prior or current SLP therapy selected. Please select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Prior"
+            },
+            "value": "prior"
+          },
+          {
+            "name": {
+              "en": "Current"
+            },
+            "value": "current"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_slp_therapy_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_slp_therapy_selection___prior": {
+        "description": "Checkbox indicating whether the participant selected \"Prior\" for speech\u2011language pathology (SLP) therapy\u2014checked = participant received SLP therapy in the past, unchecked = not selected.",
+        "question": {
+          "en": "Prior or current SLP therapy selected. Please select all that apply:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Prior"
+            },
+            "value": "prior"
+          },
+          {
+            "name": {
+              "en": "Current"
+            },
+            "value": "current"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_slp_therapy_selection",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_type_of_treatment___medications": {
+        "description": "Indicates whether the participant selected \"Medications\" as a type of treatment for Huntington's disease (checkbox; selected = yes, unselected = no).",
+        "question": {
+          "en": "Please select the type of treatment:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          },
+          {
+            "name": {
+              "en": "Prior or current SLP therapy"
+            },
+            "value": "slp_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_type_of_treatment",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "hd_type_of_treatment___slp_therapy": {
+        "description": "Indicates whether the participant has received or is currently receiving speech-language pathology (SLP) therapy (checkbox selected = yes, not selected = no).",
+        "question": {
+          "en": "Please select the type of treatment:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          },
+          {
+            "name": {
+              "en": "Prior or current SLP therapy"
+            },
+            "value": "slp_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_huntingtons_disease/items/hd_type_of_treatment",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      }
+    }
+  }
+}

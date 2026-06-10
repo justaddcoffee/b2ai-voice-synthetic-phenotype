@@ -1,0 +1,1021 @@
+{
+  "amyotrophic_lateral_sclerosis": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/d_neuro_amyotrophic_lateral_sclerosis_als_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_als_disease_subtype": {
+        "description": "Clinical subtype of the participant\u2019s ALS (e.g., bulbar-onset, limb-onset, respiratory-onset, flail-limb, primary lateral sclerosis, progressive muscular atrophy, or other/unspecified).",
+        "question": {
+          "en": "Specify the type of ALS in the participant:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Sporadic ALS"
+            },
+            "value": "sporadicAls"
+          },
+          {
+            "name": {
+              "en": "Familial ALS"
+            },
+            "value": "familialAls"
+          },
+          {
+            "name": {
+              "en": "Spinal/limb-onset ALS"
+            },
+            "value": "spinalAls"
+          },
+          {
+            "name": {
+              "en": "Bulbar-onset ALS"
+            },
+            "value": "bulbarAls"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_disease_subtype",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_disease_subtype_familial": {
+        "description": "If the participant has familial ALS, name the known causative genetic mutation (e.g., SOD1, C9orf72, TARDBP), entered as free-text.",
+        "question": {
+          "en": "If you selected \"Familial ALS\", please specify the genetic mutation if known:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_disease_subtype_familial",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_dp": {
+        "description": "Brief summary of the participant\u2019s current ALS stage and recent progression, e.g., stage (early/moderate/advanced), time since symptom onset (months), affected regions (bulbar vs limb), and whether symptoms are stable, improving, or worsening.",
+        "question": {
+          "en": "Please provide information on the current stage and progression of ALS:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Early Stage"
+            },
+            "value": "earlyStage"
+          },
+          {
+            "name": {
+              "en": "Intermediate Stage"
+            },
+            "value": "intermediateStage"
+          },
+          {
+            "name": {
+              "en": "Advanced Stage"
+            },
+            "value": "advancedStage"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_dp",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_etiology_environmental_factors": {
+        "description": "Free-text description of any specific environmental exposures or factors thought to contribute to the participant\u2019s ALS (e.g., occupational toxin or pesticide exposure, smoking, head injury, or other relevant exposures).",
+        "question": {
+          "en": "If you selected \"Environmental factors\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_etiology_environmental_factors",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_etiology_genetic_factors_other": {
+        "description": "Free-text field to specify any other genetic factors (for example, gene names or specific variants) associated with ALS when \"Other genetic factors\" was selected.",
+        "question": {
+          "en": "If you selected \"Other genetic factors\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_etiology_genetic_factors_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_gold_standard_diagnosis": {
+        "description": "Indicates whether the participant has been diagnosed with Amyotrophic Lateral Sclerosis (ALS), recorded as Yes or No.",
+        "question": {
+          "en": "Does the participant have Amyotrophic Lateral Sclerosis (ALS)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_gold_standard_diagnosis_calculation": {
+        "description": "Calculated ALS score: a unitless numeric value representing overall ALS disease severity, with higher values indicating greater severity.",
+        "question": null,
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_calculation",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_gold_standard_diagnosis_category_1": {
+        "description": "Indicates whether the participant has progressive motor impairment, documented by history or repeated clinical assessments, that began after a period of normal motor function (yes/no).",
+        "question": {
+          "en": "(1) Progressive motor impairment documented by history or repeated clinical assessment, preceded by normal motor function;"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_category_1",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_gold_standard_diagnosis_category_2": {
+        "description": "Whether the participant meets ALS diagnostic criterion 2 \u2014 either upper and lower motor neuron (UMN and LMN) signs in at least one body region (both in the same region if only one region is involved) or LMN signs in at least two body regions \u2014 recorded as Yes/No.",
+        "question": {
+          "en": "(2) presence of UMN and LMN signs in at least 1 body region (with UMN and LMN dysfunction noted in the same body region if only one body region is involved) or LMN dysfunction in at least 2 body regions;"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_category_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_gold_standard_diagnosis_category_3": {
+        "description": "Indicates whether diagnostic investigations have ruled out alternative disease processes (response: Yes/No).",
+        "question": {
+          "en": "(3) investigations excluding other disease processes."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_category_3",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_gold_standard_diagnosis_confirmation_method": {
+        "description": "Specifies which methods were used to confirm the ALS diagnosis (e.g., clinical neurological exam, electromyography/nerve conduction studies, genetic testing, neuroimaging, autopsy), with multiple selections allowed.",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Progressive motor impairment documented by history or repeated clinical assessment, preceded by normal motor function"
+            },
+            "value": "progressive_motor_impairment"
+          },
+          {
+            "name": {
+              "en": "Presence of UMN and LMN signs in at least 1 body region (with UMN and LMN dysfunction noted in the same body region if only one body region is involved) or LMN dysfunction in at least 2 body regions"
+            },
+            "value": "presence_of_umn_lmn_signs"
+          },
+          {
+            "name": {
+              "en": "Investigations excluding other disease processes"
+            },
+            "value": "investigations_excluding_disease_processes"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_als_idt_emg_ncs": {
+        "description": "Summary of electromyography (EMG) and nerve conduction study (NCS) findings indicating whether the tests were performed and their result (e.g., normal, abnormal, not performed) with key features noted such as denervation, axonal loss, or demyelination.",
+        "question": {
+          "en": "Electromyography (EMG) and Nerve Conduction Studies (NCS):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_idt_emg_ncs",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_idt_genetic_testing": {
+        "description": "Indicates whether ALS-related genetic testing was performed and, if applicable, lists the tested gene(s) and their results (e.g., pathogenic or likely pathogenic variant, variant of uncertain significance, or negative).",
+        "question": {
+          "en": "Genetic testing (if applicable, specify results):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_idt_genetic_testing",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_idt_lumbar_puncture": {
+        "description": "If performed, the lumbar puncture findings \u2014 e.g., CSF opening pressure (cm H2O), cell count (cells/\u00b5L), protein and glucose (mg/dL), presence of oligoclonal bands, and microbiology results \u2014 as observed.",
+        "question": {
+          "en": "Lumbar Puncture (if performed, specify findings):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_idt_lumbar_puncture",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_idt_mri": {
+        "description": "Indicates whether a magnetic resonance imaging (MRI) exam of the brain and spinal cord was performed and captures associated findings (typically recorded as yes/no for exam performed plus descriptive text such as normal or abnormal).",
+        "question": {
+          "en": "Magnetic Resonance Imaging (MRI) of the brain and spinal cord:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_idt_mri",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_idt_other": {
+        "description": "Free-text description of any additional diagnostic tests used to evaluate or confirm ALS that are not captured by the listed options.",
+        "question": {
+          "en": "Other diagnostic tests (please specify):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_idt_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_na_alsfrs_r_score": {
+        "description": "Total Revised ALS Functional Rating Scale (ALSFRS\u2011R) score in points (0\u201348), with higher scores indicating better functional ability.",
+        "question": {
+          "en": "Revised ALS Functional Rating Scale (ALSFRS-R) score:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_na_alsfrs_r_score",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_na_fvc_percentage": {
+        "description": "Forced vital capacity expressed as the percent of the predicted value (%) for the participant, if measured.",
+        "question": {
+          "en": "Forced Vital Capacity (FVC) percentage (if measured):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_na_fvc_percentage",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_na_other": {
+        "description": "Free-text field to specify any additional neurological assessment not listed elsewhere, including the assessment type and relevant findings or notes.",
+        "question": {
+          "en": "Other neurological assessment (please specify):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_na_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_treatment_and_management": {
+        "description": "Indicates whether the participant has received any treatments or interventions for ALS (e.g., medications like riluzole or edaravone, physical/speech therapy, feeding tube, or ventilatory support), recorded as Yes/No with option to specify details.",
+        "question": {
+          "en": "Has the participant undergone any treatment or interventions for ALS?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_treatment_and_management_yes_medications_other": {
+        "description": "Free-text field to specify any other ALS medication(s) taken for treatment or management when \"Other\" was selected.",
+        "question": {
+          "en": "If you selected \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_medications_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care_other": {
+        "description": "Free-text description of any other supportive care or management approaches for ALS provided when \"Other\" was selected.",
+        "question": {
+          "en": "If you selected \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_als_cp___bulbar_symptoms": {
+        "description": "Indicates whether the participant exhibited bulbar symptoms\u2014such as dysarthria (speech difficulty) or dysphagia (swallowing difficulty)\u2014recorded as present or absent.",
+        "question": {
+          "en": "Describe the clinical features and symptoms of ALS in the participant:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Bulbar Symptoms (e.g., dysarthria, dysphagia)"
+            },
+            "value": "bulbar_symptoms"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_cp",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_cp___lower_motor_neuron": {
+        "description": "Indicates whether the participant shows lower motor neuron signs (e.g., muscle weakness, atrophy, fasciculations); the checkbox is marked if these features are present.",
+        "question": {
+          "en": "Describe the clinical features and symptoms of ALS in the participant:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Lower Motor Neuron Signs (e.g., muscle weakness, atrophy, fasciculations)"
+            },
+            "value": "lower_motor_neuron"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_cp",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_cp___respiratory_involvement": {
+        "description": "Indicates whether respiratory involvement\u2014e.g., diaphragmatic/intercostal muscle weakness, dyspnea, or hypoventilation\u2014was selected as a clinical feature of the participant's ALS (checkbox = present).",
+        "question": {
+          "en": "Describe the clinical features and symptoms of ALS in the participant:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Respiratory Involvement"
+            },
+            "value": "respiratory_involvement"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_cp",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_cp___upper_motor_neuron": {
+        "description": "Indicates whether the participant exhibited upper motor neuron signs (e.g., spasticity, hyperreflexia), recorded as a selected (present) or not selected (absent) option.",
+        "question": {
+          "en": "Describe the clinical features and symptoms of ALS in the participant:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Upper Motor Neuron Signs (e.g., spasticity, hyperreflexia)"
+            },
+            "value": "upper_motor_neuron"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_cp",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_etiology___environmental_factors": {
+        "description": "Indicates whether environmental factors were selected as the suspected or known cause of the participant\u2019s ALS (recorded as selected/yes or not selected/no).",
+        "question": {
+          "en": "What is the suspected or known etiology of ALS in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Environmental factors"
+            },
+            "value": "environmental_factors"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_etiology___genetic_factors": {
+        "description": "Indicates whether the participant (or clinician) selected \"Genetic factors\" as a suspected or known cause of the participant's ALS (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "What is the suspected or known etiology of ALS in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Genetic factors"
+            },
+            "value": "genetic_factors"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_etiology_genetic_factors___c9orf72": {
+        "description": "Indicates whether the participant was recorded as having the C9orf72 mutation as a contributing genetic factor to their ALS (checkbox selected = yes, not selected = no).",
+        "question": {
+          "en": "Genetic Factors"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "C9orf72 mutation"
+            },
+            "value": "c9orf72"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_etiology_genetic_factors",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_etiology_genetic_factors___other": {
+        "description": "Indicates whether \"Other genetic factors\" was selected as a genetic etiology for the participant's ALS (checkbox: checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Genetic Factors"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other genetic factors"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_etiology_genetic_factors",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_etiology_genetic_factors___sod1": {
+        "description": "Indicates whether the participant reported a mutation in the SOD1 gene as a genetic contributor to their ALS (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Genetic Factors"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "SOD1 mutation"
+            },
+            "value": "sod1"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_etiology_genetic_factors",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_gold_standard_diagnosis_confirmation_method___investigations_excluding_disease_processes": {
+        "description": "Indicates the ALS diagnosis was confirmed by investigations performed to exclude other disease processes (i.e., tests used to rule out alternative causes).",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Progressive motor impairment documented by history or repeated clinical assessment, preceded by normal motor function"
+            },
+            "value": "progressive_motor_impairment"
+          },
+          {
+            "name": {
+              "en": "Presence of UMN and LMN signs in at least 1 body region (with UMN and LMN dysfunction noted in the same body region if only one body region is involved) or LMN dysfunction in at least 2 body regions"
+            },
+            "value": "presence_of_umn_lmn_signs"
+          },
+          {
+            "name": {
+              "en": "Investigations excluding other disease processes"
+            },
+            "value": "investigations_excluding_disease_processes"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_als_gold_standard_diagnosis_confirmation_method___presence_of_umn_lmn_signs": {
+        "description": "Indicates the diagnosis was confirmed by either both upper and lower motor neuron (UMN and LMN) signs in at least one body region (with both present in the same region if only one region is involved) or by LMN dysfunction in at least two body regions.",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Progressive motor impairment documented by history or repeated clinical assessment, preceded by normal motor function"
+            },
+            "value": "progressive_motor_impairment"
+          },
+          {
+            "name": {
+              "en": "Presence of UMN and LMN signs in at least 1 body region (with UMN and LMN dysfunction noted in the same body region if only one body region is involved) or LMN dysfunction in at least 2 body regions"
+            },
+            "value": "presence_of_umn_lmn_signs"
+          },
+          {
+            "name": {
+              "en": "Investigations excluding other disease processes"
+            },
+            "value": "investigations_excluding_disease_processes"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_als_gold_standard_diagnosis_confirmation_method___progressive_motor_impairment": {
+        "description": "Checkbox indicating the diagnosis was confirmed by documented progressive motor impairment\u2014established from history or repeated clinical assessments and preceded by a period of normal motor function.",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Progressive motor impairment documented by history or repeated clinical assessment, preceded by normal motor function"
+            },
+            "value": "progressive_motor_impairment"
+          },
+          {
+            "name": {
+              "en": "Presence of UMN and LMN signs in at least 1 body region (with UMN and LMN dysfunction noted in the same body region if only one body region is involved) or LMN dysfunction in at least 2 body regions"
+            },
+            "value": "presence_of_umn_lmn_signs"
+          },
+          {
+            "name": {
+              "en": "Investigations excluding other disease processes"
+            },
+            "value": "investigations_excluding_disease_processes"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes___medications": {
+        "description": "Indicates whether the participant selected \"Medications\" as a treatment or management strategy for their ALS (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Yes"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes___supportive_care": {
+        "description": "Indicates that the participant selected \"Supportive Care\" as a treatment or management approach for their amyotrophic lateral sclerosis; recorded as a checkbox (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Yes"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Supportive Care"
+            },
+            "value": "supportive_care"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_medications___edaravone": {
+        "description": "Indicates whether the participant reported taking the medication edaravone for ALS (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Medications (if applicable):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Edaravone"
+            },
+            "value": "edaravone"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_medications___other": {
+        "description": "Checkbox indicating whether the participant selected the \"Other\" option for medications used in ALS treatment and management (binary: Yes/No).",
+        "question": {
+          "en": "Medications (if applicable):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_medications___riluzole": {
+        "description": "Indicates whether the participant reported taking riluzole for ALS treatment/management (checkbox: selected = reported taking riluzole; not selected = did not report riluzole).",
+        "question": {
+          "en": "Medications (if applicable):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Riluzole"
+            },
+            "value": "riluzole"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_medications___sodium": {
+        "description": "Indicates whether the participant reported taking the ALS medication sodium phenylbutyrate/taurursodiol (checkbox: yes = selected, no = not selected).",
+        "question": {
+          "en": "Medications (if applicable):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Sodium phenylbutyrate/taurursodiol"
+            },
+            "value": "sodium"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_medications___symptomatic_treatment": {
+        "description": "Indicates whether the participant receives symptomatic medications (e.g., for spasticity or pain); marked if this option was selected.",
+        "question": {
+          "en": "Medications (if applicable):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Symptomatic treatment (e.g., for spasticity, pain)"
+            },
+            "value": "symptomatic_treatment"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_medications___tofersen": {
+        "description": "Indicates whether the participant reported taking Tofersen as a medication for ALS treatment/management (checked = reported, unchecked = not reported).",
+        "question": {
+          "en": "Medications (if applicable):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Tofersen"
+            },
+            "value": "tofersen"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care___nutrition_support": {
+        "description": "Indicates whether the participant reported receiving nutrition and swallowing support (for example dietary counseling, swallow therapy, or feeding-tube management) as part of their supportive care.",
+        "question": {
+          "en": "Supportive Care:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Nutrition and swallowing support"
+            },
+            "value": "nutrition_support"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care___occupational_therapy": {
+        "description": "Indicates whether the participant reported receiving occupational therapy as a supportive care intervention (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Supportive Care:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care___other": {
+        "description": "Indicates whether the participant selected \"Other\" as a supportive care option for ALS treatment and management (checkbox: checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Supportive Care:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care___physical_therapy": {
+        "description": "Indicates whether the participant selected \"Physical therapy\" as a supportive-care option for managing their ALS (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Supportive Care:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care___psychotherapy": {
+        "description": "Indicates whether psychotherapy was selected as a supportive-care intervention for the participant's ALS (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Supportive Care:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Psychotherapy"
+            },
+            "value": "psychotherapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care___respiratory_support": {
+        "description": "Binary flag indicating whether the participant received or selected respiratory support (e.g., non-invasive ventilation) as a supportive care option (selected vs. not selected).",
+        "question": {
+          "en": "Supportive Care:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Respiratory support (e.g., non-invasive ventilation)"
+            },
+            "value": "respiratory_support"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_als_treatment_and_management_yes_supportive_care___speech_therapy": {
+        "description": "Indicates whether the participant reported receiving speech therapy as a supportive care intervention (checkbox: selected = yes, unselected = no).",
+        "question": {
+          "en": "Supportive Care:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_amyotrophic_lateral_sclerosis_als/items/diagnosis_als_treatment_and_management_yes_supportive_care",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

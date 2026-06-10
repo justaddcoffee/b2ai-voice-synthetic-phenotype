@@ -1,0 +1,305 @@
+{
+  "pediatric_voice_outcome_survey": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/pediatric_q_generic_voice_outcome_survey_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "peds_os_duration": {
+        "description": "Total time, in seconds, taken by the participant to complete the pediatric outcome survey.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_duration",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_os_interfered_activities": {
+        "description": "Extent to which, over the past 2 weeks, your child's voice has interfered with normal social activities or school, recorded as a Likert-style response from no interference to extreme interference.",
+        "question": {
+          "en": "During the past 2 weeks, to what extent has your child's voice interfered with his or her normal social activities or with his or her school?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Slightly"
+            },
+            "value": "slightly"
+          },
+          {
+            "name": {
+              "en": "Moderately"
+            },
+            "value": "moderately"
+          },
+          {
+            "name": {
+              "en": "Quite a bit"
+            },
+            "value": "quiteABit"
+          },
+          {
+            "name": {
+              "en": "Extremely"
+            },
+            "value": "extremely"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_interfered_activities",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_os_language": {
+        "description": "Language in which the pediatric voice outcome survey was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Peds Voice Outcome Survey Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "peds_os_limit_understood": {
+        "description": "Degree to which your child's voice limits their ability to be understood in noisy environments, typically recorded on an ordered scale from no limitation to complete inability to be understood.",
+        "question": {
+          "en": "To what extent does you child's voice limit his or her ability to be understood in a noisy area?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Limited a lot"
+            },
+            "value": "limitedALot"
+          },
+          {
+            "name": {
+              "en": "Limited a little"
+            },
+            "value": "limitedALittle"
+          },
+          {
+            "name": {
+              "en": "Not limited at all"
+            },
+            "value": "notLimitedAtAll"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_limit_understood",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_os_origin": {
+        "description": "Origin of pediatric voice outcome survey data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Peds Voice Outcome Survey Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_os_session_id": {
+        "description": "Unique alphanumeric identifier assigned to this participant session used to link and organize data across files.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_os_straining": {
+        "description": "Parent-reported indicator of whether the child appears to \"strain\" when speaking because of a voice problem (typically recorded as presence vs. absence, e.g., yes/no).",
+        "question": {
+          "en": "Do you find your child \"straining\" when he or she speaks because of his or her voice problem?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "A little bit"
+            },
+            "value": "aLittleBit"
+          },
+          {
+            "name": {
+              "en": "Moderately"
+            },
+            "value": "moderately"
+          },
+          {
+            "name": {
+              "en": "Quite a bit"
+            },
+            "value": "quiteABit"
+          },
+          {
+            "name": {
+              "en": "Extremely"
+            },
+            "value": "extremely"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_straining",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_os_trouble_food_iquids": {
+        "description": "Frequency with which the child coughs because food or liquids \"go down the wrong pipe\" while eating or drinking, recorded on a frequency response scale (e.g., never to always).",
+        "question": {
+          "en": "How often does your child have trouble with food or liquids \"going down the wrong pipe\" when he or she eats food or drinks liquid and begins to cough after eating or drinking?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "All the time"
+            },
+            "value": "allTheTime"
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": "mostOfTheTime"
+          },
+          {
+            "name": {
+              "en": "Sometimes"
+            },
+            "value": "sometimes"
+          },
+          {
+            "name": {
+              "en": "Rarely"
+            },
+            "value": "rarely"
+          },
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": "never"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_trouble_food_iquids",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_os_via": {
+        "description": "Whether the pediatric voice outcome survey was completed by a data collector (dataCollector) or directly (participant); populated automatically.",
+        "question": {
+          "en": "Peds Voice Outcome Survey via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_outcome_survey/items/peds_os_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

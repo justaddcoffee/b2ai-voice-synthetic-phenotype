@@ -1,0 +1,804 @@
+{
+  "benign_lesions": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/d_voice_benign_lesions_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnois_bl_gold_standard_diagnosis": {
+        "description": "Indicates whether a benign laryngeal lesion was confirmed by laryngoscopy or stroboscopy (response: Yes/No).",
+        "question": {
+          "en": "Does the participant have a benign lesion confirmed by laryngoscopy/stroboscopy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnois_bl_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_b_1": {
+        "description": "Degree of breathiness in the participant\u2019s voice, recorded as a categorical severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_b_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_bl_degree_b_2": {
+        "description": "Degree of breathiness in the participant's voice, recorded as a severity rating (e.g., none, mild, moderate, or severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_b_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_l_1": {
+        "description": "Degree of loudness, recorded as a severity rating (for example none/mild/moderate/severe or an equivalent numeric scale).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_l_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_bl_degree_l_2": {
+        "description": "Perceived loudness (intensity) of the symptom as reported by the participant, recorded as a numeric unitless rating with higher values indicating greater loudness.",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_l_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_l_nature": {
+        "description": "Describes the nature of any loudness abnormality in the voice, e.g., increased (too loud), decreased (soft), variable/fluctuating, or inconsistent.",
+        "question": {
+          "en": "Loudness\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_l_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_legend": {
+        "description": "Legend explaining codes for degree of benign lesion findings: C = Consistent, I = Intermittent, MI = Mildly Deviant, MO = Moderately Deviant, SE = Severely Deviant.",
+        "question": {
+          "en": "Legend:\u00a0C- Sonsistent I = IntermittentMI = Mildly DeviantMO = Moderately DeviantSE = Severely Deviant"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_legend",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_os_1": {
+        "description": "Overall severity of the benign lesion(s) in the left eye (OS) at baseline, recorded on the study\u2019s categorical severity scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_os_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_bl_degree_os_2": {
+        "description": "Overall severity of the benign lesion(s) in the left eye, recorded as a categorical rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_os_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_p_1": {
+        "description": "Participant's voice pitch, recorded either as a perceptual category (e.g., high, normal, low) or as a measured fundamental frequency in Hertz (Hz).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_p_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_bl_degree_p_2": {
+        "description": "Perceived or measured voice pitch for the participant, recorded as a degree (e.g., low/normal/high) or, when available, as a frequency value in hertz (Hz).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_p_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_p_nature": {
+        "description": "Indicates the nature of any pitch abnormality in the participant\u2019s voice, recorded categorically (e.g., high, low, monotone, variable).",
+        "question": {
+          "en": "Pitch\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_p_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_r_1": {
+        "description": "Degree of surface roughness of the benign lesion, recorded as a clinical rating (for example none/mild/moderate/severe or on a numeric scale).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_r_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_bl_degree_r_2": {
+        "description": "Observed roughness severity, recorded as an ordinal/categorical rating (e.g., none, mild, moderate, or severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_r_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_s_1": {
+        "description": "Indicates whether a strain was diagnosed and, if present, its severity (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_s_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_bl_degree_s_2": {
+        "description": "Perceived degree of vocal strain during phonation, recorded as a categorical rating (e.g., none, mild, moderate, or severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_s_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_degree_text": {
+        "description": "Overall degree of dysphonia measured using the CAPE\u2011V visual-analog scale (0\u2013100, with higher scores indicating greater severity).",
+        "question": {
+          "en": "Degree of dysphonia\n\nCAPE-V scale"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_degree_text",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_ds": {
+        "description": "Clinician-recorded diagnosis of the benign lesion (e.g., cyst, lipoma, hemangioma, nevus, papilloma, adenoma, or other specified benign lesion).",
+        "question": {
+          "en": "What is the benign lesion diagnosis?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Anterior glottic web"
+            },
+            "value": "anteriorGlotticWeb"
+          },
+          {
+            "name": {
+              "en": "Fibrous masse (s)"
+            },
+            "value": "fibrousMasses"
+          },
+          {
+            "name": {
+              "en": "Recurrent respiratory papilloma"
+            },
+            "value": "recurrentRespiratoryPapilloma"
+          },
+          {
+            "name": {
+              "en": "Reinke's edema"
+            },
+            "value": "reinkesEdema"
+          },
+          {
+            "name": {
+              "en": "Rheumatoid nodules"
+            },
+            "value": "rheumatoidNodules"
+          },
+          {
+            "name": {
+              "en": "Vocal fold cyst"
+            },
+            "value": "vocalFoldCyst"
+          },
+          {
+            "name": {
+              "en": "Vocal fold nodules"
+            },
+            "value": "vocalFoldNodules"
+          },
+          {
+            "name": {
+              "en": "Vocal fold polyp"
+            },
+            "value": "vocalFoldPolyp"
+          },
+          {
+            "name": {
+              "en": "Vocal fold scarring"
+            },
+            "value": "vocalFoldScarring"
+          },
+          {
+            "name": {
+              "en": "Vocal fold ulcers"
+            },
+            "value": "vocalFoldUlcers"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_ds",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_ds_ll": {
+        "description": "Anatomical location(s) of the lesion(s) on the body, recorded as body site(s) (e.g., left forearm, right cheek, scalp); multiple sites may be listed.",
+        "question": {
+          "en": "Location of lesion(s)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Right vocal fold"
+            },
+            "value": "rightVocalFold"
+          },
+          {
+            "name": {
+              "en": "Left vocal fold"
+            },
+            "value": "leftVocalFold"
+          },
+          {
+            "name": {
+              "en": "Both vocal folds"
+            },
+            "value": "bothVocalFolds"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_ds_ll",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_ds_other": {
+        "description": "Free-text field to specify any other benign lesion diagnosis not covered by the listed response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_ds_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_etiology": {
+        "description": "Primary cause or origin of the benign lesion, recorded categorically (e.g., congenital, traumatic, inflammatory, infectious, neoplastic, or unknown).",
+        "question": {
+          "en": "What is the etiology?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Phonotrauma"
+            },
+            "value": "phonotrauma"
+          },
+          {
+            "name": {
+              "en": "HPV virus (RRP)"
+            },
+            "value": "rrp"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_etiology",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_etiology_other": {
+        "description": "Free-text field to specify the etiology of the benign lesion when \"Other\" is selected.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_etiology_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_treatment": {
+        "description": "Indicates whether the participant has undergone any treatment for this condition (response options: Yes/No).",
+        "question": {
+          "en": "Has the participant undergone any treatment for this condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_treatment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_treatment_lm": {
+        "description": "Indicates whether the participant underwent laryngeal microsurgery to treat the benign lesion (response: Yes/No).",
+        "question": {
+          "en": "Laryngeal microsurgery"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "With laser"
+            },
+            "value": "withLaser"
+          },
+          {
+            "name": {
+              "en": "Without laser"
+            },
+            "value": "withoutLaser"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_treatment_lm",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_treatment_other": {
+        "description": "Free-text description of any other treatment received at baseline for benign lesions that is not captured by the predefined response options.",
+        "question": {
+          "en": "Other, please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_treatment_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_bl_treatment_select___laryngeal_microsurgery": {
+        "description": "Indicates whether the participant selected \"Laryngeal microsurgery\" as a treatment for their benign laryngeal lesion (binary: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngeal microsurgery"
+            },
+            "value": "laryngeal_microsurgery"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_bl_treatment_select___other": {
+        "description": "Indicates whether the participant checked the \"Other\" option on the diagnosis_bl_treatment_select multi-select question, meaning they reported a diagnosis or treatment not listed (checked/unchecked).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_bl_treatment_select___voice_or_speech_therapy": {
+        "description": "Checkbox indicating whether the participant received voice or speech therapy as a treatment option (checked = selected, unchecked/not present = not selected).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_bl_treatment_select___voice_rest": {
+        "description": "Indicates whether the participant selected \"Voice rest\" as a treatment option for their baseline diagnosis (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Select all that apply:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Voice rest"
+            },
+            "value": "voice_rest"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_benign_lesions/items/diagnosis_bl_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

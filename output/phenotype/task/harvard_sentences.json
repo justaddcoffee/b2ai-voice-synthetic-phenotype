@@ -1,0 +1,166 @@
+{
+  "harvard_sentences": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/q_generic_harvard_sentences_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "harvard_sentences_duration": {
+        "description": "Total elapsed time in seconds that the participant took to complete the Harvard sentences questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/items/harvard_sentences_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "harvard_sentences_language": {
+        "description": "Language in which the Harvard Sentences task was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Harvard Sentences Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/items/harvard_sentences_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "harvard_sentences_list_order": {
+        "description": "Comma-separated list indicating the order in which Harvard Sentences were presented during the recording session, given as sentence numbers or identifiers.",
+        "question": {
+          "en": "Harvard Sentence List Order Array (comma separated)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/items/harvard_sentences_list_order",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "harvard_sentences_origin": {
+        "description": "Origin of Harvard Sentences data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Harvard Sentences Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web Appa"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/items/harvard_sentences_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "harvard_sentences_recording_acoustic_task_id": {
+        "description": "Alphanumeric identifier specifying which acoustic task (task version or trial) was used during the Harvard sentences recording.",
+        "question": {
+          "en": "Acoustic Task ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/items/harvard_sentences_recording_acoustic_task_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "harvard_sentences_session_id": {
+        "description": "Unique alphanumeric identifier for the participant recording session associated with the Harvard Sentences task, used to link this entry to other data from the same session.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/items/harvard_sentences_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "harvard_sentences_via": {
+        "description": "Whether the Harvard Sentences task was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "Harvard Sentences via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_generic_harvard_sentences/items/harvard_sentences_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,453 @@
+{
+  "depression": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/d_mood_depression_or_major_depressive_disorder_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_dmdd_gold_standard_diagnosis": {
+        "description": "Self-reported indication of whether the participant has ever been diagnosed with a depressive disorder (Yes/No).",
+        "question": {
+          "en": "Have you been diagnosed with a depressive disorder?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_diagnosed_dd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_dmdd_selection": {
+        "description": "Indicates whether the participant has been diagnosed with Major Depressive Disorder, recorded as a Yes/No response.",
+        "question": {
+          "en": "Major Depressive Disorder"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "6A70 Single episode depressive disorder"
+            },
+            "value": "6A70"
+          },
+          {
+            "name": {
+              "en": "6A71 Recurrent depressive disorder"
+            },
+            "value": "6A71"
+          },
+          {
+            "name": {
+              "en": "6A72 Dysthymic disorder"
+            },
+            "value": "6A72"
+          },
+          {
+            "name": {
+              "en": "6A73 Mixed depressive and anxiety disorder"
+            },
+            "value": "6A73"
+          },
+          {
+            "name": {
+              "en": "GA34.41 Premenstrual dysphoric disorder"
+            },
+            "value": "GA34.41"
+          },
+          {
+            "name": {
+              "en": "6A7Y Other specified depressive disorders"
+            },
+            "value": "6A7Y"
+          },
+          {
+            "name": {
+              "en": "6A7Z Depressive disorders, unspecified"
+            },
+            "value": "6A7Z"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_diagnosed_dd_selection",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_dmdd_how_many_depressive_episodes": {
+        "description": "Approximate number of depressive episodes you've had in your life, where an episode means feeling down or depressed more days than not for at least two weeks (enter a count).",
+        "question": {
+          "en": "Approximately how many depressive episodes have you had in your life (feeling down and depressed more days than not over two weeks)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "More than two"
+            },
+            "value": "moreThanTwo"
+          },
+          {
+            "name": {
+              "en": "More than five"
+            },
+            "value": "moreThanFive"
+          },
+          {
+            "name": {
+              "en": "Not sure"
+            },
+            "value": "notSure"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_how_many_depressive_episodes",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_dmdd_last_depressive_episode": {
+        "description": "Participant-reported timing of their most recent depressive episode (period of feeling depressed more days than not for at least two weeks), recorded as a date or approximate time interval (e.g., days/weeks/months/years) or \"never\" if no episode.",
+        "question": {
+          "en": "When was your last depressive episode (feeling depressed more days than not over\ntwo weeks)?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_last_depressive_episode",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "dmdd_active_psy_med_problems___adhd": {
+        "description": "Indicates whether the participant reported attention-deficit/hyperactivity disorder (ADHD) as an active psychiatric or medical problem (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "ADHD"
+            },
+            "value": "adhd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_active_psy_med_problems___anxiety": {
+        "description": "Indicates whether the participant endorsed \"Anxiety\" as an active psychiatric or medical problem (checkbox: checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Anxiety"
+            },
+            "value": "anxiety"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_active_psy_med_problems___epilepsy": {
+        "description": "Indicates whether the participant reported epilepsy as an active psychiatric or medical problem (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Epilepsy"
+            },
+            "value": "epilepsy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_active_psy_med_problems___laryngeal_cancer": {
+        "description": "Indicates whether the participant reported active laryngeal cancer as a current medical problem (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngeal cancer"
+            },
+            "value": "laryngeal_cancer"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_active_psy_med_problems___ocd": {
+        "description": "Checkbox flag indicating whether the participant reported obsessive\u2013compulsive disorder (OCD) as an active psychiatric problem on the multi-select checklist (checked = selected, unchecked = not selected); note this field is deprecated and moved to \"Q - Mood - Participant History.\"",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "OCD"
+            },
+            "value": "ocd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_active_psy_med_problems___other": {
+        "description": "Indicates whether the participant selected \"Other\" to report an active psychiatric or medical problem not listed among the provided options (binary: selected / not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_active_psy_med_problems___seasonal_allergies": {
+        "description": "Indicates whether the participant reported seasonal allergies as a current (active) medical problem; recorded as a checkbox where selected = yes and unselected = no.",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Seasonal allergies"
+            },
+            "value": "seasonal_allergies"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_active_psy_med_problems___stroke": {
+        "description": "Checkbox indicating the participant endorsed \"Stroke\" as an active medical problem (selected = yes/endorsed; not selected = no/not endorsed).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Stroke"
+            },
+            "value": "stroke"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___adhd": {
+        "description": "Indicates whether the participant reported attention\u2011deficit/hyperactivity disorder (ADHD) as a historical psychiatric or medical problem; response is selected (checked) or not selected (unchecked).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "ADHD"
+            },
+            "value": "adhd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___anxiety": {
+        "description": "Indicates whether the participant reported a history of anxiety among their psychiatric/medical problems (checkbox: checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Anxiety"
+            },
+            "value": "anxiety"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___epilepsy": {
+        "description": "Indicates whether the participant reported a history of epilepsy as a past psychiatric or medical problem (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Epilepsy"
+            },
+            "value": "epilepsy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___laryngeal_cancer": {
+        "description": "Deprecated \u2014 indicates whether the participant reported a history of laryngeal (voice\u2011box) cancer (checkbox: checked = yes/present, unchecked = no/absent).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngeal cancer"
+            },
+            "value": "laryngeal_cancer"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___ocd": {
+        "description": "Indicates whether the participant selected obsessive-compulsive disorder (OCD) as a historical psychiatric/medical problem (checkbox: selected = yes, unselected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "OCD"
+            },
+            "value": "ocd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___other": {
+        "description": "Indicates whether the participant selected \"Other\" to report historical psychiatric or medical problems not listed among the provided options (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___seasonal_allergies": {
+        "description": "Checkbox indicating the participant endorsed seasonal allergies as a historical medical problem (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Seasonal allergies"
+            },
+            "value": "seasonal_allergies"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "dmdd_hist_psy_med_problems___stroke": {
+        "description": "Indicates whether the participant reported a history of stroke as one of their past medical/psychiatric problems (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Stroke"
+            },
+            "value": "stroke"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_depression_or_major_depressive_disorder/items/dmdd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

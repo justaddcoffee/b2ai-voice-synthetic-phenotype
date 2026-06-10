@@ -1,0 +1,5728 @@
+{
+  "tables": [
+    {
+      "table": "acoustic_task",
+      "group": "task",
+      "rows": 681,
+      "columns": 11,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/acoustic_task.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/acoustic_task.json"
+    },
+    {
+      "table": "adhd_adult",
+      "group": "questionnaire",
+      "rows": 73,
+      "columns": 25,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/adhd_adult.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/adhd_adult.json"
+    },
+    {
+      "table": "airway_stenosis",
+      "group": "diagnosis",
+      "rows": 228,
+      "columns": 42,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/airway_stenosis.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/airway_stenosis.json"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "group": "diagnosis",
+      "rows": 264,
+      "columns": 51,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/amyotrophic_lateral_sclerosis.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/amyotrophic_lateral_sclerosis.json"
+    },
+    {
+      "table": "anxiety",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 24,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/anxiety.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/anxiety.json"
+    },
+    {
+      "table": "benign_lesions",
+      "group": "diagnosis",
+      "rows": 72,
+      "columns": 31,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/benign_lesions.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/benign_lesions.json"
+    },
+    {
+      "table": "bipolar_disorder",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 29,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/bipolar_disorder.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/bipolar_disorder.json"
+    },
+    {
+      "table": "cognitive_impairment",
+      "group": "diagnosis",
+      "rows": 248,
+      "columns": 52,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/cognitive_impairment.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/cognitive_impairment.json"
+    },
+    {
+      "table": "confounders",
+      "group": "confounders",
+      "rows": 762,
+      "columns": 667,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/confounders/confounders.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/confounders/confounders.json"
+    },
+    {
+      "table": "control",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 4,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/control.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/control.json"
+    },
+    {
+      "table": "copd_and_asthma",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 82,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/copd_and_asthma.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/copd_and_asthma.json"
+    },
+    {
+      "table": "custom_affect_scale",
+      "group": "questionnaire",
+      "rows": 53,
+      "columns": 22,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/custom_affect_scale.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/custom_affect_scale.json"
+    },
+    {
+      "table": "data_dissemination",
+      "group": "enrollment",
+      "rows": 20,
+      "columns": 11,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/data_dissemination.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/data_dissemination.json"
+    },
+    {
+      "table": "demographics",
+      "group": "demographics",
+      "rows": 407,
+      "columns": 154,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/demographics/demographics.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/demographics/demographics.json"
+    },
+    {
+      "table": "depression",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 22,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/depression.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/depression.json"
+    },
+    {
+      "table": "dsm5_adult",
+      "group": "questionnaire",
+      "rows": 121,
+      "columns": 47,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/dsm5_adult.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/dsm5_adult.json"
+    },
+    {
+      "table": "dyspnea_index",
+      "group": "questionnaire",
+      "rows": 71,
+      "columns": 19,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/dyspnea_index.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/dyspnea_index.json"
+    },
+    {
+      "table": "eligibility",
+      "group": "enrollment",
+      "rows": 359,
+      "columns": 46,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/eligibility.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/eligibility.json"
+    },
+    {
+      "table": "enrollment_form",
+      "group": "enrollment",
+      "rows": 316,
+      "columns": 61,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/enrollment_form.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/enrollment_form.json"
+    },
+    {
+      "table": "gad7_anxiety",
+      "group": "questionnaire",
+      "rows": 125,
+      "columns": 17,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/gad7_anxiety.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/gad7_anxiety.json"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 39,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/glottic_insufficiency.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/glottic_insufficiency.json"
+    },
+    {
+      "table": "harvard_sentences",
+      "group": "task",
+      "rows": 20,
+      "columns": 9,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/harvard_sentences.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/harvard_sentences.json"
+    },
+    {
+      "table": "huntingtons_disease",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 36,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/huntingtons_disease.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/huntingtons_disease.json"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "group": "diagnosis",
+      "rows": 298,
+      "columns": 55,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/laryngeal_cancer.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/laryngeal_cancer.json"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "group": "diagnosis",
+      "rows": 309,
+      "columns": 51,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/laryngeal_dystonia.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/laryngeal_dystonia.json"
+    },
+    {
+      "table": "laryngitis",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 57,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/laryngitis.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/laryngitis.json"
+    },
+    {
+      "table": "leicester_cough_questionnaire",
+      "group": "questionnaire",
+      "rows": 124,
+      "columns": 26,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/leicester_cough_questionnaire.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/leicester_cough_questionnaire.json"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 46,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/muscle_tension_dysphonia.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/muscle_tension_dysphonia.json"
+    },
+    {
+      "table": "panas",
+      "group": "questionnaire",
+      "rows": 44,
+      "columns": 19,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/panas.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/panas.json"
+    },
+    {
+      "table": "parkinsons_disease",
+      "group": "diagnosis",
+      "rows": 321,
+      "columns": 73,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/parkinsons_disease.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/parkinsons_disease.json"
+    },
+    {
+      "table": "participant",
+      "group": "enrollment",
+      "rows": 16,
+      "columns": 10,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/participant.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/enrollment/participant.json"
+    },
+    {
+      "table": "pediatric_demographics",
+      "group": "pediatric",
+      "rows": 209,
+      "columns": 32,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric/pediatric_demographics.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric/pediatric_demographics.json"
+    },
+    {
+      "table": "pediatric_healthy",
+      "group": "pediatric",
+      "rows": 20,
+      "columns": 3,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric/pediatric_healthy.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric/pediatric_healthy.json"
+    },
+    {
+      "table": "pediatric_hqa",
+      "group": "pediatric_questionnaire",
+      "rows": 20,
+      "columns": 17,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_hqa.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_hqa.json"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "group": "pediatric",
+      "rows": 20,
+      "columns": 145,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric/pediatric_medical_conditions.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric/pediatric_medical_conditions.json"
+    },
+    {
+      "table": "pediatric_vhi10",
+      "group": "pediatric_questionnaire",
+      "rows": 20,
+      "columns": 34,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_vhi10.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_vhi10.json"
+    },
+    {
+      "table": "pediatric_voice_outcome_survey",
+      "group": "pediatric_questionnaire",
+      "rows": 20,
+      "columns": 11,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_voice_outcome_survey.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_voice_outcome_survey.json"
+    },
+    {
+      "table": "pediatric_voice_related_qol_survey",
+      "group": "pediatric_questionnaire",
+      "rows": 20,
+      "columns": 18,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_voice_related_qol_survey.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/pediatric_questionnaire/pediatric_voice_related_qol_survey.json"
+    },
+    {
+      "table": "phq9",
+      "group": "questionnaire",
+      "rows": 170,
+      "columns": 19,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/phq9.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/phq9.json"
+    },
+    {
+      "table": "precancerous_lesions",
+      "group": "diagnosis",
+      "rows": 236,
+      "columns": 54,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/precancerous_lesions.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/precancerous_lesions.json"
+    },
+    {
+      "table": "productive_vocabulary",
+      "group": "questionnaire",
+      "rows": 11,
+      "columns": 26,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/productive_vocabulary.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/productive_vocabulary.json"
+    },
+    {
+      "table": "psychiatric_history",
+      "group": "questionnaire",
+      "rows": 20,
+      "columns": 14,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/psychiatric_history.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/psychiatric_history.json"
+    },
+    {
+      "table": "ptsd_adult",
+      "group": "questionnaire",
+      "rows": 41,
+      "columns": 17,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/ptsd_adult.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/ptsd_adult.json"
+    },
+    {
+      "table": "random_item_generation",
+      "group": "task",
+      "rows": 3,
+      "columns": 9,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/random_item_generation.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/random_item_generation.json"
+    },
+    {
+      "table": "recording",
+      "group": "task",
+      "rows": 1000,
+      "columns": 15,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/recording.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/recording.json"
+    },
+    {
+      "table": "session",
+      "group": "task",
+      "rows": 47,
+      "columns": 10,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/session.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/session.json"
+    },
+    {
+      "table": "stroop",
+      "group": "task",
+      "rows": 58,
+      "columns": 68,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/stroop.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/stroop.json"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 38,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/unexplained_chronic_cough.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/unexplained_chronic_cough.json"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "group": "diagnosis",
+      "rows": 20,
+      "columns": 43,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/unilateral_vocal_fold_paralysis.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/diagnosis/unilateral_vocal_fold_paralysis.json"
+    },
+    {
+      "table": "vhi10",
+      "group": "questionnaire",
+      "rows": 156,
+      "columns": 18,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/vhi10.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/vhi10.json"
+    },
+    {
+      "table": "voice_perception",
+      "group": "questionnaire",
+      "rows": 41,
+      "columns": 8,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/voice_perception.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/questionnaire/voice_perception.json"
+    },
+    {
+      "table": "winograd",
+      "group": "task",
+      "rows": 3,
+      "columns": 286,
+      "tsv": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/winograd.tsv",
+      "json": "/private/tmp/b2ai-voice-synthetic-phenotype/output/phenotype/task/winograd.json"
+    }
+  ],
+  "missing_columns": [
+    {
+      "table": "acoustic_task",
+      "column_name_source": "acoustic_task_language"
+    },
+    {
+      "table": "acoustic_task",
+      "column_name_source": "acoustic_task_origin"
+    },
+    {
+      "table": "acoustic_task",
+      "column_name_source": "acoustic_task_via"
+    },
+    {
+      "table": "adhd_adult",
+      "column_name_source": "adhd_language"
+    },
+    {
+      "table": "adhd_adult",
+      "column_name_source": "adhd_origin"
+    },
+    {
+      "table": "adhd_adult",
+      "column_name_source": "adhd_via"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_as"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_as_c"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_as_s"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_ds_ac_ref"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_ds_bc_ref"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_ds_bvfi_gs_other"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_ds_cc_ref"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_ds_mcg_ref"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_ds_mluas"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_etiology_other"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_pft_document"
+    },
+    {
+      "table": "airway_stenosis",
+      "column_name_source": "diagnosis_as_treatment_surgery_other"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_etiology_environmental_factors"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_etiology_genetic_factors_other"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_gsd"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_gsd_confirmation_method"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_idt_emg_ncs"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_idt_genetic_testing"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_idt_lumbar_puncture"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_idt_mri"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_idt_other"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_na_other"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_treatment_and_management_yes_medications_other"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_treatment_and_management_yes_supportive_care_other"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_gsd_confirmation_method___investigations_excluding_disease_processes"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_gsd_confirmation_method___presence_of_umn_lmn_signs"
+    },
+    {
+      "table": "amyotrophic_lateral_sclerosis",
+      "column_name_source": "diagnosis_als_gsd_confirmation_method___progressive_motor_impairment"
+    },
+    {
+      "table": "anxiety",
+      "column_name_source": "diagnosis_ad_describe_psychotherapy"
+    },
+    {
+      "table": "anxiety",
+      "column_name_source": "diagnosis_ad_last_anxious_episode"
+    },
+    {
+      "table": "anxiety",
+      "column_name_source": "diagnosis_diagnosed_ad_selection"
+    },
+    {
+      "table": "benign_lesions",
+      "column_name_source": "diagnosis_bl_degree_l_nature"
+    },
+    {
+      "table": "benign_lesions",
+      "column_name_source": "diagnosis_bl_degree_legend"
+    },
+    {
+      "table": "benign_lesions",
+      "column_name_source": "diagnosis_bl_degree_p_nature"
+    },
+    {
+      "table": "benign_lesions",
+      "column_name_source": "diagnosis_bl_degree_text"
+    },
+    {
+      "table": "benign_lesions",
+      "column_name_source": "diagnosis_bl_ds_other"
+    },
+    {
+      "table": "benign_lesions",
+      "column_name_source": "diagnosis_bl_etiology_other"
+    },
+    {
+      "table": "benign_lesions",
+      "column_name_source": "diagnosis_bl_treatment_other"
+    },
+    {
+      "table": "bipolar_disorder",
+      "column_name_source": "mbd_diagnosed_bipolar_i_ii_other"
+    },
+    {
+      "table": "bipolar_disorder",
+      "column_name_source": "mbd_diagnosed_bm_selection"
+    },
+    {
+      "table": "bipolar_disorder",
+      "column_name_source": "mbd_diagnosed_other"
+    },
+    {
+      "table": "bipolar_disorder",
+      "column_name_source": "mbd_last_depressive_episode"
+    },
+    {
+      "table": "bipolar_disorder",
+      "column_name_source": "mbd_last_manic_episode"
+    },
+    {
+      "table": "bipolar_disorder",
+      "column_name_source": "mbd_prescribed_medication"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_dt_other"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_etiology_gf_other"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_etiology_other"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_etiology_other_medical_conditions"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_clinical_history"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_cognitive_testing"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_confirmation_method"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_confirmation_method_other"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_functional_inventory"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_other_investigations"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_treatment_obtained_yes_medications_other"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi_other"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_confirmation_method___blood_biomarkers"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_confirmation_method___clinical_history"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_confirmation_method___cognitive_testing"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_confirmation_method___functional_inventory"
+    },
+    {
+      "table": "cognitive_impairment",
+      "column_name_source": "diagnosis_alz_dementia_mci_gsd_confirmation_method___other"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "acid_reflux"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "adhd_med_hist_psychological"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "age_started_using_nicotine_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "age_stopped_using_nicotine_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "airway_stenosis_med_hist_throat"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "airway_surgery_reconstruction"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_amt_v2"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_freq_v2"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_substance_use_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_today_v2"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "allergy_medications"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "analgesics"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "androgenic_steroids"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anti_anxiety_medication"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "antibiotics"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anticholergenics"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "antidepressants"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "antiepileptics"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anxiety_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anxiety_nervousness"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "any_dental_condition"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "any_dental_condition_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "any_infectious_disease"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "any_infectious_disease_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "apraxia_of_speech"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "asd_med_hist_psychological"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "asthma_med_hist_lung"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ataxia"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "atrial_fibrillation"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "average_number_of_uses_each_day"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "average_used_nicotine_over_entire_time"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bipolar_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "blood_pressure_medications"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "botox_injections"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bpd_med_hist_psychological"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "brain_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "brain_tumor"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bronchiectasis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "c_pap"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chemotherapy"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chest_surgery"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chest_wall_trauma"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_cough_med_hist_throat"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_ear_infections"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_ear_surgery"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_kidney_disease"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_pericarditis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "cleft_lip"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "cleft_palate"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "club_drugs"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "cocaine"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "cochlear_implant"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "confounders_completed_at"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "confounders_language"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "confounders_origin"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "confounders_started_at"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "confounders_via"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "confusion"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "congestive_heart_failure"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "contraceptive_birth_control"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "copd_med_hist_lung"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "cordotomy_arytenoidectomy_arytenoid_tie_back"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "coronary_heart_disease"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "coughing_clearing_throat"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "covid_med_hist_lung"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "covid_tested_positive_last_10_days"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "craniofacial_trauma"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "current_recovery_alcohol_v2"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "current_substance_use_recovery"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "current_use_nicotine_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "currently_considered_obese"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "currently_have_diabetes"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "currently_pregnant"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "daily_env_pollution_affects_your_breathing_voice"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "decongestants"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "deep_brain_stimulator"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "depression_major_depressive_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "diabetes_type"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "diuretics"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "dizziness"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "dysarthria"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ear_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ear_tubes"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "eating_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "edible_substance_in_past_three_months"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "emphysema"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "epilepsy"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "esophageal_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "esophageal_dilation"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_alcohol_rehab"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "experimental_treatment"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "experimental_treatment_current_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "experimental_treatment_past_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "glottic_insufficiency_med_hist_throat"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "hallucinogens"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "headache_migraine"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "hearing_loss"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "heroin"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "hormones"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "hrt"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "immune_suppressors"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "immunotherapy"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "inhalants"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "inhaled_corticosteroids"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "injection_implant_to_vocal_folds"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "insulin"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "interstitial_lung_disease"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngeal_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngitis_med_hist_throat"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngospasm_irritable_larynx"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lesions_vocal_cord"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lobectomy"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lung_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "marijuana"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_enmt"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_hist_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_hist_lung"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_neuro"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_psychological"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "methamphetamine"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "mindfulness_meditation"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "multiple_sclerosis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "muscle_relaxants"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "muscle_tension_dysphonia"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "nasal_congestion_obstruction"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "neuro_modulators"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "non_surgical_treatment_enmt_speech_cond"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "non_surgical_treatment_enmt_speech_cond_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "nose_surgery"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "nsaids"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "number_of_uses_per_day_now"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "number_years_used_nicotine"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "obesity"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "obsessive_compulsive_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "opiates"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "oral_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "oral_steroids"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "osa_med_hist_lung"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_current_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_past_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_treatment"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_treatment_past_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_ear_nose_mouth_condition"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_ear_nose_mouth_condition_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_heart_disease"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_heart_disease_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_hormone_replacement"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_hormone_replacement_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_lung_conditions"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_lung_conditions_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_lung_treatment"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_lung_treatment_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_menstruate_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_condition"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_condition_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_treatment"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_treatment_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_speech_condition"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_speech_conditions_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_surgical_treatment_enmt_speech_cond_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_surgical_treatment_enmt_speech_condition"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_throat_condition"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_throat_condition_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_treatment_cancer_current_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_treatment_psychological_condition"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_treatment_psychological_condition_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_voice_activity"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "pain_medications"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "painkillers"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "panic_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "parkinsons_disease"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "pneumothorax_atelectasis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "prolonged_intubation"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "psychological_condition_other"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "psychological_condition_other_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "psychotropic_antipsychotic_medications"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ptsd_med_hist_psychological"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "pulmonary_hypertension"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation_to_head_neck"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation_to_the_chest"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radioactive_iodine"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "recreational_drug_use"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "recurrent_bronchitis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "reflux_medications"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "rehab_counseling_substance_use"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "schizophrenia_med_hist_psychological"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "scoliosis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "scratchy_sore_throat"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "seasonal_allergies_med_hist_enm"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sedatives"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "shortness_breath"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sinus_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sinus_surgery"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sinusitis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sjogrens_syndrome"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sleep_disturbance"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sleep_surgery"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "smoked_substance_in_past_three_months"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "smoking_age_regular_cigarette_smoking_age"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "smoking_age_stopped"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "smoking_marijuana"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "speech_difficulty"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "speech_voice_swallowing_therapy"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "started_using_nicotine_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "stimulants"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "stimulants_medications"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "stopped_using_nicotine_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "stroke"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "stutter_dysfluency"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "supplemental_oxygen"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "surgery"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "swallowing_disorder"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "talk_therapy_mental_health_prof"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "tell_us_about_you_health_header"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_cancer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_disease"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_replacement"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "times_use_nicotine_per_day"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_caffeinated_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_other_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_drink_caffeinated_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "tonsillectomy"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "tracheostomy"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "traumatic_brain_injury"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "tuberculosis"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_caffeinated_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_other_specify"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_drink_caffeinated_products"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "used_drugs"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "used_nicotine_products_in_entire_life"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "used_substance_on_your_own"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vagal_nerve_stimulator"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "velopharyngeal_insufficiency"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_cord_dysfunction"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_fold_hemorrhage"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "years_used_nicotine"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "acid_reflux___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "acid_reflux___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "acid_reflux___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "acid_reflux___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "adhd_med_hist_psychological___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "adhd_med_hist_psychological___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "adhd_med_hist_psychological___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "adhd_med_hist_psychological___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "airway_stenosis_med_hist_throat___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "airway_stenosis_med_hist_throat___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "airway_stenosis_med_hist_throat___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "airway_stenosis_med_hist_throat___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_substance_use_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_substance_use_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_substance_use_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "alcohol_substance_use_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anxiety_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anxiety_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anxiety_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "anxiety_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "asd_med_hist_psychological___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "asd_med_hist_psychological___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "asd_med_hist_psychological___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "asd_med_hist_psychological___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bipolar_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bipolar_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bipolar_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bipolar_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "botox_injections___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "botox_injections___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "botox_injections___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "botox_injections___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bpd_med_hist_psychological___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bpd_med_hist_psychological___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bpd_med_hist_psychological___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "bpd_med_hist_psychological___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "brain_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "brain_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "brain_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "brain_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "c_pap___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "c_pap___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "c_pap___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "c_pap___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chemotherapy___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chemotherapy___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chemotherapy___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chemotherapy___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_cough_med_hist_throat___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_cough_med_hist_throat___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_cough_med_hist_throat___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "chronic_cough_med_hist_throat___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "deep_brain_stimulator___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "deep_brain_stimulator___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "deep_brain_stimulator___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "deep_brain_stimulator___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "depression_major_depressive_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "depression_major_depressive_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "depression_major_depressive_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "depression_major_depressive_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ear_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ear_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ear_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ear_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "eating_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "eating_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "eating_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "eating_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "esophageal_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "esophageal_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "esophageal_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "esophageal_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products___cigarette_cigar"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products___electronic_nicotine_product"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products___never_used_nicotine_product"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products___nicotine_gum_chew"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products___nicotine_patch"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ever_used_nicotine_products___other"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "experimental_treatment___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "experimental_treatment___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "experimental_treatment___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "experimental_treatment___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "glottic_insufficiency_med_hist_throat___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "glottic_insufficiency_med_hist_throat___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "glottic_insufficiency_med_hist_throat___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "glottic_insufficiency_med_hist_throat___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "immunotherapy___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "immunotherapy___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "immunotherapy___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "immunotherapy___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "injection_implant_to_vocal_folds___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "injection_implant_to_vocal_folds___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "injection_implant_to_vocal_folds___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "injection_implant_to_vocal_folds___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngeal_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngeal_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngeal_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngeal_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngitis_med_hist_throat___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngitis_med_hist_throat___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngitis_med_hist_throat___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngitis_med_hist_throat___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngospasm_irritable_larynx___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngospasm_irritable_larynx___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngospasm_irritable_larynx___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "laryngospasm_irritable_larynx___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lesions_vocal_cord___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lesions_vocal_cord___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lesions_vocal_cord___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lesions_vocal_cord___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lung_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lung_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lung_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "lung_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_enmt___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_enmt___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_enmt___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_enmt___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_hist_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_hist_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_hist_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_hist_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_neuro___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_neuro___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_neuro___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_neuro___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_psychological___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_psychological___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_psychological___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "medication_med_history_psychological___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "mindfulness_meditation___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "mindfulness_meditation___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "mindfulness_meditation___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "mindfulness_meditation___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "muscle_tension_dysphonia___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "muscle_tension_dysphonia___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "muscle_tension_dysphonia___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "muscle_tension_dysphonia___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "non_surgical_treatment_enmt_speech_cond___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "non_surgical_treatment_enmt_speech_cond___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "non_surgical_treatment_enmt_speech_cond___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "non_surgical_treatment_enmt_speech_cond___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "obsessive_compulsive_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "obsessive_compulsive_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "obsessive_compulsive_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "obsessive_compulsive_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "oral_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "oral_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "oral_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "oral_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_treatment___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_treatment___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_treatment___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_cancer_treatment___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_treatment___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_treatment___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_treatment___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_neurological_treatment___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_throat_condition___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_throat_condition___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_throat_condition___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_throat_condition___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_treatment_psychological_condition___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_treatment_psychological_condition___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_treatment_psychological_condition___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "other_treatment_psychological_condition___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "panic_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "panic_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "panic_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "panic_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "psychological_condition_other___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "psychological_condition_other___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "psychological_condition_other___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "psychological_condition_other___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ptsd_med_hist_psychological___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ptsd_med_hist_psychological___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ptsd_med_hist_psychological___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "ptsd_med_hist_psychological___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation_to_head_neck___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation_to_head_neck___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation_to_head_neck___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radiation_to_head_neck___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radioactive_iodine___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radioactive_iodine___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radioactive_iodine___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "radioactive_iodine___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "schizophrenia_med_hist_psychological___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "schizophrenia_med_hist_psychological___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "schizophrenia_med_hist_psychological___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "schizophrenia_med_hist_psychological___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sinus_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sinus_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sinus_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "sinus_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "speech_voice_swallowing_therapy___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "speech_voice_swallowing_therapy___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "speech_voice_swallowing_therapy___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "speech_voice_swallowing_therapy___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "surgery___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "surgery___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "surgery___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "surgery___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "swallowing_disorder___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "swallowing_disorder___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "swallowing_disorder___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "swallowing_disorder___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "talk_therapy_mental_health_prof___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "talk_therapy_mental_health_prof___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "talk_therapy_mental_health_prof___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "talk_therapy_mental_health_prof___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_cancer___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_cancer___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_cancer___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_cancer___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_disease___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_disease___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_disease___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "thyroid_disease___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_caffeinated_products___caffeinated_teas"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_caffeinated_products___carbonated_beverages"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_caffeinated_products___coffee"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_caffeinated_products___energy_drinks"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_caffeinated_products___espresso"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "today_consume_caffeinated_products___other"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_caffeinated_products___caffeinated_teas"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_caffeinated_products___carbonated_beverages"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_caffeinated_products___coffee"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_caffeinated_products___energy_drinks"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_caffeinated_products___espresso"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "typical_day_consume_caffeinated_products___other"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vagal_nerve_stimulator___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vagal_nerve_stimulator___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vagal_nerve_stimulator___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vagal_nerve_stimulator___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_bilateral___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_bilateral___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_bilateral___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_bilateral___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_unilateral___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_unilateral___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_unilateral___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vfp_unilateral___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_cord_dysfunction___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_cord_dysfunction___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_cord_dysfunction___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_cord_dysfunction___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_fold_hemorrhage___current"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_fold_hemorrhage___never"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_fold_hemorrhage___no_answer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "vocal_fold_hemorrhage___past"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___administrative_assistant"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___attorney"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___barista"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___bartender"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___call_center_worker"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___cheerleader"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___child_care_provider"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___exercise_instructor"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___minister_preacher"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___none"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___other"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___parent_guardian_caregiver"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___public_speaker"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___receptionist"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___salesperson"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___singer"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___teacher"
+    },
+    {
+      "table": "confounders",
+      "column_name_source": "voice_activity_v2___waiter"
+    },
+    {
+      "table": "control",
+      "column_name_source": "diagnosis_c_ac"
+    },
+    {
+      "table": "control",
+      "column_name_source": "diagnosis_c_ac_specified"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_10_pack_year_tobacco_cigarette"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_absolute_eosinophil_count"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_act_score"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_has_subtype"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_probability"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_subtype"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_subtype_other"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_ats_ers_criteria_fev1"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_ats_ers_criteria_fvc"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_cat_score"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_copd"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_copd_asthma"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_copd_subtype"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_current_smoker"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_environmental_allergy_history"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_feno_value"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_feno_within_12_months"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_fev1"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_gold_group"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_ics_dosage"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_mmrc_grade_score"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_moderate_exacerbations_count"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pft_file"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pft_lung"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pft_within_6_months"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pulmonary_symptoms"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_responsiveness_criteria"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_restrictive"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_severe_exacerbations_count"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_significant_inhalation_exposure_history"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_significant_inhalation_exposure_history_explanation"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_significant_inhalation_exposure_history_explanation_other"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_spirometry_ce"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_spirometry_test"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_spirometry_verification"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_subtype___allergic"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_subtype___eosinophilic"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_subtype___obese"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_subtype___other"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_asthma_subtype___type_2_low"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_copd_subtype___aatd"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_copd_subtype___chronic_bronchitis"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_copd_subtype___emphysema"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_copd_subtype___eosinophilic"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___antibiotics"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___biologics"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___ics"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___laba"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___lama"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___leukotriene_inhibitors"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___methylxanthines"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___mucolytics"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___others"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___pde3"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___pde4"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___saba"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___sama"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pharmacologic_treatment___systemic_steroids"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pulmonary_symptoms___chronic_cough"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pulmonary_symptoms___dyspnea"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pulmonary_symptoms___sputum_production"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_pulmonary_symptoms___wheezing"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_significant_inhalation_exposure_history_explanation___biomass_fuels"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_significant_inhalation_exposure_history_explanation___other"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "diagnosis_ca_significant_inhalation_exposure_history_explanation___secondhand_smoke"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___chest_ct"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___chrf"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___cxr"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___hypoxia"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___ild"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___pleural_effusion"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___pneumonia"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___pneumothorax"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___prior_history"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___pulmonary_hypertension"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___resp_failure_intubation"
+    },
+    {
+      "table": "copd_and_asthma",
+      "column_name_source": "part_copd___resp_failure_nippv"
+    },
+    {
+      "table": "custom_affect_scale",
+      "column_name_source": "custom_affect_scale_completed_at"
+    },
+    {
+      "table": "custom_affect_scale",
+      "column_name_source": "custom_affect_scale_language"
+    },
+    {
+      "table": "custom_affect_scale",
+      "column_name_source": "custom_affect_scale_origin"
+    },
+    {
+      "table": "custom_affect_scale",
+      "column_name_source": "custom_affect_scale_started_at"
+    },
+    {
+      "table": "custom_affect_scale",
+      "column_name_source": "custom_affect_scale_via"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___feasibility_participant"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___incomplete_data_collection_acoustic_tasks"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___incomplete_data_collection_questionnaire_tasks"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___missing_consent"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___missing_diagnosis"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___other"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___participant_lost_to_follow_up"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___participant_removed_from_eligibility"
+    },
+    {
+      "table": "data_dissemination",
+      "column_name_source": "exclude_reason___participant_withdrew"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "canadian_race"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "cognition"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "colorblind"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "country"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "demographics_completed_at"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "demographics_language"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "demographics_origin"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "demographics_started_at"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "demographics_via"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "edu_level"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "financial_assistance_ca"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "financial_assistance_usa"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "gender_identity"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hearing"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "live_by_yourself"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "mobility"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "native_american_race"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "occupation"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "other_edu_level"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "other_employ_specify"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "other_gender_identity"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "other_race_specify"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "other_sex_orientation"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "other_transportation"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "pacific_islander_race"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "roommate"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "self_care"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "sex_assigned_at_birth"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "tone_deaf"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "transportation"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "veteran"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "vision"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "white_race"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "zipcode"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20297"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20305"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20313"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20321"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20339"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20347"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20354"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20362"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20370"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20388"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20396"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20404"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20412"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20420"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20438"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20446"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20453"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20461"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20479"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20487"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20495"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20503"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20511"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "asian_race___20529"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_ca___1"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_ca___2"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_ca___3"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_ca___4"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_ca___5"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_usa___1"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_usa___2"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_usa___3"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_usa___4"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "assistance_programs_usa___5"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20560"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20586"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20602"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20677"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20685"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20693"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20701"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20719"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20727"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20735"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20743"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "black_race___20750"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "canadian_race___ca_first_nation"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "canadian_race___ca_inuit"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "canadian_race___ca_metis"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "employ_status___10"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "employ_status___11"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "employ_status___12"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "employ_status___13"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___1"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___2"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___3"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___4"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___5"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___6"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___7"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___8"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "hispanic_latino_selection___9"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "native_american_race___10041"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "native_american_race___17350"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "pacific_islander_race___20784"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "pacific_islander_race___20859"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "pacific_islander_race___21006"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "pacific_islander_race___25007"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "race___1"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "race___2"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "race___3"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "race___4"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "race___5"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "race___6"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "race___7"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "white_race___21089"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "white_race___21188"
+    },
+    {
+      "table": "demographics",
+      "column_name_source": "white_race___21295"
+    },
+    {
+      "table": "depression",
+      "column_name_source": "dmdd_diagnosed_dd_selection"
+    },
+    {
+      "table": "depression",
+      "column_name_source": "dmdd_last_depressive_episode"
+    },
+    {
+      "table": "dsm5_adult",
+      "column_name_source": "dsm_5_completed_at"
+    },
+    {
+      "table": "dsm5_adult",
+      "column_name_source": "dsm_5_language"
+    },
+    {
+      "table": "dsm5_adult",
+      "column_name_source": "dsm_5_origin"
+    },
+    {
+      "table": "dsm5_adult",
+      "column_name_source": "dsm_5_started_at"
+    },
+    {
+      "table": "dsm5_adult",
+      "column_name_source": "dsm_5_via"
+    },
+    {
+      "table": "dyspnea_index",
+      "column_name_source": "dyspnea_index_completed_at"
+    },
+    {
+      "table": "dyspnea_index",
+      "column_name_source": "dyspnea_index_language"
+    },
+    {
+      "table": "dyspnea_index",
+      "column_name_source": "dyspnea_index_origin"
+    },
+    {
+      "table": "dyspnea_index",
+      "column_name_source": "dyspnea_index_started_at"
+    },
+    {
+      "table": "dyspnea_index",
+      "column_name_source": "dyspnea_index_via"
+    },
+    {
+      "table": "eligibility",
+      "column_name_source": "autism"
+    },
+    {
+      "table": "eligibility",
+      "column_name_source": "cond_sel_prompt"
+    },
+    {
+      "table": "eligibility",
+      "column_name_source": "glottic_insufficiency"
+    },
+    {
+      "table": "eligibility",
+      "column_name_source": "huntingtons"
+    },
+    {
+      "table": "eligibility",
+      "column_name_source": "laryngitis"
+    },
+    {
+      "table": "eligibility",
+      "column_name_source": "mtd"
+    },
+    {
+      "table": "eligibility",
+      "column_name_source": "speech_delay"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_completed_at"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_cond_prompt"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_dob"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_duration"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_eligible_studies"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_email"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_enrollment"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_enrollment_institution"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_enrollment_origin"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_enrollment_via"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_first_name"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_is_control_participant"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_last_name"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_learn_about_this_study"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_learn_about_this_study_event"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_learn_about_this_study_other"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_other_reason_decline"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_participant_study_id"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_phone_number"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_reason_decline_enroll"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_remote_collection_agreement_terms"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_researcher_email"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_started_at"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_eligible_studies___1"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_eligible_studies___2"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_eligible_studies___3"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_eligible_studies___4"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_eligible_studies___5"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_remote_collection_agreement_terms___ef_agree_video_camera"
+    },
+    {
+      "table": "enrollment_form",
+      "column_name_source": "ef_remote_collection_agreement_terms___ef_confirmed_clinical_diagnosis"
+    },
+    {
+      "table": "gad7_anxiety",
+      "column_name_source": "gad_7_completed_at"
+    },
+    {
+      "table": "gad7_anxiety",
+      "column_name_source": "gad_7_language"
+    },
+    {
+      "table": "gad7_anxiety",
+      "column_name_source": "gad_7_origin"
+    },
+    {
+      "table": "gad7_anxiety",
+      "column_name_source": "gad_7_started_at"
+    },
+    {
+      "table": "gad7_anxiety",
+      "column_name_source": "gad_7_via"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnois_gi_gsd"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_d"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_d_aoc"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_d_aoc_other"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_d_other"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_b_1"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_b_2"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_comments"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_comments_other"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_comments_other_2"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_l_1"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_l_2"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_l_nature"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_legend"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_os_1"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_os_2"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_p_1"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_p_2"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_p_nature"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_r_1"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_r_2"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_s_1"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_s_2"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_degree_text"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_dogg"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_slogg"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_treatment"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_treatment_other"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_treatment_select"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_slogg___anterior_glottic_gap"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_slogg___asymmetric"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_slogg___posterior_glottic_gap"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_slogg___spindle_shaped"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_treatment_select___bilateral_medialization_thyroplasty"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_treatment_select___injection_laryngoplasty"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_treatment_select___other"
+    },
+    {
+      "table": "glottic_insufficiency",
+      "column_name_source": "diagnosis_gi_treatment_select___voice_or_speech_therapy"
+    },
+    {
+      "table": "harvard_sentences",
+      "column_name_source": "harvard_sentences_duration"
+    },
+    {
+      "table": "harvard_sentences",
+      "column_name_source": "harvard_sentences_language"
+    },
+    {
+      "table": "harvard_sentences",
+      "column_name_source": "harvard_sentences_list_order"
+    },
+    {
+      "table": "harvard_sentences",
+      "column_name_source": "harvard_sentences_origin"
+    },
+    {
+      "table": "harvard_sentences",
+      "column_name_source": "harvard_sentences_recording_acoustic_task_id"
+    },
+    {
+      "table": "harvard_sentences",
+      "column_name_source": "harvard_sentences_session_id"
+    },
+    {
+      "table": "harvard_sentences",
+      "column_name_source": "harvard_sentences_via"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "diagnosis_hd_gsd"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "diagnosis_hd_gsd_confirmation_method"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_activities_of_daily_living"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_antidepressant_specify"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_any_treatment"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_cag_repeat_length"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_cag_repeat_length_known"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_care_level"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_dcl"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_disease_subtype"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_domestic_chores"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_finances"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_medications_selection"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_motor_exam"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_neuroleptic_specify"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_occupation"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_slp_therapy_selection"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_total"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_total_func_cap_rating_scale"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_type_of_treatment"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_uhdrs_speech_training"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_uhdrs_total_chorea_score"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_uhdrs_total_motor_score"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_vmat2_inhibitor_specify"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "diagnosis_hd_gsd_confirmation_method___consistent_clinical_presentation"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "diagnosis_hd_gsd_confirmation_method___genetic_testing"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_medications_selection___antidepressant"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_medications_selection___benzodiazepine"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_medications_selection___neuroleptic"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_medications_selection___vmat2_inhibitor"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_slp_therapy_selection___current"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_slp_therapy_selection___prior"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_type_of_treatment___medications"
+    },
+    {
+      "table": "huntingtons_disease",
+      "column_name_source": "hd_type_of_treatment___slp_therapy"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_degree_l_nature"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_degree_legend"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_degree_p_nature"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_degree_text"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_ds_n_ref"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_ds_t_ref"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_etiology_other"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_gsd"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_gsd_confirmation_method"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_treatment_other"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_gsd_confirmation_method___biopsy_pathology"
+    },
+    {
+      "table": "laryngeal_cancer",
+      "column_name_source": "diagnosis_lc_gsd_confirmation_method___laryngoscopy_stroboscopy"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_degree_comments_other"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_degree_comments_other_2"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_degree_l_nature"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_degree_legend"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_degree_p_nature"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_degree_text"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_etiology_cc_other"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_etiology_other"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_gsd"
+    },
+    {
+      "table": "laryngeal_dystonia",
+      "column_name_source": "diagnosis_ld_treatment_other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_acute_or_chronic"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_b_1"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_b_2"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_comments"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_comments_other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_comments_other_2"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_l_1"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_l_2"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_l_nature"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_legend"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_os_1"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_os_2"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_p_1"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_p_2"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_p_nature"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_r_1"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_r_2"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_s_1"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_s_2"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_degree_text"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_determined_by"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_determined_by_other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_ei"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_ei_oi"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_infection"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_gsd"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_sd"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_sd_known"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_mt"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_mt_other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_select"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_determined_by___laryngologist"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_determined_by___other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_determined_by___otolaryngologist"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology___environmental_irritants"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology___infection"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology___other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology___vocal_misuse_and_abuse"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_ei___other_inhaled"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_ei___smoker"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_infection___bacterial"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_infection___fungal"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_infection___unknown"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_etiology_infection___viral"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_mt___antibiotics"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_mt___antifungals"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_mt___inhaled_steroids"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_mt___other"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_mt___steroids_po"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_select___medical_treatment"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_select___vocal_hygiene_and_patient_education"
+    },
+    {
+      "table": "laryngitis",
+      "column_name_source": "diagnosis_l_treatment_select___voice_or_speech_therapy"
+    },
+    {
+      "table": "leicester_cough_questionnaire",
+      "column_name_source": "leicester_cough_language"
+    },
+    {
+      "table": "leicester_cough_questionnaire",
+      "column_name_source": "leicester_cough_origin"
+    },
+    {
+      "table": "leicester_cough_questionnaire",
+      "column_name_source": "leicester_cough_via"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_b_1"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_b_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_comments"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_comments_other"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_comments_other_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_l_1"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_l_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_legend"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_os_1"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_os_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_p_1"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_p_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_r_1"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_r_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_s_1"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_s_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_degree_text"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_ds"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_etiology"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_etiology_other"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_assessments"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_evaluations_2"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment_other"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment_select"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_etiology___compensation_underlying_disease"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_etiology___environmental_irritants"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_etiology___other"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_etiology___psychological_personality_factors"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_etiology___vocal_misuse_abuse"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_assessments___aural_perceptual_evaluation"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_assessments___detailed_case_history"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_assessments___flexible_rigid_laryngoscopy"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_assessments___voice_speech_evaluation"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_evaluations_2___laryngoscopy_stroboscopy"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_evaluations_2___voice_evaluation"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_evaluations___laryngologist"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_gsd_evaluations___speech_language_pathology"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment_select___circumlaryngeal_manual_therapy"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment_select___other"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment_select___surgery_for_secondary_organic_lesions"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment_select___vocal_hygiene_and_patient_education"
+    },
+    {
+      "table": "muscle_tension_dysphonia",
+      "column_name_source": "diagnosis_mtd_treatment_select___voice_or_speech_therapy"
+    },
+    {
+      "table": "panas",
+      "column_name_source": "panas_completed_at"
+    },
+    {
+      "table": "panas",
+      "column_name_source": "panas_language"
+    },
+    {
+      "table": "panas",
+      "column_name_source": "panas_origin"
+    },
+    {
+      "table": "panas",
+      "column_name_source": "panas_started_at"
+    },
+    {
+      "table": "panas",
+      "column_name_source": "panas_via"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_medications"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_medications_other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs_other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_disease_subtype_other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_etiology_ef"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_etiology_fpd"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_gsd"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_ma_other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes___medications"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes___npi"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_medications___amantadine"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_medications___dopamine_agonists"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_medications___levodopa"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_medications___mao_b"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_medications___other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi___dbs"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi___focused_ultrasound"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi___occupational_therapy"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi___other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi___physical_therapy"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi___speech_therapy"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___left_gpi"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___left_stn"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___other"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___right_gpi"
+    },
+    {
+      "table": "parkinsons_disease",
+      "column_name_source": "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___right_stn"
+    },
+    {
+      "table": "participant",
+      "column_name_source": "participant_data_collection_origins"
+    },
+    {
+      "table": "participant",
+      "column_name_source": "participant_data_collection_via"
+    },
+    {
+      "table": "participant",
+      "column_name_source": "selected_language_2"
+    },
+    {
+      "table": "participant",
+      "column_name_source": "participant_data_collection_origins___app"
+    },
+    {
+      "table": "participant",
+      "column_name_source": "participant_data_collection_origins___website"
+    },
+    {
+      "table": "participant",
+      "column_name_source": "participant_data_collection_via___data_collector"
+    },
+    {
+      "table": "participant",
+      "column_name_source": "participant_data_collection_via___participant"
+    },
+    {
+      "table": "pediatric_demographics",
+      "column_name_source": "peds_demographics_duration"
+    },
+    {
+      "table": "pediatric_demographics",
+      "column_name_source": "peds_demographics_language"
+    },
+    {
+      "table": "pediatric_demographics",
+      "column_name_source": "peds_demographics_origin"
+    },
+    {
+      "table": "pediatric_demographics",
+      "column_name_source": "peds_demographics_via"
+    },
+    {
+      "table": "pediatric_healthy",
+      "column_name_source": "diagnosis_healthy_developmentally_typical_children_ci"
+    },
+    {
+      "table": "pediatric_hqa",
+      "column_name_source": "peds_phqa_language"
+    },
+    {
+      "table": "pediatric_hqa",
+      "column_name_source": "peds_phqa_origin"
+    },
+    {
+      "table": "pediatric_hqa",
+      "column_name_source": "peds_phqa_via"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_a_therapy"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_a_therapy_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_allergies"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_allergies_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_chronic_medical_condition"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_chronic_medical_condition_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_dif_swallowing"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_dif_swallowing_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_ear_inf_ant_py"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_ear_inf_ant_py_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_epistaxis"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_etp"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_etp_procedure"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_etp_procedure_date"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_eval_voice_swal_c"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_eval_voice_swal_c_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_fr_inf_tons"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_fr_inf_tons_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_fr_v_f"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_fr_v_f_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_ft"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_ft_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_genetic_syndromes"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_genetic_syndromes_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_hl"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_hl_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_hospitalized"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_hospitalized_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_hw_voice_2_w"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_hw_voice_2_w_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_language"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_lingual_tonsillectomy_date"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_meds"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_meds_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_nasal_fractures"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass_branchial_cleft_cyst_surgery_date"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass_dermoid_cyst_surgery"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass_dermoid_cyst_surgery_date"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass_enlarged_lymph_node_surgery"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass_enlarged_lymph_node_surgery_date"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass_hyroid_nodule_or_cancer_surgery"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass_hyroid_nodule_or_cancer_surgery_date"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neurological_disorders"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neurological_disorders_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_no_surgeries"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_no_surgeries_procedure"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_no_surgeries_procedure_date"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_origin"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_ox_sup"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_ox_sup_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_reflux"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_reflux_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_snoring_apnea_had_sleep_study_oahi"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_stridor"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_stridor_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_surgery_t_vc_a"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_surgery_t_vc_a_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_v_dis"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_v_dis_specified"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_via"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass___branchial_cleft_cyst"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass___dermoid_cyst"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass___enlarged_lymph_node"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass___other"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass___thyroglossal_duct_cyst"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_neck_mass___thyroid_nodule_or_cancer"
+    },
+    {
+      "table": "pediatric_medical_conditions",
+      "column_name_source": "peds_mc_voice_disorders___vocal_cord_webs"
+    },
+    {
+      "table": "pediatric_vhi10",
+      "column_name_source": "peds_vhi_language"
+    },
+    {
+      "table": "pediatric_vhi10",
+      "column_name_source": "peds_vhi_origin"
+    },
+    {
+      "table": "pediatric_vhi10",
+      "column_name_source": "peds_vhi_via"
+    },
+    {
+      "table": "pediatric_voice_outcome_survey",
+      "column_name_source": "peds_os_language"
+    },
+    {
+      "table": "pediatric_voice_outcome_survey",
+      "column_name_source": "peds_os_origin"
+    },
+    {
+      "table": "pediatric_voice_outcome_survey",
+      "column_name_source": "peds_os_via"
+    },
+    {
+      "table": "pediatric_voice_related_qol_survey",
+      "column_name_source": "peds_qol_language"
+    },
+    {
+      "table": "pediatric_voice_related_qol_survey",
+      "column_name_source": "peds_qol_origin"
+    },
+    {
+      "table": "pediatric_voice_related_qol_survey",
+      "column_name_source": "peds_qol_via"
+    },
+    {
+      "table": "phq9",
+      "column_name_source": "phq_9_completed_at"
+    },
+    {
+      "table": "phq9",
+      "column_name_source": "phq_9_language"
+    },
+    {
+      "table": "phq9",
+      "column_name_source": "phq_9_origin"
+    },
+    {
+      "table": "phq9",
+      "column_name_source": "phq_9_started_at"
+    },
+    {
+      "table": "phq9",
+      "column_name_source": "phq_9_via"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_degree_comments_other"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_degree_comments_other_2"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_degree_l_nature"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_degree_legend"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_degree_p_nature"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_degree_text"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_ds_k"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_ds_k_wd_g"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_ds_other"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_etiology_other"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_gsd"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_gsd_confirmation_method"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_treatment_other"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_gsd_confirmation_method___biopsy_pathology"
+    },
+    {
+      "table": "precancerous_lesions",
+      "column_name_source": "diagnosis_pl_gsd_confirmation_method___laryngoscopy_stroboscopy"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_item_correct_1"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_item_correct_2"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_item_correct_3"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_item_correct_4"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_item_correct_5"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_item_correct_6"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_language"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_origin"
+    },
+    {
+      "table": "productive_vocabulary",
+      "column_name_source": "vocabulary_via"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_active_psy_medical_problems"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_current_medication"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_describe_psychotherapy"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_duration"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_hist_psy_medical_problems"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_language"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_origin"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_prescribed_medication"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_previous_medication"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_see_mental_health_professional"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_session_id"
+    },
+    {
+      "table": "psychiatric_history",
+      "column_name_source": "mph_via"
+    },
+    {
+      "table": "ptsd_adult",
+      "column_name_source": "ptsd_language"
+    },
+    {
+      "table": "ptsd_adult",
+      "column_name_source": "ptsd_origin"
+    },
+    {
+      "table": "ptsd_adult",
+      "column_name_source": "ptsd_via"
+    },
+    {
+      "table": "random_item_generation",
+      "column_name_source": "random_language"
+    },
+    {
+      "table": "random_item_generation",
+      "column_name_source": "random_origin"
+    },
+    {
+      "table": "random_item_generation",
+      "column_name_source": "random_via"
+    },
+    {
+      "table": "recording",
+      "column_name_source": "recording_language"
+    },
+    {
+      "table": "recording",
+      "column_name_source": "recording_origin"
+    },
+    {
+      "table": "recording",
+      "column_name_source": "recording_via"
+    },
+    {
+      "table": "session",
+      "column_name_source": "session_assigned_tasks"
+    },
+    {
+      "table": "session",
+      "column_name_source": "session_completed_by"
+    },
+    {
+      "table": "session",
+      "column_name_source": "session_language"
+    },
+    {
+      "table": "session",
+      "column_name_source": "session_completed_by___just_me"
+    },
+    {
+      "table": "session",
+      "column_name_source": "session_completed_by___someone_else"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_1"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_10"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_11"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_12"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_13"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_14"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_15"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_2"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_3"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_4"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_5"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_6"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_7"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_8"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_item_correct_9"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_language"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_origin"
+    },
+    {
+      "table": "stroop",
+      "column_name_source": "stroop_via"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_at"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_at_s"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_at_s_other"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_atot"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_cuae"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_cxcob"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_gediapc"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hcxob"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hsoe"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_huatot"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hurada"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_huse"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_oai"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_pdapc"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_persisted"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_rada"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_at_s___multimodality_speech_pathology_therapy"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_at_s___neuromodulator"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_at_s___other"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_at_s___superior_laryngeal_nerve_block"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_atot___egd_or_tne"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_atot___other"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_atot___phimpedance_probe_or_bravo_probe"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_atot___trial_of_proton_pump_inhibitor"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_cxcob___bronchoscopy"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_cxcob___chest_xray"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_cxcob___ct_chest"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___asthma"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___bronchiectasis"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___copd"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___idiopathic_pulmonary_fibrosis"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___lung_cancer"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___other"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___pulmonary_granuloma"
+    },
+    {
+      "table": "unexplained_chronic_cough",
+      "column_name_source": "diagnosis_ucc_hspd___tb_infection"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_ds"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_etiology_other"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_latrogenic_other"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_select"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_other"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_thyroplasty"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_vfia"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_vfp_degree_legend"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_vfp_degree_text"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_select___other"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_select___speech_therapy"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_select___surgery"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery___arytenoid_adduction"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery___other"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery___thyroplasty"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery___vocal_fold_injection_augmentation"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_thyroplasty___goretex"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_thyroplasty___silastic"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_vfia___caha"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_vfia___fat_injection"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_vfia___gel"
+    },
+    {
+      "table": "unilateral_vocal_fold_paralysis",
+      "column_name_source": "diagnosis_uvfp_treatment_surgery_vfia___hyaluronic_acid_augmentation"
+    },
+    {
+      "table": "vhi10",
+      "column_name_source": "vhi_10_calc_score"
+    },
+    {
+      "table": "vhi10",
+      "column_name_source": "vhi_language"
+    },
+    {
+      "table": "vhi10",
+      "column_name_source": "vhi_origin"
+    },
+    {
+      "table": "vhi10",
+      "column_name_source": "vhi_via"
+    },
+    {
+      "table": "voice_perception",
+      "column_name_source": "voice_perception_language"
+    },
+    {
+      "table": "voice_perception",
+      "column_name_source": "voice_perception_origin"
+    },
+    {
+      "table": "voice_perception",
+      "column_name_source": "voice_perception_via"
+    },
+    {
+      "table": "winograd",
+      "column_name_source": "winograd_language"
+    },
+    {
+      "table": "winograd",
+      "column_name_source": "winograd_origin"
+    },
+    {
+      "table": "winograd",
+      "column_name_source": "winograd_via"
+    }
+  ],
+  "missing_metadata": [],
+  "fallback_tables": [
+    "anxiety",
+    "bipolar_disorder",
+    "control",
+    "copd_and_asthma",
+    "data_dissemination",
+    "depression",
+    "glottic_insufficiency",
+    "harvard_sentences",
+    "huntingtons_disease",
+    "laryngitis",
+    "muscle_tension_dysphonia",
+    "pediatric_healthy",
+    "pediatric_hqa",
+    "pediatric_medical_conditions",
+    "pediatric_vhi10",
+    "pediatric_voice_outcome_survey",
+    "pediatric_voice_related_qol_survey",
+    "psychiatric_history",
+    "unexplained_chronic_cough"
+  ]
+}

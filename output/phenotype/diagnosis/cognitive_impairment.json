@@ -1,0 +1,1127 @@
+{
+  "cognitive_impairment": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/d_neuro_alzheimers_disease_mild_cognitive_impairme_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_alz_dementia_mci_ca_adas_cog_score": {
+        "description": "Total ADAS\u2011Cog score (points) assessing global cognitive impairment in Alzheimer's disease, with higher scores indicating greater dysfunction (standard 11\u2011item range 0\u201370).",
+        "question": {
+          "en": "Alzheimer's Disease Assessment Scale-Cognitive Subscale (ADAS-Cog) score:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ca_adas_cog_score",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_ca_mmse_score": {
+        "description": "Total Mini-Mental State Examination (MMSE) score (integer 0\u201330) measuring global cognitive function, with higher scores indicating better cognitive performance.",
+        "question": {
+          "en": "Mini-Mental State Examination (MMSE) score:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ca_mmse_score",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_ca_moca_score": {
+        "description": "Total score on the Montreal Cognitive Assessment (MoCA), reported in points from 0\u201330, with higher scores indicating better cognitive function and lower scores suggesting possible mild cognitive impairment or dementia.",
+        "question": {
+          "en": "Montreal Cognitive Assessment (MoCA) score:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ca_moca_score",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_ca_other": {
+        "description": "Name any other cognitive assessment tool used to evaluate the participant\u2019s cognition (free-text entry specifying the test name(s)).",
+        "question": {
+          "en": "Other cognitive assessment tool (Please Specify):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ca_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_ca_other_score": {
+        "description": "Participant's numeric score (in points) on any additional cognitive assessment tool administered to the participant.",
+        "question": {
+          "en": "Other cognitive assessment tool score:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ca_other_score",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_ca_rudas_score": {
+        "description": "Total score on the Rowland Universal Dementia Assessment Scale (RUDAS), range 0\u201330, with higher values indicating better cognitive performance.",
+        "question": {
+          "en": "Rowland Universal Dementia Assessment Scale (RUDAS) score:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ca_rudas_score",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_causes": {
+        "description": "Whether other causes of cognitive or functional changes (including alternative dementia subtypes) have been excluded, recorded as Yes/No.",
+        "question": {
+          "en": "Have you excluded other causes of cognitive/functional changes (and/or other subtypes)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_causes",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_ds_cdr": {
+        "description": "Clinical Dementia Rating (CDR) staging subcategory indicating dementia severity, recorded as numeric categories: 0 = no dementia, 0.5 = questionable/mild cognitive impairment, 1 = mild dementia, 2 = moderate dementia, 3 = severe dementia.",
+        "question": {
+          "en": "Clinical dementia rating (CDR) staging subcategory:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "CDR 0.5 (Very mild impairment)"
+            },
+            "value": "cdr0_5"
+          },
+          {
+            "name": {
+              "en": "CDR 1 (Mild impairment)"
+            },
+            "value": "cdr1"
+          },
+          {
+            "name": {
+              "en": "CDR 2 (Moderate impairment)"
+            },
+            "value": "cdr2"
+          },
+          {
+            "name": {
+              "en": "CDR 3 (Severe impairment)"
+            },
+            "value": "cdr3"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ds_cdr",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_dt": {
+        "description": "Participant's diagnosed cognitive disease type (e.g., Alzheimer's disease, dementia, mild cognitive impairment [MCI], or cognitively normal).",
+        "question": {
+          "en": "Specify the disease type in the participant:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Mild Cognitive Impairment (MCI)"
+            },
+            "value": "mci"
+          },
+          {
+            "name": {
+              "en": "Typical Alzheimer's Disease (AD)"
+            },
+            "value": "ad"
+          },
+          {
+            "name": {
+              "en": "Frontotemporal Dementia (FTD)"
+            },
+            "value": "ftd"
+          },
+          {
+            "name": {
+              "en": "Lewy Body Dementia (LBD)"
+            },
+            "value": "lbd"
+          },
+          {
+            "name": {
+              "en": "Vascular Dementia (VaD)"
+            },
+            "value": "vad"
+          },
+          {
+            "name": {
+              "en": "Mixed Dementia (e.g., AD and VaD)"
+            },
+            "value": "mixed"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_dt",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_dt_other": {
+        "description": "Free-text field for specifying the participant's other diagnosis when \"other\" was selected for Alzheimer's disease / dementia / mild cognitive impairment.",
+        "question": {
+          "en": "If you selected \"other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_dt_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_etiology_gf_other": {
+        "description": "Free-text field for specifying any genetic factor(s) not listed among the provided etiology options when \"Other genetic factors\" was selected for the participant's Alzheimer's disease/dementia/mild cognitive impairment.",
+        "question": {
+          "en": "If you selected \"Other genetic factors\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology_gf_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_etiology_other": {
+        "description": "Free-text field to specify an alternative etiology for Alzheimer\u2019s disease, dementia, or mild cognitive impairment when \u201cother\u201d was selected.",
+        "question": {
+          "en": "If you selected \"other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_etiology_other_medical_conditions": {
+        "description": "Free-text field to specify which other medical condition(s) contribute to the participant\u2019s Alzheimer\u2019s disease, dementia, or mild cognitive impairment etiology (used when \"other medical conditions\" was selected).",
+        "question": {
+          "en": "If you selected \"other medical conditions\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology_other_medical_conditions",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis": {
+        "description": "Categorical field indicating whether the participant has a diagnosis of Major Neurocognitive Disorder (Alzheimer\u2019s type), Mild Cognitive Impairment, another form of dementia, or no/unknown cognitive disorder (e.g., Alzheimer\u2019s, MCI, other dementia, none/unknown).",
+        "question": {
+          "en": "Does the participant have Major Neurocognitive Disorder - Alzheimer's Type, Mild Cognitive Impairment or other types of dementia?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_clinical_history": {
+        "description": "Free-text clinical history describing the participant\u2019s cognitive symptoms, onset and course, comorbidities, treatments, and other relevant medical details related to Alzheimer\u2019s disease, dementia, mild cognitive impairment, or subjective cognitive decline.",
+        "question": {
+          "en": "Clinical history:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_clinical_history",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_cognitive_testing": {
+        "description": "Documents whether standardized cognitive testing was administered and, if so, lists the test name(s) and corresponding scores (e.g., MMSE or MoCA total points).",
+        "question": {
+          "en": "Cognitive Testing:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_cognitive_testing",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_confirmation_method": {
+        "description": "Methods used to confirm the diagnosis, with options such as clinical assessment, neuropsychological testing, brain imaging (MRI/CT), PET or CSF biomarkers, genetic testing, and review of medical records or informant report.",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Clinical History"
+            },
+            "value": "clinical_history"
+          },
+          {
+            "name": {
+              "en": "Functional Inventory"
+            },
+            "value": "functional_inventory"
+          },
+          {
+            "name": {
+              "en": "Cognitive Testing"
+            },
+            "value": "cognitive_testing"
+          },
+          {
+            "name": {
+              "en": "Blood Biomarkers"
+            },
+            "value": "blood_biomarkers"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_confirmation_method_other": {
+        "description": "If \"Other\" was chosen for how the Alzheimer's disease/dementia/mild cognitive impairment diagnosis was confirmed, provide a brief free-text description of the alternative confirmation method.",
+        "question": {
+          "en": "Please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_confirmation_method_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_functional_inventory": {
+        "description": "Total score from a functional inventory assessing everyday task performance and functional impairment in individuals with Alzheimer's disease or mild cognitive impairment, recorded as item-level ratings and/or a numeric summary (higher scores indicate greater impairment).",
+        "question": {
+          "en": "Functional Inventory:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_functional_inventory",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_other_investigations": {
+        "description": "Free-text description of any other investigations performed (e.g., additional laboratory tests, imaging studies, biomarker assays, or neuropsychological assessments), including relevant details such as test type, date, and results.",
+        "question": {
+          "en": "Other investigations:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_other_investigations",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained": {
+        "description": "Indicates whether the participant has ever received treatment (e.g., medications, cognitive or behavioral therapies, or other interventions) for Alzheimer\u2019s disease, mild cognitive impairment, or other dementia, recorded as Yes/No.",
+        "question": {
+          "en": "Has the participant undergone any treatment for Alzheimer's disease or cognitive impairment or other types of dementia?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_medications_other": {
+        "description": "Free-text entry for naming any other medication(s) obtained for treating Alzheimer's disease, dementia, or mild cognitive impairment when \"Other\" was selected.",
+        "question": {
+          "en": "If you selected \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_medications_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi_other": {
+        "description": "Open-text field for specifying other treatment(s) obtained for Alzheimer\u2019s disease, dementia, or mild cognitive impairment when \"Other\" was selected.",
+        "question": {
+          "en": "If you selected \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_alz_dementia_mci_ds___cdr": {
+        "description": "Indicates that the participant\u2019s current stage/severity of cognitive impairment or dementia was assessed using the Clinical Dementia Rating (CDR) staging scale (option selected = CDR used; not selected = CDR not used).",
+        "question": {
+          "en": "What is the current stage/severity of cognitive impairment or dementia in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Clinical dementia rating (CDR) staging"
+            },
+            "value": "cdr"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_ds___mci": {
+        "description": "Checkbox indicating that the participant's current stage/severity of cognitive impairment or dementia was reported as mild cognitive impairment (MCI).",
+        "question": {
+          "en": "What is the current stage/severity of cognitive impairment or dementia in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Mild cognitive impairment (MCI)"
+            },
+            "value": "mci"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology___age_related_changes": {
+        "description": "Indicates whether \"Age-related changes\" was selected as a suspected or known etiology for the participant (checkbox; checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "What is the suspected or known etiology in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Age-related changes"
+            },
+            "value": "age_related_changes"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology___genetic_factors": {
+        "description": "Checkbox indicating that genetic factors were selected as a suspected or known etiology for the participant's Alzheimer\u2019s disease, dementia, or mild cognitive impairment (checked = genetic factors endorsed; unchecked = not endorsed).",
+        "question": {
+          "en": "What is the suspected or known etiology in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Genetic factors"
+            },
+            "value": "genetic_factors"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology___other": {
+        "description": "Indicates whether the participant's suspected or known etiology for Alzheimer's disease, dementia, or mild cognitive impairment was recorded as \"Other\" (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "What is the suspected or known etiology in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology___other_medical_conditions": {
+        "description": "Indicates whether the participant\u2019s suspected or known etiology includes other medical conditions (selected/not selected), for example vascular factors or traumatic brain injury.",
+        "question": {
+          "en": "What is the suspected or known etiology in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other medical conditions (e.g., vascular factors, traumatic brain injury)"
+            },
+            "value": "other_medical_conditions"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology___substance_related": {
+        "description": "Indicates whether the participant\u2019s suspected or known etiology was substance-related (e.g., alcohol-induced cognitive impairment), recorded as a checkbox (selected vs. not selected).",
+        "question": {
+          "en": "What is the suspected or known etiology in the participant?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Substance-related (e.g., alcohol-induced cognitive impairment)"
+            },
+            "value": "substance_related"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology_gf___apolipoprotein_e": {
+        "description": "Indicates whether the participant was reported to carry the Apolipoprotein E (APOE) \u03b54 allele, recorded as a checkbox (selected = present, unselected = absent).",
+        "question": {
+          "en": "Genetic Factors Subcategory"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Apolipoprotein E (APOE) \u03b54 allele"
+            },
+            "value": "apolipoprotein_e"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology_gf",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology_gf___familial_alzheimers_disease": {
+        "description": "Indicates whether familial Alzheimer's disease (e.g., pathogenic APP, PSEN1, or PSEN2 mutations) was selected as an etiology for the participant\u2019s dementia or mild cognitive impairment (yes/no).",
+        "question": {
+          "en": "Genetic Factors Subcategory"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Familial Alzheimer's disease (e.g., mutations in APP, PSEN1, PSEN2 genes)"
+            },
+            "value": "familial_alzheimers_disease"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology_gf",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_etiology_gf___other_genetic_factors": {
+        "description": "Checkbox indicating whether \"Other genetic factors\" was selected as a genetic-factor subcategory contributing to the participant's Alzheimer's disease, dementia, or mild cognitive impairment etiology (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Genetic Factors Subcategory"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other genetic factors"
+            },
+            "value": "other_genetic_factors"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_etiology_gf",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_confirmation_method___blood_biomarkers": {
+        "description": "Indicates whether blood-based biomarkers were used to confirm the diagnosis; recorded as a checkbox flag (1 = selected, 0 = not selected).",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Clinical History"
+            },
+            "value": "clinical_history"
+          },
+          {
+            "name": {
+              "en": "Functional Inventory"
+            },
+            "value": "functional_inventory"
+          },
+          {
+            "name": {
+              "en": "Cognitive Testing"
+            },
+            "value": "cognitive_testing"
+          },
+          {
+            "name": {
+              "en": "Blood Biomarkers"
+            },
+            "value": "blood_biomarkers"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_confirmation_method___clinical_history": {
+        "description": "Indicates whether \"Clinical History\" was selected as a method used to confirm the diagnosis (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Clinical History"
+            },
+            "value": "clinical_history"
+          },
+          {
+            "name": {
+              "en": "Functional Inventory"
+            },
+            "value": "functional_inventory"
+          },
+          {
+            "name": {
+              "en": "Cognitive Testing"
+            },
+            "value": "cognitive_testing"
+          },
+          {
+            "name": {
+              "en": "Blood Biomarkers"
+            },
+            "value": "blood_biomarkers"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_confirmation_method___cognitive_testing": {
+        "description": "Checkbox indicating whether cognitive testing (e.g., standardized neuropsychological or neuropsychometric assessments) was used to confirm the participant\u2019s diagnosis (checked = used, unchecked = not used).",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Clinical History"
+            },
+            "value": "clinical_history"
+          },
+          {
+            "name": {
+              "en": "Functional Inventory"
+            },
+            "value": "functional_inventory"
+          },
+          {
+            "name": {
+              "en": "Cognitive Testing"
+            },
+            "value": "cognitive_testing"
+          },
+          {
+            "name": {
+              "en": "Blood Biomarkers"
+            },
+            "value": "blood_biomarkers"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_confirmation_method___functional_inventory": {
+        "description": "Indicates whether a functional inventory (a standardized questionnaire assessing daily living and functional abilities) was used to confirm the diagnosis; recorded as checked (selected) or unchecked (not selected).",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Clinical History"
+            },
+            "value": "clinical_history"
+          },
+          {
+            "name": {
+              "en": "Functional Inventory"
+            },
+            "value": "functional_inventory"
+          },
+          {
+            "name": {
+              "en": "Cognitive Testing"
+            },
+            "value": "cognitive_testing"
+          },
+          {
+            "name": {
+              "en": "Blood Biomarkers"
+            },
+            "value": "blood_biomarkers"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_gold_standard_diagnosis_confirmation_method___other": {
+        "description": "Checkbox indicating the participant selected \"Other\" to show the diagnosis was confirmed by a method not listed among the provided options (checked = yes, unchecked = no).",
+        "question": {
+          "en": "How was this diagnosis confirmed? (Check all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Clinical History"
+            },
+            "value": "clinical_history"
+          },
+          {
+            "name": {
+              "en": "Functional Inventory"
+            },
+            "value": "functional_inventory"
+          },
+          {
+            "name": {
+              "en": "Cognitive Testing"
+            },
+            "value": "cognitive_testing"
+          },
+          {
+            "name": {
+              "en": "Blood Biomarkers"
+            },
+            "value": "blood_biomarkers"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_gsd_confirmation_method",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes___medications": {
+        "description": "Indicates whether the participant reported receiving medications as a treatment for their Alzheimer's disease, dementia, or mild cognitive impairment (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Yes"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes___npi": {
+        "description": "Checkbox indicating whether the participant received non-pharmacological interventions (checked = yes, unchecked = no) as a treatment for Alzheimer\u2019s disease, dementia, or mild cognitive impairment.",
+        "question": {
+          "en": "Yes"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Non-pharmacological interventions"
+            },
+            "value": "npi"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_medications___cholinesterase_inhibitors": {
+        "description": "Indicates whether the participant reported taking cholinesterase inhibitors (e.g., Donepezil, Rivastigmine, Galantamine) for Alzheimer's/dementia/MCI treatment; recorded as a checkbox (selected = yes, not selected = no).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cholinesterase inhibitors (e.g., Donepezil, Rivastigmine, Galantamine)"
+            },
+            "value": "cholinesterase_inhibitors"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_medications___nmda_receptor_antagonist": {
+        "description": "Indicates whether the participant selected an NMDA receptor antagonist (e.g., memantine) as a reported medication for Alzheimer's disease or mild cognitive impairment (checkbox: selected/not selected).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "NMDA receptor antagonist (e.g., Memantine)"
+            },
+            "value": "nmda_receptor_antagonist"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_medications___other": {
+        "description": "Checkbox indicating whether the participant selected \"Other\" as a medication for Alzheimer's disease/dementia/MCI treatment (yes = selected, no = not selected).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi___cognitive_simulation_therapy": {
+        "description": "Indicates whether the participant received cognitive stimulation therapy as a non-pharmacological intervention (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cognitive stimulation therapy"
+            },
+            "value": "cognitive_simulation_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi___day_program": {
+        "description": "Indicates whether the participant receives or participates in a day program as a non\u2011pharmacological intervention for Alzheimer\u2019s disease, dementia, or mild cognitive impairment (checked = yes).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Day program"
+            },
+            "value": "day_program"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi___dietary_modifications": {
+        "description": "Indicates whether the participant reported receiving \"Dietary modifications\" as a non\u2011pharmacological intervention for Alzheimer's disease or mild cognitive impairment (yes = selected, no = not selected).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Dietary modifications"
+            },
+            "value": "dietary_modifications"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi___other": {
+        "description": "Checkbox indicating whether the participant selected \"Other\" as a non-pharmacological intervention received for Alzheimer's disease, dementia, or mild cognitive impairment (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi___physical_exercise_program": {
+        "description": "Indicates whether the participant received or participated in a physical exercise program as a non-pharmacological intervention for Alzheimer\u2019s disease, dementia, or mild cognitive impairment (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Physical exercise program"
+            },
+            "value": "physical_exercise_program"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi___reality_orientation_therapy": {
+        "description": "Indicates whether reality orientation therapy was provided as a non\u2011pharmacological intervention (checkbox: selected = yes/1, not selected = no/0).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Reality orientation therapy"
+            },
+            "value": "reality_orientation_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_alz_dementia_mci_treatment_obtained_yes_npi___reminiscence_therapy": {
+        "description": "Indicates whether reminiscence therapy was reported as a non\u2011pharmacological intervention for the participant\u2019s Alzheimer's disease or mild cognitive impairment (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Reminiscence therapy"
+            },
+            "value": "reminiscence_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_alzheimers_disease_mild_cognitive_impairme/items/diagnosis_alz_dementia_mci_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

@@ -1,0 +1,1351 @@
+{
+  "unilateral_vocal_fold_paralysis": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/d_voice_unilateral_vocal_fold_paralysis_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_degree_b": {
+        "description": "Degree of breathiness in the participant\u2019s voice, rated as None, Mild, Moderate, or Severe.",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_b",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_degree_b_2": {
+        "description": "Degree of breathiness in the participant's voice, typically recorded on a categorical severity scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_b_2",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_degree_l": {
+        "description": "Perceptual rating of the patient's voice loudness on the left side, recorded categorically (e.g., normal, reduced/soft, or increased/loud).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_l",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_degree_l_2": {
+        "description": "Perceptual rating of the voice\u2019s loudness, recorded categorically (e.g., normal, reduced/soft, or increased/loud).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_l_2",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_degree_os": {
+        "description": "Overall severity of vocal fold paralysis on the left side (OS), rated as none, mild, moderate, or severe.",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_os",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_degree_os_2": {
+        "description": "Overall severity of the participant's unilateral vocal fold paralysis, recorded as a categorical rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_os_2",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_degree_p": {
+        "description": "Degree of pitch abnormality associated with the unilateral vocal fold paralysis, recorded categorically (e.g., normal, mild, moderate, severe).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_p",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_degree_p_2": {
+        "description": "Perceptual or measured voice pitch, recorded either as fundamental frequency in Hertz (Hz) or as a categorical rating such as low, normal, or high.",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_p_2",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_degree_r": {
+        "description": "Clinician-rated degree of voice roughness on the right side, recorded as a severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_r",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_degree_r_2": {
+        "description": "Perceptual rating of voice roughness on the right vocal fold, recorded categorically as none/normal, mild, moderate, or severe.",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_r_2",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_degree_s": {
+        "description": "Perceptual rating of vocal strain severity during voice assessment, scored 0\u20133 (0 = normal, 1 = slight, 2 = moderate, 3 = severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_s",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_degree_s_2": {
+        "description": "Degree of vocal strain perceived during voice assessment, recorded categorically (for example: none, mild, moderate, or severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_degree_s_2",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_uvfp_ds": {
+        "description": "Side of the vocal fold paralysis, reported as \"left\", \"right\", or \"bilateral\" (both); may also be recorded as \"unknown\" if not determined.",
+        "question": {
+          "en": "On which side is the paralysis?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Left"
+            },
+            "value": "left"
+          },
+          {
+            "name": {
+              "en": "Right"
+            },
+            "value": "right"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_ds",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_etiology_other": {
+        "description": "Free-text field to specify the cause of unilateral vocal fold paralysis when \"Other\" is chosen from the etiology options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_etiology_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_latrogenic_other": {
+        "description": "Free-text entry specifying any other iatrogenic (surgery- or procedure-related) cause of unilateral vocal fold paralysis when not listed among the predefined options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_latrogenic_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_treatment": {
+        "description": "Indicates whether the participant has undergone any treatment for unilateral vocal fold paralysis (Yes/No).",
+        "question": {
+          "en": "Has the participant undergone any treatment for this condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_treatment_select": {
+        "description": "Lists the treatments the participant received for unilateral vocal fold paralysis, allowing multiple selections (e.g., voice therapy, injection augmentation, medialization thyroplasty, reinnervation, or observation/no treatment).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Surgery / Procedure"
+            },
+            "value": "surgery"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery": {
+        "description": "Indicates whether the participant underwent a surgical or procedural intervention to treat unilateral vocal fold paralysis, and if so, records the type of procedure (for example, medialization thyroplasty or injection laryngoplasty).",
+        "question": {
+          "en": "Surgery / Procedure"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroplasty"
+            },
+            "value": "thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Vocal fold injection augmentation"
+            },
+            "value": "vocal_fold_injection_augmentation"
+          },
+          {
+            "name": {
+              "en": "Arytenoid adduction"
+            },
+            "value": "arytenoid_adduction"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_other": {
+        "description": "Free-text entry specifying any other surgery or procedure performed for the participant\u2019s unilateral vocal fold paralysis not captured in other fields (enter the procedure name and relevant details).",
+        "question": {
+          "en": "Other Surgery / Procedure, please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_treatment_surgery_thyroplasty": {
+        "description": "Subcategory of thyroplasty performed to treat unilateral vocal fold paralysis, recorded as the specific procedure type (e.g., Type I/medialization, Type II/lateralization, arytenoid adduction, implant material).",
+        "question": {
+          "en": "Thyroplasty - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Gore-Tex"
+            },
+            "value": "goretex"
+          },
+          {
+            "name": {
+              "en": "Silastic"
+            },
+            "value": "silastic"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_thyroplasty",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_vfia": {
+        "description": "Type of vocal fold injection augmentation performed, indicating the subcategory such as the injectable material or technique used (e.g., temporary vs. permanent fillers like fat, hyaluronic acid, collagen).",
+        "question": {
+          "en": "Vocal fold injection augmentation - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "CaHA"
+            },
+            "value": "caha"
+          },
+          {
+            "name": {
+              "en": "Gel"
+            },
+            "value": "gel"
+          },
+          {
+            "name": {
+              "en": "Hyaluronic acid augmentation"
+            },
+            "value": "hyaluronic_acid_augmentation"
+          },
+          {
+            "name": {
+              "en": "Fat injection"
+            },
+            "value": "fat_injection"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_vfia",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_degree_legend": {
+        "description": "Legend defining shorthand codes for the degree of unilateral vocal fold paralysis/deviation: C = Consistent, I = Intermittent, MI = Mildly Deviant, MO = Moderately Deviant, SE = Severely Deviant.",
+        "question": {
+          "en": "Legend:C- Sonsistent I = IntermittentMI = Mildly DeviantMO = Moderately DeviantSE = Severely Deviant"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_vfp_degree_legend",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_degree_text": {
+        "description": "Perceptual overall severity of dysphonia rated using the CAPE\u2011V scale (0\u2013100 visual-analog scale, with higher scores indicating greater severity).",
+        "question": {
+          "en": "Degree of dysphonia\n\nCAPE-V scale"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_vfp_degree_text",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_dse": {
+        "description": "Degree of glottic gap observed during laryngoscopic/phonatory exam, recorded categorically (e.g., none/trace/minimal/moderate/complete) to indicate how open the vocal folds are during attempted closure.",
+        "question": {
+          "en": "Degree of Glottic Gap"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "No glottic gap"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Small"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Moderate"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Large"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_vfp_dse",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_uvfp_etiology": {
+        "description": "Primary cause of the unilateral vocal fold paralysis, recorded using common categories such as surgical injury, tumor, infection, trauma, neurologic disorder, or idiopathic.",
+        "question": {
+          "en": "What is the etiology?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Idiopathic"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Iatrogenic (surgery/intubation)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Tumor invading RLN"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Radiation"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_vfp_etiology",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_uvfp_gold_standard_diagnosis": {
+        "description": "Indicates whether Unilateral Vocal Fold Paralysis (UVFP) was confirmed by laryngoscopy or stroboscopy (Yes/No).",
+        "question": {
+          "en": "Does the participant have Unilateral Vocal Fold Paralysis (UVFP) confirmed by laryngoscopy/stroboscopy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not Certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_vfp_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_uvfp_iatrogenic": {
+        "description": "Indicates whether the vocal fold paralysis was caused by a medical intervention (iatrogenic), and if so specifies the cause (e.g., surgery or intubation).",
+        "question": {
+          "en": "Iatrogenic (surgery/intubation) subcategory"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroidectomy"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "ACDF"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Lung surgery"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Heart Surgery"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Intubation"
+            },
+            "value": 5
+          },
+          {
+            "name": {
+              "en": "Brain Surgery"
+            },
+            "value": 6
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": 7
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_vfp_iatrogenic",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_uvfp_tumor": {
+        "description": "Subcategory describing how a tumor invades the recurrent laryngeal nerve (RLN), recorded as a categorical value (e.g., direct invasion, encasement, or perineural spread).",
+        "question": {
+          "en": "Tumor invading RLN - Subcategory"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Brain"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Chest"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Neck"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_vfp_tumor",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "diagnosis_uvfp_treatment_select___other": {
+        "description": "Indicates whether the participant selected \"Other\" to report a treatment for unilateral vocal fold paralysis that was not listed among the provided options (checked = selected), often with a free-text description of that treatment.",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Surgery / Procedure"
+            },
+            "value": "surgery"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_select___speech_therapy": {
+        "description": "Indicates whether the participant selected \"Speech therapy\" as a treatment for their unilateral vocal fold paralysis; recorded as a checkbox (checked = participant underwent speech therapy, unchecked = did not).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Surgery / Procedure"
+            },
+            "value": "surgery"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_select___surgery": {
+        "description": "Indicates whether the participant underwent a surgery or procedure as a treatment (selected = yes, not selected = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Surgery / Procedure"
+            },
+            "value": "surgery"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_select",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery___arytenoid_adduction": {
+        "description": "Indicates whether the participant underwent arytenoid adduction surgery as a treatment for unilateral vocal fold paralysis (response recorded as selected/yes or not selected/no).",
+        "question": {
+          "en": "Surgery / Procedure"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroplasty"
+            },
+            "value": "thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Vocal fold injection augmentation"
+            },
+            "value": "vocal_fold_injection_augmentation"
+          },
+          {
+            "name": {
+              "en": "Arytenoid adduction"
+            },
+            "value": "arytenoid_adduction"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery___other": {
+        "description": "Indicates whether the participant selected \"Other\" to report a surgery/procedure for treatment of unilateral vocal fold paralysis that was not listed among the predefined options (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Surgery / Procedure"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroplasty"
+            },
+            "value": "thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Vocal fold injection augmentation"
+            },
+            "value": "vocal_fold_injection_augmentation"
+          },
+          {
+            "name": {
+              "en": "Arytenoid adduction"
+            },
+            "value": "arytenoid_adduction"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery___thyroplasty": {
+        "description": "Indicates whether the participant selected \"Thyroplasty\" as a surgical treatment for unilateral vocal fold paralysis (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Surgery / Procedure"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroplasty"
+            },
+            "value": "thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Vocal fold injection augmentation"
+            },
+            "value": "vocal_fold_injection_augmentation"
+          },
+          {
+            "name": {
+              "en": "Arytenoid adduction"
+            },
+            "value": "arytenoid_adduction"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery___vocal_fold_injection_augmentation": {
+        "description": "Indicates whether the participant underwent vocal fold injection augmentation as a surgical/procedural treatment for unilateral vocal fold paralysis (recorded as selected = yes, not selected = no).",
+        "question": {
+          "en": "Surgery / Procedure"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroplasty"
+            },
+            "value": "thyroplasty"
+          },
+          {
+            "name": {
+              "en": "Vocal fold injection augmentation"
+            },
+            "value": "vocal_fold_injection_augmentation"
+          },
+          {
+            "name": {
+              "en": "Arytenoid adduction"
+            },
+            "value": "arytenoid_adduction"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_thyroplasty___goretex": {
+        "description": "Indicates whether the participant selected \"Gore\u2011Tex\" as the thyroplasty subcategory used to treat their unilateral vocal fold paralysis (selected = yes, not selected = no).",
+        "question": {
+          "en": "Thyroplasty - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Gore-Tex"
+            },
+            "value": "goretex"
+          },
+          {
+            "name": {
+              "en": "Silastic"
+            },
+            "value": "silastic"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_thyroplasty",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_thyroplasty___silastic": {
+        "description": "Indicates whether the patient's thyroplasty used Silastic (silicone) implant material; checked if this option was selected.",
+        "question": {
+          "en": "Thyroplasty - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Gore-Tex"
+            },
+            "value": "goretex"
+          },
+          {
+            "name": {
+              "en": "Silastic"
+            },
+            "value": "silastic"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_thyroplasty",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_vfia___caha": {
+        "description": "Indicates whether the participant reported CaHA (calcium hydroxylapatite) as the specific subcategory of vocal fold injection augmentation treatment (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Vocal fold injection augmentation - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "CaHA"
+            },
+            "value": "caha"
+          },
+          {
+            "name": {
+              "en": "Gel"
+            },
+            "value": "gel"
+          },
+          {
+            "name": {
+              "en": "Hyaluronic acid augmentation"
+            },
+            "value": "hyaluronic_acid_augmentation"
+          },
+          {
+            "name": {
+              "en": "Fat injection"
+            },
+            "value": "fat_injection"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_vfia",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_vfia___fat_injection": {
+        "description": "Indicates whether fat injection was used as the augmentation material during vocal fold injection augmentation surgery (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Vocal fold injection augmentation - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "CaHA"
+            },
+            "value": "caha"
+          },
+          {
+            "name": {
+              "en": "Gel"
+            },
+            "value": "gel"
+          },
+          {
+            "name": {
+              "en": "Hyaluronic acid augmentation"
+            },
+            "value": "hyaluronic_acid_augmentation"
+          },
+          {
+            "name": {
+              "en": "Fat injection"
+            },
+            "value": "fat_injection"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_vfia",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_vfia___gel": {
+        "description": "Checkbox indicating whether the participant received a gel-based injectable (\"Gel\") as the subcategory of vocal fold injection augmentation treatment for unilateral vocal fold paralysis (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Vocal fold injection augmentation - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "CaHA"
+            },
+            "value": "caha"
+          },
+          {
+            "name": {
+              "en": "Gel"
+            },
+            "value": "gel"
+          },
+          {
+            "name": {
+              "en": "Hyaluronic acid augmentation"
+            },
+            "value": "hyaluronic_acid_augmentation"
+          },
+          {
+            "name": {
+              "en": "Fat injection"
+            },
+            "value": "fat_injection"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_vfia",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_uvfp_treatment_surgery_vfia___hyaluronic_acid_augmentation": {
+        "description": "Indicates whether the participant received hyaluronic acid vocal fold injection augmentation as a treatment for unilateral vocal fold paralysis (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Vocal fold injection augmentation - Subcategory"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "CaHA"
+            },
+            "value": "caha"
+          },
+          {
+            "name": {
+              "en": "Gel"
+            },
+            "value": "gel"
+          },
+          {
+            "name": {
+              "en": "Hyaluronic acid augmentation"
+            },
+            "value": "hyaluronic_acid_augmentation"
+          },
+          {
+            "name": {
+              "en": "Fat injection"
+            },
+            "value": "fat_injection"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_unilateral_vocal_fold_paralysis/items/diagnosis_uvfp_treatment_surgery_vfia",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      }
+    }
+  }
+}

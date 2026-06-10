@@ -1,0 +1,658 @@
+{
+  "data_dissemination": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/data_dissemination_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "exclude_reason___feasibility_participant": {
+        "description": "Indicates whether the participant was selected as a \"Feasibility Participant\" in the multi-select exclude_reason field (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___incomplete_data_collection_acoustic_tasks": {
+        "description": "Flag indicating the participant was marked as excluded because acoustic task data collection was incomplete (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___incomplete_data_collection_questionnaire_tasks": {
+        "description": "Boolean flag indicating whether \"Incomplete Data Collection - Questionnaire Tasks\" was selected as an exclusion reason (yes = selected, no = not selected).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___missing_consent": {
+        "description": "Checkbox indicating \"Re-consent required\" \u2014 selected if the participant's consent documentation is missing and re-consent is needed (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___missing_diagnosis": {
+        "description": "Indicates whether the participant was excluded because their clinical diagnosis was missing (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___other": {
+        "description": "Checkbox indicating that the participant selected \"Other\" as a reason for exclusion in the multi-select question \"exclude_reason\" (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___participant_lost_to_follow_up": {
+        "description": "Binary flag indicating whether \"Participant lost to follow up\" was selected as an exclusion reason (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___participant_removed_from_eligibility": {
+        "description": "Checkbox flag (one option of the exclude_reason multi-select) indicating the participant was removed from eligibility (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "exclude_reason___participant_withdrew": {
+        "description": "Checkbox indicating whether \"Participant withdrew from Study\" was selected as an exclusion reason (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Re-consent required"
+            },
+            "value": "missing_consent"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Acoustic Tasks"
+            },
+            "value": "incomplete_data_collection_acoustic_tasks"
+          },
+          {
+            "name": {
+              "en": "Incomplete Data Collection - Questionnaire Tasks"
+            },
+            "value": "incomplete_data_collection_questionnaire_tasks"
+          },
+          {
+            "name": {
+              "en": "Missing Diagnosis"
+            },
+            "value": "missing_diagnosis"
+          },
+          {
+            "name": {
+              "en": "Participant lost to follow up"
+            },
+            "value": "participant_lost_to_follow_up"
+          },
+          {
+            "name": {
+              "en": "Participant withdrew from Study"
+            },
+            "value": "participant_withdrew"
+          },
+          {
+            "name": {
+              "en": "Participant removed from Eligibility"
+            },
+            "value": "participant_removed_from_eligibility"
+          },
+          {
+            "name": {
+              "en": "Feasibility Participant"
+            },
+            "value": "feasibility_participant"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/data_dissemination/items/exclude_reason",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      }
+    }
+  }
+}

@@ -1,0 +1,1876 @@
+{
+  "dsm5_adult": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/q_mood_dsm5_adult_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "avoiding_situations": {
+        "description": "Indicates whether the participant reports avoiding situations that make them anxious (Yes/No).",
+        "question": {
+          "en": "Avoiding situations that make you anxious?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/avoiding_situations",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "drinking_more": {
+        "description": "Whether the participant reports drinking at least four alcoholic drinks of any kind in a single day (binary: yes/no).",
+        "question": {
+          "en": "Drinking at least 4 drinks of any kind of alcohol in a single day?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/drinking_more",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "dsm_5_completed_at": {
+        "description": "Date and time when the DSM\u20115 adult questionnaire was completed, recorded as an ISO 8601 datetime (e.g., YYYY\u2011MM\u2011DDThh:mm:ss\u00b1hh:mm or Z).",
+        "question": {
+          "en": "Questionnaire Completed At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/dsm_5_completed_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dsm_5_duration": {
+        "description": "Total elapsed time, in seconds, that the participant took to complete the DSM\u20115 adult questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/dsm_5_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "dsm_5_language": {
+        "description": "Language in which the DSM-5 adult questionnaire was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "DSM-5 Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/dsm_5_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "dsm_5_origin": {
+        "description": "Origin of DSM-5 adult questionnaire data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "DSM-5 Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/dsm_5_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dsm_5_session_id": {
+        "description": "Unique alphanumeric identifier for the DSM\u20115 adult assessment session for this participant, used to link and distinguish session-specific data across files.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/dsm_5_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dsm_5_started_at": {
+        "description": "Date and time when the DSM\u20115 adult questionnaire was started, recorded as a timestamp in ISO 8601 format (e.g., 2023-05-01T14:30:00).",
+        "question": {
+          "en": "Questionnaire Started At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/dsm_5_started_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "dsm_5_via": {
+        "description": "Whether the DSM-5 adult questionnaire was completed by a data collector (dataCollector) or the participant directly (participant); populated automatically.",
+        "question": {
+          "en": "DSM-5 via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/dsm_5_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "feeling_detached": {
+        "description": "Indicates whether the participant feels detached or distant from themselves, their body, their surroundings, or their memories, typically recorded as a yes/no response or as a severity/frequency rating.",
+        "question": {
+          "en": "Feeling detached or distant from yourself, your body, your physical surroundings, or your memories?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/feeling_detached",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "feeling_down": {
+        "description": "Self-reported frequency of feeling down, depressed, or hopeless, typically recorded with categorical responses such as \"Not at all,\" \"Several days,\" \"More than half the days,\" or \"Nearly every day.\"",
+        "question": {
+          "en": "Feeling down, depressed, or hopeless?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/feeling_down",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "feeling_more_irritated": {
+        "description": "Indicates whether the participant has recently been feeling more irritated, grouchy, or angry than usual (recorded as yes/no).",
+        "question": {
+          "en": "Feeling more irritated, grouchy, or angry than usual?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/feeling_more_irritated",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "feeling_nervous": {
+        "description": "Self-reported level of feeling nervous, anxious, frightened, worried, or on edge, recorded on an ordinal severity/frequency scale (e.g., none/not at all to severe/nearly every day).",
+        "question": {
+          "en": "Feeling nervous, anxious, frightened, worried, or on edge?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/feeling_nervous",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "feeling_panic": {
+        "description": "Indicates whether the participant has been experiencing feelings of panic or being frightened, recorded as a yes/no response.",
+        "question": {
+          "en": "Feeling panic or being frightened?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/feeling_panic",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "hearing_things": {
+        "description": "Indicates whether the participant experiences auditory hallucinations\u2014hearing voices or other sounds that others cannot hear\u2014typically recorded as present/absent.",
+        "question": {
+          "en": "Hearing things other people couldn't hear, such as voices even when no one was around?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/hearing_things",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "illness_not_taken_serious": {
+        "description": "Self-reported extent to which the participant feels their illnesses are not being taken seriously, recorded on a response scale (e.g., Never to Always).",
+        "question": {
+          "en": "Feeling that your illnesses are not being taken seriously enough?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/illness_not_taken_serious",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "isolated": {
+        "description": "Self-reported measure of social isolation\u2014whether the participant feels not close to or does not enjoy relationships with others\u2014typically recorded on a symptom severity/frequency scale (e.g., none to severe).",
+        "question": {
+          "en": "Not feeling close to other people or enjoying your relationships with them?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/isolated",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "little_interest": {
+        "description": "Self-report of decreased interest or pleasure in activities over the past two weeks, rated by frequency (Not at all / Several days / More than half the days / Nearly every day; commonly coded 0\u20133).",
+        "question": {
+          "en": "Little interest or pleasure in doing things?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/little_interest",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "medication_use": {
+        "description": "Binary (Yes/No) indicator of whether the participant has used prescription or illicit drugs on their own\u2014without a doctor\u2019s prescription or in larger amounts/for longer than prescribed\u2014including examples like painkillers, stimulants, sedatives, marijuana, cocaine, hallucinogens, heroin, inhalants, or methamphetamine.",
+        "question": {
+          "en": "Using any of the following medicines ON YOUR OWN, that is, without a doctor's prescription, in greater amounts or longer than prescribed [e.g., painkillers (like Vicodin), stimulants (like Ritalin or Adderall), sedatives or tranquilizers (like sleeping pills or Valium), or drugs like marijuana, cocaine or crack, club drugs (like ecstasy), hallucinogens (like LSD), heroin, inhalants or solvents (like glue), or methamphetamine (like speed)]?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/medication_use",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "memory_issues": {
+        "description": "Indicates whether the participant reports problems with memory (e.g., learning new information) or spatial orientation (e.g., finding their way home), typically recorded as a yes/no response.",
+        "question": {
+          "en": "Problems with memory (e.g., learning new information) or with location (e.g., finding your way home)?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/memory_issues",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "no_purpose": {
+        "description": "Extent to which the participant feels uncertain about their identity or life purpose, typically rated on a symptom severity or frequency scale (e.g., not at all to extremely).",
+        "question": {
+          "en": "Not knowing who you really are or what you want out of life?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/no_purpose",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "q1_happy": {
+        "description": "Self-reported level or frequency of feeling happy, captured as an ordinal response (e.g., a Likert scale from \"Not at all\" to \"Nearly every day\").",
+        "question": {
+          "en": "Question 1"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I do not feel happier or more cheerful than usual."
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "I occasionally feel happier or more cheerful than usual."
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "I often feel happier or more cheerful than usual."
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "I feel happier or more cheerful than usual most of the time."
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "I feel happier or more cheerful than usual all of the time."
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/q1_happy",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "q2_self_confident": {
+        "description": "Participant self-report of feeling self-confident, recorded as their response indicating the presence or degree of self-confidence (e.g., yes/no or a Likert-style rating).",
+        "question": {
+          "en": "Question 2"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I do not feel more self-confident than usual."
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "I occasionally feel more self-confident than usual."
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "I often feel more self-confident than usual."
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "I frequently feel more self-confident than usual."
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "I feel extremely self-confident all of the time."
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/q2_self_confident",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "q3_sleep": {
+        "description": "Participant's response to Question 3 about sleep, indicating presence or severity of sleep problems (e.g., \"Yes\"/\"No\" or a numeric severity rating).",
+        "question": {
+          "en": "Question 3"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I do not need less sleep than usual."
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "I occasionally need less sleep than usual."
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "I often need less sleep than usual."
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "I frequently need less sleep than usual."
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "I can go all day and all night without any sleep and still not feel tired."
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/q3_sleep",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "q4_talk": {
+        "description": "Participant's response to item 4 of the DSM\u20115 adult questionnaire, recorded using the instrument's response scale (for example yes/no or a severity/frequency rating).",
+        "question": {
+          "en": "Question 4"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I do not talk more than usual."
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "I occasionally talk more than usual."
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "I often talk more than usual."
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "I frequently talk more than usual."
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "I talk constantly and cannot be interrupted."
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/q4_talk",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "q5_active": {
+        "description": "Indicates whether the participant reports unusually increased activity or restlessness (e.g., more active or goal-directed than usual), recorded as a Yes/No response.",
+        "question": {
+          "en": "Question 5"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I have not been more active (either socially, sexually, at work, home, or school) than usual."
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "I have occasionally been more active than usual."
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "I have often been more active than usual."
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "I have frequently been more active than usual."
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "I am constantly more active or on the go all the time."
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/q5_active",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "repeat_acts": {
+        "description": "Indicates whether the participant feels driven to perform repetitive behaviors or mental acts (compulsions, e.g., checking, counting), recorded as a yes/no self-report.",
+        "question": {
+          "en": "Feeling driven to perform certain behaviors or mental acts over and over again?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/repeat_acts",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "self_harm": {
+        "description": "Indicates whether the participant has experienced thoughts about actually hurting themself (recorded as Yes/No).",
+        "question": {
+          "en": "Thoughts of actually hurting yourself?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/self_harm",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "sleep_quality": {
+        "description": "Indicates whether the participant experienced sleep problems that affected their overall sleep quality, typically recorded as none or by severity (e.g., mild, moderate, severe).",
+        "question": {
+          "en": "Problems with sleep that affected your sleep quality over all?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/sleep_quality",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "sleeping_less": {
+        "description": "Indicates whether the participant reports sleeping less than usual while still having a lot of energy (yes/no).",
+        "question": {
+          "en": "Sleeping less than usual, but still have a lot of energy?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/sleeping_less",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "smoking_more": {
+        "description": "Whether the participant smokes or uses tobacco products (e.g., cigarettes, cigars, pipe, snuff, or chewing tobacco), recorded as Yes/No.",
+        "question": {
+          "en": "Smoking any cigarettes, a cigar, or pipe, or using snuff or chewing tobacco?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/smoking_more",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_1": {
+        "description": "Indicates whether the participant has experienced sudden episodes of intense fear, terror, or fright in social situations (typically recorded as yes/no).",
+        "question": {
+          "en": "felt moments of sudden terror, fear, or fright in social situations"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_1",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_10": {
+        "description": "Indicates whether the person needed help to cope with social situations (for example using alcohol, medications, or superstitious objects), recorded as a yes/no response.",
+        "question": {
+          "en": "needed help to cope with social situations (e.g., alcohol or medications, superstitious objects)"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_10",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_2": {
+        "description": "Participant-reported experience of feeling anxious, worried, or nervous in social situations, recorded as an endorsement or a severity/frequency rating.",
+        "question": {
+          "en": "felt anxious, worried, or nervous about social situations"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_2",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_3": {
+        "description": "Indicates whether the participant experienced thoughts of being rejected, humiliated, embarrassed, ridiculed, or of offending others (recorded as present/absent or on a severity/frequency scale).",
+        "question": {
+          "en": "had thoughts of being rejected, humiliated, embarrassed, ridiculed, or offending others"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_3",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_4": {
+        "description": "Indicates whether the participant has experienced panic-like physical symptoms (racing heart, sweating, trouble breathing, faintness, or shakiness) in social situations, typically recorded as a yes/no response.",
+        "question": {
+          "en": "felt a racing heart, sweaty, trouble breathing, faint, or shaky in social situations"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_4",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_5": {
+        "description": "Indicates whether the participant experienced muscle tension, feeling on edge or restless, or difficulty relaxing in social situations, typically rated by frequency or severity.",
+        "question": {
+          "en": "felt tense muscles, felt on edge or restless, or had trouble relaxing in social situations"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_5",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_6": {
+        "description": "Indicates whether the participant avoided or did not enter social situations because of fear or anxiety, typically recorded as a yes/no response or on a severity/frequency scale.",
+        "question": {
+          "en": "avoided, or did not approach or enter, social situations"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_6",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_7": {
+        "description": "Indicates whether the participant left social situations early or participated only minimally (e.g., said little, avoided eye contact), recorded as a categorical/ordinal response reflecting presence, frequency, or severity.",
+        "question": {
+          "en": "left social situations early or participated only minimally (e.g., said little, avoided eye contact)"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_7",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_8": {
+        "description": "Whether the participant spent a lot of time preparing what to say or how to act in social situations, typically recorded as a yes/no response or by frequency/severity.",
+        "question": {
+          "en": "spent a lot of time preparing what to say or how to act in social situations"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_8",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "social_phobia_9": {
+        "description": "Indicates how often the respondent distracted themselves to avoid thinking about social situations, typically rated on a Likert frequency/extent scale (e.g., never to always).",
+        "question": {
+          "en": "distracted myself to avoid thinking about social situations"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Never"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "Occasionally"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Half of the time"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Most of the time"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "All of the time"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/social_phobia_9",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "someone_hear_thoughts": {
+        "description": "Indicates whether the participant feels others can hear their thoughts or that they can hear another person\u2019s thoughts, typically recorded as presence/absence (yes/no).",
+        "question": {
+          "en": "Feeling that someone could hear your thoughts, or that you could hear what another person was thinking?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/someone_hear_thoughts",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "starting_more_projects": {
+        "description": "Indicates whether the participant has recently been starting many more projects than usual or engaging in riskier-than-usual activities, recorded as a yes/no or severity rating.",
+        "question": {
+          "en": "Starting lots more projects than usual or doing more risky things than usual?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/starting_more_projects",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "unexplained_aches": {
+        "description": "Indicates whether the participant has unexplained aches or pains in areas such as the head, back, joints, abdomen, or legs, typically recorded as present or absent (yes/no).",
+        "question": {
+          "en": "Unexplained aches and pains (e.g., head, back, joints, abdomen, legs)?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/unexplained_aches",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "unpleasant_thoughts": {
+        "description": "Indicates whether the participant experiences recurrent intrusive unpleasant thoughts, urges, or images, typically recorded as present/absent or by frequency/severity.",
+        "question": {
+          "en": "Unpleasant thoughts, urges, or images that repeatedly enter your mind?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "0=None (Not at all)"
+            },
+            "value": 0
+          },
+          {
+            "name": {
+              "en": "1=Slight (Rare, less than a day or two)"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "2=Mild (Several days)"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "3=Moderate (More than half the days)"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "4=Severe (Nearly every day)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/q_mood_dsm5_adult/items/unpleasant_thoughts",
+        "valueType": [
+          "xsd:integer"
+        ]
+      }
+    }
+  }
+}

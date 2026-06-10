@@ -1,0 +1,1086 @@
+{
+  "laryngeal_dystonia": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/d_voice_laryngeal_dystonia_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_ld_degree_b_1": {
+        "description": "Degree of breathiness in the participant's voice, recorded as an ordinal severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_b_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_ld_degree_b_2": {
+        "description": "Severity of breathiness in the participant's voice, recorded as a severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Breathiness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_b_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_comments": {
+        "description": "Free-text comments describing the participant\u2019s vocal resonance, including observations such as hypernasal, hyponasal, mixed, or other notable resonance qualities.",
+        "question": {
+          "en": "Comments about resonance"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Normal"
+            },
+            "value": "normal"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_comments",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_comments_other": {
+        "description": "Free-text field for specifying other comments about the degree/severity of laryngeal dystonia that are not covered by the predefined response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_comments_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_comments_other_2": {
+        "description": "Free-text entry for any additional voice features observed in laryngeal dystonia, e.g., diplophonia, fry, falsetto, asthenia, aphonia, pitch instability, tremor, wet/gurgly, or other relevant terms.",
+        "question": {
+          "en": "Additional Features\n(for example, diplophonia, fry, falsetto, asthenia, aphonia, pitch instability, tremor, wet/gurgly, or other relevant terms):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_comments_other_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_l_1": {
+        "description": "Observed loudness of the participant\u2019s voice during the laryngeal dystonia assessment, recorded as the study\u2019s severity category or numeric score (for example: normal, mild, moderate, severe).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_l_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_ld_degree_l_2": {
+        "description": "Clinician-rated loudness of the participant's voice, recorded as a categorical severity (normal, mild, moderate, or severe).",
+        "question": {
+          "en": "Loudness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_l_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_l_nature": {
+        "description": "Nature of the loudness abnormality in laryngeal dystonia, indicating whether loudness is increased, decreased, or variable/intermittent.",
+        "question": {
+          "en": "Loudness\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_l_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_legend": {
+        "description": "Legend mapping degree codes for laryngeal dystonia severity: C = Consistent, I = Intermittent, MI = Mildly Deviant, MO = Moderately Deviant, SE = Severely Deviant.",
+        "question": {
+          "en": "Legend:C- Sonsistent I = IntermittentMI = Mildly DeviantMO = Moderately DeviantSE = Severely Deviant"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_legend",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_os_1": {
+        "description": "Overall severity of the participant\u2019s laryngeal dystonia, recorded as a categorical rating (none, mild, moderate, or severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_os_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_ld_degree_os_2": {
+        "description": "Overall severity of the participant\u2019s laryngeal dystonia, recorded categorically (for example: none, mild, moderate, severe).",
+        "question": {
+          "en": "Overall Severity"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_os_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_p_1": {
+        "description": "Severity of laryngeal dystonia\u2019s effect on pitch, recorded as a categorical severity rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_p_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_ld_degree_p_2": {
+        "description": "Degree of pitch impairment associated with laryngeal dystonia, recorded as an ordinal severity rating (for example: none, mild, moderate, severe).",
+        "question": {
+          "en": "Pitch"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_p_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_p_nature": {
+        "description": "Describes the nature of any pitch abnormality in the participant\u2019s voice, recorded as a categorical description (e.g., high, low, unstable/variable, monotone) or \"none\" if no pitch abnormality is present.",
+        "question": {
+          "en": "Pitch\n(Indicate the nature of the abnormality):"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_p_nature",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_r_1": {
+        "description": "Clinician-rated severity of vocal roughness (raspiness or irregular phonation), typically recorded as none, mild, moderate, or severe.",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_r_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_ld_degree_r_2": {
+        "description": "Perceptual rating of vocal roughness (coarse or harsh voice quality), recorded on an ordinal severity scale (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Roughness"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_r_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_s_1": {
+        "description": "Degree of voice strain related to laryngeal dystonia, recorded as a categorical rating (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MI"
+            },
+            "value": "MI"
+          },
+          {
+            "name": {
+              "en": "MO"
+            },
+            "value": "MO"
+          },
+          {
+            "name": {
+              "en": "SE"
+            },
+            "value": "SE"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_s_1",
+        "valueType": [
+          "xsd:string"
+        ],
+        "maxValue": 100,
+        "minValue": 0
+      },
+      "diagnosis_ld_degree_s_2": {
+        "description": "Degree of vocal strain observed during the laryngeal dystonia assessment, typically recorded categorically (e.g., none, mild, moderate, severe).",
+        "question": {
+          "en": "Strain"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Consistent"
+            },
+            "value": "consistent"
+          },
+          {
+            "name": {
+              "en": "Intermittent"
+            },
+            "value": "intermittent"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_s_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_degree_text": {
+        "description": "Perceptual degree of dysphonia rated using the CAPE\u2011V scale (0\u2013100 visual analog range, with higher scores indicating more severe voice impairment).",
+        "question": {
+          "en": "Degree of dysphonia\n\nCAPE-V scale"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_degree_text",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_etiology": {
+        "description": "The underlying cause or origin of the participant\u2019s laryngeal dystonia, recorded as the etiology (for example: idiopathic/primary, genetic, secondary to medication or neurological disease, trauma, or functional).",
+        "question": {
+          "en": "What is the etiology?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Idiopathic"
+            },
+            "value": "idiopathic"
+          },
+          {
+            "name": {
+              "en": "Familial"
+            },
+            "value": "familial"
+          },
+          {
+            "name": {
+              "en": "Trauma"
+            },
+            "value": "trauma"
+          },
+          {
+            "name": {
+              "en": "Unknown"
+            },
+            "value": "unknown"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_etiology_cc_other": {
+        "description": "Free-text entry for any other type of laryngeal or related dystonia not covered by the predefined response options.",
+        "question": {
+          "en": "Other type of dystonia"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology_cc_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_etiology_other": {
+        "description": "Free-text field to specify the etiology of laryngeal dystonia when \"Other\" is selected, describing the specific cause or contributing condition.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_gold_standard_diagnosis": {
+        "description": "Indicates whether an expert clinical team qualitatively determined that the participant has laryngeal dystonia (response: Yes or No).",
+        "question": {
+          "en": "Does the participant have laryngeal dystonia as determined by qualitative expert team evaluation?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_treatment": {
+        "description": "Indicates whether the participant has received any treatment for their laryngeal dystonia (Yes/No), for example botulinum toxin injections, voice therapy, or surgery.",
+        "question": {
+          "en": "Has the participant undergone any treatment for this condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_treatment_bi_li": {
+        "description": "Date of the participant's most recent injection for laryngeal dystonia (e.g., botulinum toxin), recorded as a calendar date (YYYY-MM-DD).",
+        "question": {
+          "en": "When was the last injection?"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_bi_li",
+        "valueType": [
+          "xsd:decimal"
+        ]
+      },
+      "diagnosis_ld_treatment_other": {
+        "description": "Free-text entry to specify any other treatment(s) for laryngeal dystonia not listed among the provided treatment options.",
+        "question": {
+          "en": "Other, please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_ld_assessment___aural_perceptual_evaluation": {
+        "description": "Indicates whether the participant underwent an aural-perceptual evaluation as part of their diagnostic assessments (checked = yes; unchecked = no).",
+        "question": {
+          "en": "Did the participant have the following assessment?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Aural-perceptual evaluation"
+            },
+            "value": "aural_perceptual_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_assessment",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_assessment___laryngoscopy_or_stroboscopy": {
+        "description": "Indicates whether the participant underwent a laryngoscopy or stroboscopy assessment (yes = selected, no = not selected).",
+        "question": {
+          "en": "Did the participant have the following assessment?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngoscopy or stroboscopy"
+            },
+            "value": "laryngoscopy_or_stroboscopy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_assessment",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_assessment___neurological_evaluation": {
+        "description": "Indicates whether the participant received a neurological evaluation as part of their assessments (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Did the participant have the following assessment?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Neurological evaluation"
+            },
+            "value": "neurological_evaluation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_assessment",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_ds___abld": {
+        "description": "Indicates whether the participant selected Abductor laryngeal dystonia (ABLD) as a disease subtype (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Disease Subtypes:\n(Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Abductor laryngeal dystonia (ABLD)"
+            },
+            "value": "abld"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_ds___adld": {
+        "description": "Checkbox indicating whether the participant selected the adductor subtype of laryngeal dystonia (Adductor Laryngeal Dystonia, ADLD) as a disease subtype; recorded as checked (selected) or unchecked.",
+        "question": {
+          "en": "Disease Subtypes:\n(Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Adductor laryngeal dystonia (ADLD)"
+            },
+            "value": "adld"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_ds___arld": {
+        "description": "Indicates whether the participant reported adductor laryngeal spasms during inspiration (ARLD); the checkbox is marked if this subtype is present and unmarked if absent.",
+        "question": {
+          "en": "Disease Subtypes:\n(Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Adductor laryngeal spasms during inspiration (ARLD)"
+            },
+            "value": "arld"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_ds___mixed_laryngeal_dystonia": {
+        "description": "Indicates whether the participant has mixed laryngeal dystonia (a subtype combining adductor and abductor features); recorded as a checkbox (selected = yes, unselected = no).",
+        "question": {
+          "en": "Disease Subtypes:\n(Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Mixed laryngeal dystonia"
+            },
+            "value": "mixed_laryngeal_dystonia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_ds___sld": {
+        "description": "Indicates whether the participant selected Singer's laryngeal dystonia (SLD) as a disease subtype (checkbox; yes/1 = selected, no/0 = not selected).",
+        "question": {
+          "en": "Disease Subtypes:\n(Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Singer's laryngeal dystonia (SLD)"
+            },
+            "value": "sld"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_ds___vocal_tremor": {
+        "description": "Indicates whether the participant reported \"Vocal Tremor\" as a disease subtype (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Disease Subtypes:\n(Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal Tremor"
+            },
+            "value": "vocal_tremor"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_ds",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_etiology_cc___dystonia_of_the_head_and_neck": {
+        "description": "Indicates whether the participant has dystonia affecting the head and neck; recorded as a checkbox (checked = condition present, unchecked = condition absent).",
+        "question": {
+          "en": "Does the participant have any of the following concomitant conditions?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Dystonia of the head and neck"
+            },
+            "value": "dystonia_of_the_head_and_neck"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology_cc",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_etiology_cc___essential_tremor_of_the_hands": {
+        "description": "Indicates whether the participant reported essential tremor affecting the hands as a concomitant condition; recorded as a binary checkbox (yes = selected, no = not selected).",
+        "question": {
+          "en": "Does the participant have any of the following concomitant conditions?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Essential Tremor of the hands"
+            },
+            "value": "essential_tremor_of_the_hands"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology_cc",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_etiology_cc___essential_tremor_of_the_head": {
+        "description": "Indicates whether the participant has essential tremor of the head as a concomitant condition (selected = present, not selected/blank = absent; typically coded 1 = yes).",
+        "question": {
+          "en": "Does the participant have any of the following concomitant conditions?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Essential tremor of the head"
+            },
+            "value": "essential_tremor_of_the_head"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology_cc",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_etiology_cc___jaw_tremor": {
+        "description": "Indicates whether the participant selected \"Jaw tremor\" as a concomitant condition (checkbox \u2014 checked = present, unchecked = absent).",
+        "question": {
+          "en": "Does the participant have any of the following concomitant conditions?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Jaw tremor"
+            },
+            "value": "jaw_tremor"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology_cc",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_etiology_cc___other_type_of_dystonia": {
+        "description": "Indicates whether the participant reported an \"Other type of dystonia\" as a concomitant condition (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does the participant have any of the following concomitant conditions?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other type of dystonia"
+            },
+            "value": "other_type_of_dystonia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_etiology_cc",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_qete___laryngologist": {
+        "description": "Deprecated: indicates whether a laryngologist on the expert evaluation team marked the participant as having laryngeal dystonia (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nDoes the participant have laryngeal dystonia as determined by qualitative expert team evaluation?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngologist"
+            },
+            "value": "laryngologist"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_qete",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_qete___neurologist_specializing_disorders": {
+        "description": "Checkbox indicating whether a neurologist specializing in movement disorders on the expert evaluation team judged the participant to have laryngeal dystonia (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nDoes the participant have laryngeal dystonia as determined by qualitative expert team evaluation?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Neurologist specializing in movement disorders"
+            },
+            "value": "neurologist_specializing_disorders"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_qete",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_qete___speech_language_pathology": {
+        "description": "Indicates whether Speech-Language Pathology was selected by the qualitative expert team as a source confirming laryngeal dystonia (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nDoes the participant have laryngeal dystonia as determined by qualitative expert team evaluation?\n(Select all that apply)."
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Speech-Language Pathology"
+            },
+            "value": "speech_language_pathology"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_qete",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_treatment_select___botox_injections": {
+        "description": "Indicates whether the participant reported receiving botulinum toxin (Botox) injections as a treatment (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Botox injections"
+            },
+            "value": "botox_injections"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_treatment_select___deep_brain_stimulation": {
+        "description": "Indicates whether the participant underwent deep brain stimulation as a treatment (recorded as checked/selected vs unchecked/not selected).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Deep brain stimulation"
+            },
+            "value": "deep_brain_stimulation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_treatment_select___mrgfus": {
+        "description": "Indicates whether the participant underwent magnetic resonance imaging\u2013guided focused ultrasound (MRgFUS) as a treatment (yes/no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Magnetic resonance imaging-guided focused ultrasound (MRgFUS)"
+            },
+            "value": "mrgfus"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_treatment_select___other": {
+        "description": "Checkbox indicating whether the participant selected \"Other\" to report a laryngeal dystonia treatment not listed among the provided options (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_treatment_select___vibrotactile_stimulation": {
+        "description": "Indicates whether the participant underwent vibrotactile stimulation therapy (selected = yes, not selected = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Vibrotactile stimulation"
+            },
+            "value": "vibrotactile_stimulation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_ld_treatment_select___voice_or_speech_therapy": {
+        "description": "Indicates whether the participant reported receiving voice or speech therapy as a treatment (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "What treatments did the participant undergo? (Select all that apply):"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Voice/speech therapy"
+            },
+            "value": "voice_or_speech_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_voice_laryngeal_dystonia/items/diagnosis_ld_treatment_select",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

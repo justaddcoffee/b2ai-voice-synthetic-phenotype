@@ -1,0 +1,75 @@
+{
+  "control": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_control/d_control_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_c_ac": {
+        "description": "Assessor's judgment, based on clinical assessment and listening to the participant's voice, about whether the participant has a condition affecting their speech or voice (Yes / No / Uncertain).",
+        "question": {
+          "en": "Based on the assessment you made of the participant, and by hearing their voice, do you think this participant has any condition affecting their speech or voice?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_control/items/diagnosis_c_ac",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_c_ac_specified": {
+        "description": "Free-text field to record the exact diagnosis the participant provided when they selected \"Other\" on the diagnosis list.",
+        "question": {
+          "en": "Please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_control/items/diagnosis_c_ac_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

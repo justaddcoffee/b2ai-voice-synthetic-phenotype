@@ -1,0 +1,624 @@
+{
+  "pediatric_voice_related_qol_survey": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/pediatric_q_generic_voice_related_qol_survey_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "peds_qol_anxious_frustrated": {
+        "description": "Self- or parent-reported frequency of the child feeling anxious or frustrated because of their voice, rated on a Likert frequency scale (e.g., Never to Almost Always).",
+        "question": {
+          "en": "My child/ I is sometimes anxious or frustrated (because of their voice)."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_anxious_frustrated",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_come_out_speaking": {
+        "description": "Indicates the respondent\u2019s level of agreement that the child (or the respondent) sometimes does not know what will come out when they begin speaking, typically recorded on a Likert-style frequency/agreement scale.",
+        "question": {
+          "en": "My child/ I sometimes does not know what will come out when they begin speaking."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_come_out_speaking",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_completed_at": {
+        "description": "Date and time when the pediatric quality-of-life questionnaire was completed, recorded as a timestamp (e.g., ISO 8601 datetime).",
+        "question": {
+          "en": "Questionnaire Completed At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_completed_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_depressed": {
+        "description": "Respondent's level of agreement with the statement that they or their child sometimes feel depressed because of their voice, typically recorded on a Likert-style agreement scale (e.g., strongly disagree to strongly agree).",
+        "question": {
+          "en": "My child/ I is sometimes depressed (because of their voice)."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_depressed",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_duration": {
+        "description": "Total time (in seconds) the participant took to complete the Generic Voice-Related Quality of Life questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_duration",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_language": {
+        "description": "Language in which the pediatric voice-related QoL survey was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Peds Voice Related QoL Survey Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "peds_qol_less_outgoing": {
+        "description": "Parent-reported rating of how much the child has become less outgoing because of their voice, typically recorded on a Likert/frequency scale (e.g., Never to Almost Always).",
+        "question": {
+          "en": "My child has become less outgoing (because of their voice)."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_less_outgoing",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_origin": {
+        "description": "Origin of pediatric voice-related QoL data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Peds Voice Related QoL Survey Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_out_of_air": {
+        "description": "How often the child (or respondent) runs out of breath and needs frequent breaths while talking, recorded on a frequency/agreement scale (e.g., never to always).",
+        "question": {
+          "en": "My child/ I runs out of air and needs to take frequent breaths when talking."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_out_of_air",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_repeat_understood": {
+        "description": "Indicates how often the child (or respondent) must repeat themselves to be understood, typically rated on a frequency/agreement scale (e.g., never to always).",
+        "question": {
+          "en": "My child/ I has to repeat themselves to be understood."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_repeat_understood",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_session_id": {
+        "description": "Alphanumeric code uniquely identifying the specific administration of the pediatric voice-related quality-of-life survey session, used to link responses from that session.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_started_at": {
+        "description": "Date and time when the Pediatric Quality of Life questionnaire was started, recorded as an ISO 8601 datetime (e.g., YYYY-MM-DDThh:mm:ss, with timezone if available).",
+        "question": {
+          "en": "Questionnaire Started At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_started_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_trouble_doing_schoolwork": {
+        "description": "Indicates whether and to what extent the child or participant has difficulty doing schoolwork or job tasks because of their voice, typically recorded on a frequency or severity scale (e.g., never to always).",
+        "question": {
+          "en": "My child/ I has trouble doing their schoolwork or job (because of their voice)."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_trouble_doing_schoolwork",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_trouble_phone_speaking": {
+        "description": "Indicates how much the respondent (or their child) has difficulty using the phone or speaking with friends in person, typically rated on a Likert frequency/extent scale (e.g., never to almost always).",
+        "question": {
+          "en": "My child/ I has trouble using the phone or speaking with friends in person."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_trouble_phone_speaking",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_trouble_speaking_heard": {
+        "description": "Self- or parent-reported frequency of having trouble speaking loudly or being heard in noisy situations, typically recorded on a frequency rating scale (e.g., never to almost always).",
+        "question": {
+          "en": "My child/ I has trouble speaking loudly or being heard in noisy situations."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None, not a problem"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "A small amount"
+            },
+            "value": "aSmallAmount"
+          },
+          {
+            "name": {
+              "en": "A moderate amount"
+            },
+            "value": "aModerateAmount"
+          },
+          {
+            "name": {
+              "en": "A lot"
+            },
+            "value": "aLot"
+          },
+          {
+            "name": {
+              "en": "Problem is \"as bad as it can be\""
+            },
+            "value": "asBadAsItCanBe"
+          },
+          {
+            "name": {
+              "en": "Not applicable"
+            },
+            "value": "notApplicable"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_trouble_speaking_heard",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_qol_via": {
+        "description": "Whether the pediatric voice-related QoL survey was completed by a data collector (dataCollector) or directly (participant); populated automatically.",
+        "question": {
+          "en": "Peds Voice Related QoL Survey via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_voice_related_qol_survey/items/peds_qol_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}

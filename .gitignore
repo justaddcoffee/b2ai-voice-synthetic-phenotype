@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+# the upstream repo is cloned at runtime, not vendored:
+b2aiprep/
+/tmp/
+.ipynb_checkpoints/

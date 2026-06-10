@@ -1,0 +1,622 @@
+{
+  "bipolar_disorder": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/d_mood_bipolar_disorder_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_mbd_bipolar_i_ii_other": {
+        "description": "Indicates whether the participant was diagnosed with Bipolar I, Bipolar II, or another/unspecified form of bipolar disorder (response options: Bipolar I; Bipolar II; Other/Unspecified).",
+        "question": {
+          "en": "Were you diagnosed with Bipolar I, Bipolar II, or Other/unspecified?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bipolar I"
+            },
+            "value": "bipolar_1"
+          },
+          {
+            "name": {
+              "en": "Bipolar II"
+            },
+            "value": "bipolar_2"
+          },
+          {
+            "name": {
+              "en": "Other/unspecified"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_diagnosed_bipolar_i_ii_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_gold_standard_diagnosis": {
+        "description": "Indicates whether the participant has ever received a clinical diagnosis of Bipolar Disorder (response: Yes or No).",
+        "question": {
+          "en": "Have you been diagnosed with Bipolar Disorder?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_diagnosed_bm",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_selection": {
+        "description": "Indicates whether the participant has been diagnosed with Bipolar I disorder, Bipolar II disorder, both, or neither, with responses specifying which subtype(s) apply.",
+        "question": {
+          "en": "Bipolar I and II Disorders"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "6A60 Bipolar type I disorder"
+            },
+            "value": "6A60"
+          },
+          {
+            "name": {
+              "en": "6A61 Bipolar type II disorder"
+            },
+            "value": "6A61"
+          },
+          {
+            "name": {
+              "en": "6A62 Cyclothymic disorder"
+            },
+            "value": "6A62"
+          },
+          {
+            "name": {
+              "en": "6A6Y Other specified bipolar or related disorders"
+            },
+            "value": "6A6Y"
+          },
+          {
+            "name": {
+              "en": "6A6Z Bipolar or related disorders, unspecified"
+            },
+            "value": "6A6Z"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_diagnosed_bm_selection",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_other": {
+        "description": "Free-text entry to specify any other bipolar-related diagnosis not listed among the previous response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_diagnosed_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_ever_seen_heard": {
+        "description": "Indicates whether the participant has ever experienced hallucinations (seeing or hearing things others do not); responses: yes/no.",
+        "question": {
+          "en": "Have you ever seen things other people can't see or heard things other people can't hear?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_ever_seen_heard",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_had_manic_episode": {
+        "description": "Indicates whether the participant has ever had a manic episode (Yes/No), defined as a period of abnormally elevated, expansive, or irritable mood with increased goal-directed activity or energy lasting \u22651 week and present most of the day, nearly every day, while not under the influence of substances.",
+        "question": {
+          "en": "Have you ever had a manic episode (i.e., While not under the influence of substances, a distinct period of abnormally and persistently elevated, expansive, or irritable mood and abnormally and persistently goal-directed behavior or energy, lasting at least 1 week and present most of the day, nearly every day)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_had_manic_episode",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_last_depressive_episode": {
+        "description": "Date or approximate timing of the participant\u2019s most recent depressive episode (period of feeling down most days for at least two weeks), reported as a date or an approximate time period (e.g., month/year or years ago).",
+        "question": {
+          "en": "When was your last depressive episode (feeling down and depressed more days than not over two weeks)?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_last_depressive_episode",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "diagnosis_mbd_last_manic_episode": {
+        "description": "Participant-reported timing of their most recent manic episode, recorded as a date or a time interval (for example, months or years ago).",
+        "question": {
+          "en": "When was your last manic episode?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_last_manic_episode",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "diagnosis_mbd_many_depressive_episodes": {
+        "description": "Estimated number of lifetime depressive episodes\u2014periods of feeling down and depressed more days than not for at least two weeks\u2014reported as an approximate numeric count.",
+        "question": {
+          "en": "Approximately how many depressive episodes have you had in your life (feeling down and depressed more days than not over two weeks)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "More than two"
+            },
+            "value": "moreThanTwo"
+          },
+          {
+            "name": {
+              "en": "More than five"
+            },
+            "value": "moreThanFive"
+          },
+          {
+            "name": {
+              "en": "Not sure"
+            },
+            "value": "notSure"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_many_depressive_episodes",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_many_manic_episodes": {
+        "description": "Approximate lifetime count of manic episodes experienced by the participant, entered as a numeric value (e.g., 0 for none).",
+        "question": {
+          "en": "Approximately how many manic episodes have you had in your life?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "None"
+            },
+            "value": "none"
+          },
+          {
+            "name": {
+              "en": "More than two"
+            },
+            "value": "moreThanTwo"
+          },
+          {
+            "name": {
+              "en": "More than five"
+            },
+            "value": "moreThanFive"
+          },
+          {
+            "name": {
+              "en": "Not sure"
+            },
+            "value": "notSure"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_many_manic_episodes",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_mbd_prescribed_medication": {
+        "description": "Whether the participant has ever been prescribed medication for mental or emotional problems (yes/no), for example antidepressants, anxiolytics, antipsychotics, or mood stabilizers.",
+        "question": {
+          "en": "[DEPRECATED]\nHave you ever been prescribed medication for mental or emotional problems (e.g., antidepressants, anxiolytics, antipsychotics, mood stabilizers, etc.)?\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_prescribed_medication",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "mbd_active_psy_med_problems___adhd": {
+        "description": "Deprecated checkbox indicating whether the participant reported ADHD (attention\u2011deficit/hyperactivity disorder) as an active psychiatric or medical problem (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "ADHD"
+            },
+            "value": "adhd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_active_psy_med_problems___anxiety": {
+        "description": "Indicates whether the participant selected \"Anxiety\" as an active psychiatric or medical problem (selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Anxiety"
+            },
+            "value": "anxiety"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_active_psy_med_problems___epilepsy": {
+        "description": "Checkbox indicating whether the participant reported \"Epilepsy\" as an active psychiatric or medical problem (selected = yes, not selected = no); this field is deprecated and moved to \"Q - Mood - Participant History.\"",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Epilepsy"
+            },
+            "value": "epilepsy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_active_psy_med_problems___laryngeal_cancer": {
+        "description": "Indicates whether the participant reported active laryngeal cancer as a current medical problem (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngeal cancer"
+            },
+            "value": "laryngeal_cancer"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_active_psy_med_problems___ocd": {
+        "description": "Indicates whether the participant selected \"OCD\" as an active psychiatric or medical problem (checkbox; recorded as selected/not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "OCD"
+            },
+            "value": "ocd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_active_psy_med_problems___other": {
+        "description": "Indicates whether the participant checked \"Other\" as an active psychiatric or medical problem in the multi\u2011select question about current psychiatric and medical problems (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_active_psy_med_problems___seasonal_allergies": {
+        "description": "Indicates whether the participant reported active seasonal allergies (checkbox: selected = yes; not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Seasonal allergies"
+            },
+            "value": "seasonal_allergies"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_active_psy_med_problems___stroke": {
+        "description": "Indicates whether the participant reported \"Stroke\" as a current/active medical problem on the multi-select list (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any active psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Stroke"
+            },
+            "value": "stroke"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_active_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___adhd": {
+        "description": "Indicates whether the participant reported a history of ADHD as one of their past psychiatric/medical problems (checkbox selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "ADHD"
+            },
+            "value": "adhd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___anxiety": {
+        "description": "Checkbox indicating whether the participant endorsed a history of anxiety as a past psychiatric/medical problem (checked = endorsed, unchecked = not endorsed).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Anxiety"
+            },
+            "value": "anxiety"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___epilepsy": {
+        "description": "Binary checkbox indicating whether the participant endorsed \"Epilepsy\" as a historical psychiatric or medical problem (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Epilepsy"
+            },
+            "value": "epilepsy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___laryngeal_cancer": {
+        "description": "Indicates whether the participant reported a history of laryngeal cancer as one of their medical problems (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Laryngeal cancer"
+            },
+            "value": "laryngeal_cancer"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___ocd": {
+        "description": "Indicates whether the participant reported a history of obsessive-compulsive disorder (OCD); recorded as a checkbox (selected = yes, unselected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "OCD"
+            },
+            "value": "ocd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___other": {
+        "description": "Indicates whether the participant selected \"Other\" (yes/no; 1 = selected, 0 = not selected) to report a psychiatric or medical problem not listed among the predefined options in the participant history (deprecated).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___seasonal_allergies": {
+        "description": "Indicates whether the participant reported \"Seasonal allergies\" as a historical medical problem (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Seasonal allergies"
+            },
+            "value": "seasonal_allergies"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "mbd_hist_psy_med_problems___stroke": {
+        "description": "Indicates whether the participant selected \"Stroke\" as a historical psychiatric or medical problem (checkbox: checked = endorsed, unchecked = not endorsed).",
+        "question": {
+          "en": "[DEPRECATED]\nPlease select any historical psychiatric problems and medical problems (select all that apply).\n\nMOVED IT TO \"Q - Mood - Participant History\""
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Stroke"
+            },
+            "value": "stroke"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_mood_bipolar_disorder/items/mbd_hist_psy_med_problems",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

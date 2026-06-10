@@ -1,0 +1,1426 @@
+{
+  "enrollment_form": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/enrollment_form_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "ef_any_cognitive_challeges": {
+        "description": "Indicates whether the participant reports any cognitive challenges (e.g., difficulty reading or following directions) that may require assistance; responses: Yes/No.",
+        "question": {
+          "en": "This application requires you to read text, answer questions, and follow directions. Do you have any cognitive challenges, including difficulty reading, that we can assist with?"
+        },
+        "datatype": [
+          "xsd:boolean"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": 0
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_any_cognitive_challeges",
+        "valueType": [
+          "xsd:boolean"
+        ]
+      },
+      "ef_any_hearing_related_req": {
+        "description": "Whether the participant has any hearing-related requirements for assistance when listening to study sound files (e.g., need for captions, amplified audio, or assistive listening devices), typically recorded as yes/no with optional free-text details.",
+        "question": {
+          "en": "This application may present some sound files for you to listen to. Do you have any hearing-related requirements we can assist with?"
+        },
+        "datatype": [
+          "xsd:boolean"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": 0
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_any_hearing_related_req",
+        "valueType": [
+          "xsd:boolean"
+        ]
+      },
+      "ef_any_physical_challenges": {
+        "description": "Whether the participant has any physical challenges that would require accommodations for navigating the touchscreen (typically recorded as Yes/No, with optional details if Yes).",
+        "question": {
+          "en": "This application requires you to navigate through the questions using a touch screen. Do you have any physical challenges we can accommodate?"
+        },
+        "datatype": [
+          "xsd:boolean"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": 0
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_any_physical_challenges",
+        "valueType": [
+          "xsd:boolean"
+        ]
+      },
+      "ef_any_vision_related_req": {
+        "description": "Indicates whether the participant requires vision-related accommodations to read text for the application (Yes/No, with optional details such as screen reader, large print, or magnification).",
+        "question": {
+          "en": "This application requires you to read text to answer questions. Do you have any vision-related requirements we can assist with?"
+        },
+        "datatype": [
+          "xsd:boolean"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": 0
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_any_vision_related_req",
+        "valueType": [
+          "xsd:boolean"
+        ]
+      },
+      "ef_completed_at": {
+        "description": "Date and time the enrollment form was completed, recorded as an ISO 8601 date\u2013time timestamp.",
+        "question": {
+          "en": "Enrollment Form Completed At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_completed_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_cond_prompt": {
+        "description": "Checklist of medical conditions the participant currently has, allowing one or more selections from the provided list of conditions.",
+        "question": {
+          "en": "(Check all that apply if you currently have the condition)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_cond_prompt",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_dob": {
+        "description": "Participant's date of birth recorded as a calendar date (YYYY-MM-DD, ISO 8601) for determining age.",
+        "question": {
+          "en": "What is your date of birth?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_dob",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "ef_duration": {
+        "description": "Total time, in seconds, taken by the participant to complete the enrollment form.",
+        "question": {
+          "en": "Enrollment Form Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "ef_eligible_studies": {
+        "description": "One or more study names or study codes indicating which research study(ies) the participant is eligible to enroll in.",
+        "question": {
+          "en": "Eligible Studies"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice Disorders"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Neurological and Neurodegenerative Disorders"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Mood and Psychiatric Disorders"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Respiratory Disorders"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Pediatric Disorders"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_eligible_studies",
+        "valueType": [
+          "xsd:integer"
+        ],
+        "multipleChoice": true
+      },
+      "ef_email": {
+        "description": "Participant's email address for contact, recorded as a standard email format (e.g., name@domain.com).",
+        "question": {
+          "en": "Email"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_email",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_enrollment": {
+        "description": "Indicates whether the participant reviewed their enrollment answers and either confirms proceeding with enrollment or requests to ask questions/make changes.",
+        "question": {
+          "en": "Please review your answers reading all the way through the bottom and select an option. If you have any questions, you can still proceed with enrollment and ask or make changes at a later time."
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Enroll"
+            },
+            "value": "Enroll"
+          },
+          {
+            "name": {
+              "en": "Decline"
+            },
+            "value": "Decline"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_enrollment",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_enrollment_institution": {
+        "description": "Name of the institution (e.g., hospital, clinic, or research center) where the participant was enrolled, recorded as a text string.",
+        "question": {
+          "en": "Enrollment Institution"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "MIT"
+            },
+            "value": "mit"
+          },
+          {
+            "name": {
+              "en": "Mt. Sinai"
+            },
+            "value": "mt_sinai"
+          },
+          {
+            "name": {
+              "en": "SickKids"
+            },
+            "value": "sickkids"
+          },
+          {
+            "name": {
+              "en": "USF"
+            },
+            "value": "usf"
+          },
+          {
+            "name": {
+              "en": "VUMC"
+            },
+            "value": "vumc"
+          },
+          {
+            "name": {
+              "en": "WCM"
+            },
+            "value": "wcm"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_enrollment_institution",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_enrollment_origin": {
+        "description": "Indicates the platform from which the participant was enrolled \u2014 Bridge2AI mobile app (app) or web app (website).",
+        "question": {
+          "en": "Enrollment Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_enrollment_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_enrollment_via": {
+        "description": "Indicates whether the enrollment form was completed by a data collector on the participant's behalf (dataCollector) or by the participant directly (participant).",
+        "question": {
+          "en": "Enrollment via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_enrollment_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_first_name": {
+        "description": "Participant's first (given) name as provided at enrollment (free-text text string).",
+        "question": {
+          "en": "First Name"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_first_name",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_fluent_language_other": {
+        "description": "Other languages the participant speaks fluently, as specified in free-text.",
+        "question": {
+          "en": "If you speak any other languages fluently, please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_fluent_language_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_is_control_participant": {
+        "description": "Indicates whether the participant is a control participant, recorded as a binary Yes/No value.",
+        "question": {
+          "en": "Is Control Participant?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_is_control_participant",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_last_name": {
+        "description": "Participant's family (last) name, recorded as free-text text (string).",
+        "question": {
+          "en": "Last Name"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_last_name",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_learn_about_this_study": {
+        "description": "Participant-reported source describing how they heard about the study (e.g., clinician referral, online or social media, advertisement, email, flyer, friend/family, or other).",
+        "question": {
+          "en": "How did you learn about this study?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Through my physician/provider"
+            },
+            "value": "physician"
+          },
+          {
+            "name": {
+              "en": "A flyer"
+            },
+            "value": "flyer"
+          },
+          {
+            "name": {
+              "en": "Social Media"
+            },
+            "value": "social_media"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Website"
+            },
+            "value": "bridge2ai_website"
+          },
+          {
+            "name": {
+              "en": "At an event"
+            },
+            "value": "event"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_learn_about_this_study",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_learn_about_this_study_event": {
+        "description": "If you indicated you learned about the study \"At an event,\" provide the event name, location, or other identifying details in this free-text field.",
+        "question": {
+          "en": "If \"At an event\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_learn_about_this_study_event",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_learn_about_this_study_other": {
+        "description": "Free-text entry where participants specify the source if they chose \"Other\" for how they heard about the study (open-text response).",
+        "question": {
+          "en": "If \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_learn_about_this_study_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_other_reason_decline": {
+        "description": "Free-text field where the participant specifies the \"Other\" reason for declining enrollment (entered when \"Other\" was selected).",
+        "question": {
+          "en": "If \"Other\" reason for declining enrollment, please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_other_reason_decline",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_participant_study_id": {
+        "description": "A unique alphanumeric identifier assigned to each participant to link their data across files and modalities.",
+        "question": {
+          "en": "Participant Study ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_participant_study_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_phone_number": {
+        "description": "Participant's primary telephone number for contact, entered as digits and typically including area code and country code as applicable.",
+        "question": {
+          "en": "Phone Number"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_phone_number",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_primary_language": {
+        "description": "Participant's primary language (the language they use most often), recorded as the language name (e.g., English, Spanish).",
+        "question": {
+          "en": "What is your primary language?"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "French"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Other (Please specify below)"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_primary_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "ef_primary_language_other": {
+        "description": "Free-text entry to specify the participant's primary language when \"Other\" was selected (enter the language name).",
+        "question": {
+          "en": "If primary language is \"other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_primary_language_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_reason_decline_enroll": {
+        "description": "Participant's primary reason for declining to enroll in the study, recorded as a categorical response (e.g., privacy concerns, time commitment, health reasons, or other).",
+        "question": {
+          "en": "Please select a reason for declining"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I am not interested in having my voice recorded"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "I do not have enough time today and want to be contacted later"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "I do not have enough time and do not want to be contacted later"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "I prefer not to share any health information for research"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Other (Please specify)"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_reason_decline_enroll",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "ef_remote_collection_agreement_terms": {
+        "description": "Indicates whether the participant acknowledged and agreed to the remote collection agreement terms (Yes = acknowledged, No = not acknowledged).",
+        "question": {
+          "en": "I acknowledge that:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I have a confirmed clinical diagnosis and proof of a disorder that qualifies me to participate in this study."
+            },
+            "value": "ef_confirmed_clinical_diagnosis"
+          },
+          {
+            "name": {
+              "en": "I will need to have a video camera turned on during any interactions with the research team."
+            },
+            "value": "ef_agree_video_camera"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_remote_collection_agreement_terms",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "ef_researcher_email": {
+        "description": "Email address of the researcher responsible for enrolling the participant, provided in standard email format for contact.",
+        "question": {
+          "en": "Researcher Email"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_researcher_email",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_select_language": {
+        "description": "Participant's preferred language for the enrollment process or study materials, recorded as the selected language (e.g., English, Spanish, Mandarin).",
+        "question": {
+          "en": "Select a language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Fran\u00e7ais"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Espa\u00f1ol"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_select_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "ef_started_at": {
+        "description": "Date and time when the participant began the enrollment form, recorded as an ISO 8601 datetime (e.g., YYYY-MM-DDThh:mm:ss\u00b1hh:mm).",
+        "question": {
+          "en": "Enrollment Form Started At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_started_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "ef_cognitive_a11y_options___1": {
+        "description": "Indicates whether the participant requested that study questions be read aloud using text-to-speech (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like the questions to be read to me using text-to-speech"
+            },
+            "value": 1
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_cognitive_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_cognitive_a11y_options___2": {
+        "description": "Indicates the participant selected that they would like a person to read the app\u2019s on-screen text aloud.",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like a person to read the text to me"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_cognitive_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_cognitive_a11y_options___3": {
+        "description": "Indicates whether the participant opted to speak their answers instead of typing them (checkbox; recorded as selected = yes, unselected = no).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to speak my answers instead of typing them"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_cognitive_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_completed_by___1": {
+        "description": "Indicates whether the participant reported that they personally completed the enrollment form (checkbox; 1 = selected, 0 = not selected).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Self"
+            },
+            "value": 1
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_completed_by",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_completed_by___2": {
+        "description": "Indicates whether the enrollment form was completed by an assistant (checkbox: checked = 'Assistant' selected; unchecked = not selected).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Assistant"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_completed_by",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_completed_by___3": {
+        "description": "Indicates whether the enrollment form was completed by a parent or caregiver (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Check all that apply"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Parent/Caregiver"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_completed_by",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_eligible_studies___1": {
+        "description": "Checkbox indicating whether the participant selected \"Voice Disorders\" as an eligible study option (checked/1 = selected, unchecked = not selected).",
+        "question": {
+          "en": "Eligible Studies"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice Disorders"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Neurological and Neurodegenerative Disorders"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Mood and Psychiatric Disorders"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Respiratory Disorders"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Pediatric Disorders"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_eligible_studies",
+        "valueType": [
+          "xsd:integer"
+        ],
+        "multipleChoice": true
+      },
+      "ef_eligible_studies___2": {
+        "description": "Indicates whether the participant selected \"Neurological and Neurodegenerative Disorders\" as an eligible study (one checkbox in a multi-select; recorded as checked/unchecked).",
+        "question": {
+          "en": "Eligible Studies"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice Disorders"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Neurological and Neurodegenerative Disorders"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Mood and Psychiatric Disorders"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Respiratory Disorders"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Pediatric Disorders"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_eligible_studies",
+        "valueType": [
+          "xsd:integer"
+        ],
+        "multipleChoice": true
+      },
+      "ef_eligible_studies___3": {
+        "description": "Indicates whether the participant selected \"Mood and Psychiatric Disorders\" from the Eligible Studies list (yes = selected, no = not selected).",
+        "question": {
+          "en": "Eligible Studies"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice Disorders"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Neurological and Neurodegenerative Disorders"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Mood and Psychiatric Disorders"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Respiratory Disorders"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Pediatric Disorders"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_eligible_studies",
+        "valueType": [
+          "xsd:integer"
+        ],
+        "multipleChoice": true
+      },
+      "ef_eligible_studies___4": {
+        "description": "Indicates whether the participant selected the \"Respiratory Disorders\" option (option 4) under Eligible Studies; recorded as checked (selected) or unchecked (not selected).",
+        "question": {
+          "en": "Eligible Studies"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice Disorders"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Neurological and Neurodegenerative Disorders"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Mood and Psychiatric Disorders"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Respiratory Disorders"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Pediatric Disorders"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_eligible_studies",
+        "valueType": [
+          "xsd:integer"
+        ],
+        "multipleChoice": true
+      },
+      "ef_eligible_studies___5": {
+        "description": "Indicates whether the participant selected the \"Pediatric Disorders\" option on the multi-select \"Eligible Studies\" question (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Eligible Studies"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Voice Disorders"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Neurological and Neurodegenerative Disorders"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Mood and Psychiatric Disorders"
+            },
+            "value": 3
+          },
+          {
+            "name": {
+              "en": "Respiratory Disorders"
+            },
+            "value": 4
+          },
+          {
+            "name": {
+              "en": "Pediatric Disorders"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_eligible_studies",
+        "valueType": [
+          "xsd:integer"
+        ],
+        "multipleChoice": true
+      },
+      "ef_fluent_languages___1": {
+        "description": "Indicates whether the participant selected \"None\" (checked = yes, unchecked = no), meaning they do not speak any additional languages fluently beyond their native language.",
+        "question": {
+          "en": "Do you speak any additional language(s) fluently (similar to a native speaker)?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "None"
+            },
+            "value": 1
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_fluent_languages",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_fluent_languages___2": {
+        "description": "Indicates whether the participant reported English as an additional language they speak fluently (similar to a native speaker); checked = yes, unchecked = no.",
+        "question": {
+          "en": "Do you speak any additional language(s) fluently (similar to a native speaker)?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_fluent_languages",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_fluent_languages___3": {
+        "description": "Indicates whether the participant reported speaking French fluently (checkbox; checked = yes, unchecked = no).",
+        "question": {
+          "en": "Do you speak any additional language(s) fluently (similar to a native speaker)?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "French"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_fluent_languages",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_fluent_languages___4": {
+        "description": "Indicates whether the participant reported Spanish as an additional language they speak fluently (similar to a native speaker); response: checked = yes, unchecked = no.",
+        "question": {
+          "en": "Do you speak any additional language(s) fluently (similar to a native speaker)?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_fluent_languages",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_fluent_languages___5": {
+        "description": "Flag indicating the participant selected \"Other (please specify below)\" to report additional language(s) they speak fluently (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Do you speak any additional language(s) fluently (similar to a native speaker)?"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other (please specify below)"
+            },
+            "value": 5
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_fluent_languages",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_hearing_a11y_options___1": {
+        "description": "Binary flag indicating whether the participant selected the \"I would like to turn up the volume\" accessibility option for the app (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to turn up the volume"
+            },
+            "value": 1
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_hearing_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_hearing_a11y_options___2": {
+        "description": "Indicates whether the participant selected the accessibility option \"I would like to turn on closed captions\" (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to turn on closed captions"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_hearing_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_hearing_a11y_options___3": {
+        "description": "Indicates whether the participant chose haptic feedback (vibrations) instead of audio cues for app accessibility (checkbox: selected = yes, unselected = no).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to use haptic feedback (vibrations) instead of audio cues"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_hearing_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_physical_a11y_options___1": {
+        "description": "Indicates whether the participant selected the option to increase the size of the app\u2019s buttons (value = 1 if selected, otherwise not selected).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to increase the size of the buttons"
+            },
+            "value": 1
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_physical_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_physical_a11y_options___2": {
+        "description": "Indicates whether the participant selected \"I have an alternative keyboard I'd like to connect instead\" (checkbox; checked = yes/selected, unchecked = no/not selected).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I have an alternative keyboard I'd like to connect instead"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_physical_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_physical_a11y_options___3": {
+        "description": "Indicates whether the participant chose to navigate the survey using voice commands rather than the touch screen (checkbox: selected/not selected).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to navigate the survey using voice commands instead of the touch screen"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_physical_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_remote_collection_agreement_terms___ef_agree_video_camera": {
+        "description": "Indicates whether the participant requires a video camera to be turned on during any interactions with the research team (checked = yes, unchecked = no).",
+        "question": {
+          "en": "I acknowledge that:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I have a confirmed clinical diagnosis and proof of a disorder that qualifies me to participate in this study."
+            },
+            "value": "ef_confirmed_clinical_diagnosis"
+          },
+          {
+            "name": {
+              "en": "I will need to have a video camera turned on during any interactions with the research team."
+            },
+            "value": "ef_agree_video_camera"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_remote_collection_agreement_terms",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "ef_remote_collection_agreement_terms___ef_confirmed_clinical_diagnosis": {
+        "description": "Indicates whether the participant checked that they have a confirmed clinical diagnosis and can provide proof of a disorder qualifying them to participate in the study (checked = yes, unchecked = no).",
+        "question": {
+          "en": "I acknowledge that:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "I have a confirmed clinical diagnosis and proof of a disorder that qualifies me to participate in this study."
+            },
+            "value": "ef_confirmed_clinical_diagnosis"
+          },
+          {
+            "name": {
+              "en": "I will need to have a video camera turned on during any interactions with the research team."
+            },
+            "value": "ef_agree_video_camera"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_remote_collection_agreement_terms",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "ef_vision_a11y_options___1": {
+        "description": "Indicates whether the participant selected the accessibility option \"I would like to change the font size\" (selected = yes, not selected = no).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to change the font size"
+            },
+            "value": 1
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_vision_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_vision_a11y_options___2": {
+        "description": "Indicates whether the participant selected the accessibility option to change the app\u2019s font color to a high-contrast mode (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to change the font color (high contrast mode)"
+            },
+            "value": 2
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_vision_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_vision_a11y_options___3": {
+        "description": "Indicates whether the participant checked the \"I would like to use a screen reader\" accessibility option (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like to use a screen reader"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_vision_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "ef_vision_a11y_options___4": {
+        "description": "Indicates whether the participant selected the option requesting that a person read the app\u2019s text aloud (checked = requested, unchecked = not requested).",
+        "question": {
+          "en": "Yes, I would like to use some of the accessibility features of the app"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "I would like a person to read the text to me"
+            },
+            "value": 4
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/enrollment_form/items/ef_vision_a11y_options",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

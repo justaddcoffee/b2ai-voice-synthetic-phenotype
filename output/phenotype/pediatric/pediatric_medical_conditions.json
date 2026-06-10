@@ -1,0 +1,2995 @@
+{
+  "pediatric_medical_conditions": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/pediatric_q_generic_medical_conditions_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "peds_mc_a_therapy": {
+        "description": "Whether the child has ever received speech therapy for articulation or voice-related problems (yes/no).",
+        "question": {
+          "en": "Has your child ever had speech therapy for articulation or voice-related issues?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_a_therapy",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_a_therapy_specified": {
+        "description": "Free-text field to specify the therapy received for the pediatric medical condition (e.g., physical therapy, occupational therapy, speech therapy).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_a_therapy_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_adenoidectomy": {
+        "description": "Indicates whether the participant has ever had an adenoidectomy (surgical removal of the adenoids), typically recorded as Yes/No (with Unknown if the history is not known).",
+        "question": {
+          "en": "Have they had an adenoidectomy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_adenoidectomy",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_adenoidectomy_date": {
+        "description": "The calendar date (YYYY-MM-DD) when the participant underwent an adenoidectomy surgery.",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_adenoidectomy_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_allergies": {
+        "description": "Indicates whether the child has any known allergies (food, environmental, or medication), recorded as Yes/No.",
+        "question": {
+          "en": "Does your child have any known allergies (food, environmental, or medication)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_allergies",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_allergies_specified": {
+        "description": "Free-text field to specify the participant's allergies (for example, food, medication, environmental, or other specific allergens).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_allergies_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_chronic_medical_condition": {
+        "description": "Indicates whether the child has ever been diagnosed with a chronic medical condition (Yes/No).",
+        "question": {
+          "en": "Has your child ever been diagnosed with a chronic medical condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_chronic_medical_condition",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_chronic_medical_condition_specified": {
+        "description": "Free-text entry specifying the participant\u2019s chronic medical condition(s), e.g., diagnosis name(s) and any relevant details such as type, severity, or duration.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_chronic_medical_condition_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_completed_at": {
+        "description": "Date and time when the pediatric medical conditions questionnaire was completed, recorded as an ISO 8601 datetime (e.g., YYYY-MM-DDThh:mm:ss).",
+        "question": {
+          "en": "Questionnaire Completed At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_completed_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_conditions_other_specified": {
+        "description": "Free-text field to list any other pediatric medical condition(s) not covered by the predefined options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions_other_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_dif_swallowing": {
+        "description": "Indicates whether the child has ever experienced difficulty swallowing liquids or solids (response: yes or no).",
+        "question": {
+          "en": "Has your child ever had difficulty swallowing liquids or solids?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_dif_swallowing",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_dif_swallowing_specified": {
+        "description": "Free-text entry specifying the child's difficulty swallowing, including details such as type, severity, onset, or other relevant notes.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_dif_swallowing_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_duration": {
+        "description": "Total time, in seconds, taken to complete the pediatric medical\u2011conditions questionnaire.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_duration",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_ear_inf_ant_py": {
+        "description": "Parent-reported yes/no indicating whether the child had any ear infections in the past year that required antibiotic treatment.",
+        "question": {
+          "en": "Has your child had any ear infections requiring antibiotics in the past year?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_ear_inf_ant_py",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_ear_inf_ant_py_specified": {
+        "description": "Free-text field for providing additional details about the child's ear infection (for example treatment, timing, or other specifics) when not captured by the earlier response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_ear_inf_ant_py_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_epistaxis": {
+        "description": "Indicates whether the child has a history of epistaxis (nosebleeds), typically recorded as \"Yes\" or \"No.\"",
+        "question": {
+          "en": "Does your child have a history of epistaxis?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_epistaxis",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_etp": {
+        "description": "Whether the child has ever had ear tube placement (tympanostomy tubes/grommets); responses: Yes or No.",
+        "question": {
+          "en": "Has your child ever undergone ear tube placement (tympanostomy tubes)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_etp",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_etp_procedure": {
+        "description": "Free-text name or brief description of the medical procedure performed for the participant (e.g., surgery, biopsy, imaging).",
+        "question": {
+          "en": "Please specify which procedure"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_etp_procedure",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_etp_procedure_date": {
+        "description": "Date when the surgical procedure was performed for the participant, recorded in ISO date format (YYYY-MM-DD).",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_etp_procedure_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_eval_voice_swal_c": {
+        "description": "Whether the child has ever been evaluated by an ear, nose, and throat (ENT) specialist or a speech\u2011language pathologist for voice or swallowing concerns (Yes/No).",
+        "question": {
+          "en": "Has your child ever been evaluated by an ENT (ear, nose, and throat) specialist or speech-language pathologist for voice or swallowing concerns?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_eval_voice_swal_c",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_eval_voice_swal_c_specified": {
+        "description": "Free-text field for specifying other pediatric voice or swallowing conditions not listed among the predefined response options.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_eval_voice_swal_c_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_fr_inf_tons": {
+        "description": "Indicates whether the child has experienced frequent throat infections or tonsillitis, reported as Yes/No.",
+        "question": {
+          "en": "Has your child had frequent throat infections or tonsillitis?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_fr_inf_tons",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_fr_inf_tons_specified": {
+        "description": "Free-text field to enter the specific pediatric medical condition when \"Other\" was selected (short text description).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_fr_inf_tons_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_fr_v_f": {
+        "description": "Parent-reported Yes/No indicating whether the child frequently experiences vocal strain or voice fatigue.",
+        "question": {
+          "en": "Does your child experience frequent vocal strain or voice fatigue?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_fr_v_f",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_fr_v_f_specified": {
+        "description": "Free-text field for specifying the medical condition when it is not listed among the provided options (enter the condition name).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_fr_v_f_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_ft": {
+        "description": "Indicates whether the child has ever required a feeding tube (e.g., nasogastric [NG] or gastrostomy/G\u2011tube); responses: Yes or No.",
+        "question": {
+          "en": "Has your child ever required a feeding tube (NG tube, G-tube)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_ft",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_ft_specified": {
+        "description": "Free-text field for specifying any other pediatric medical condition not listed among the provided options (enter the specific diagnosis or description as plain text).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_ft_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_genetic_syndromes": {
+        "description": "Whether the child has been diagnosed with any genetic syndrome (e.g., Down syndrome, Fragile X); response options: Yes/No, with specification of the syndrome if Yes.",
+        "question": {
+          "en": "Has your child been diagnosed with any genetic syndromes?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_genetic_syndromes",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_genetic_syndromes_specified": {
+        "description": "If applicable, provide the name(s) of any diagnosed genetic syndrome(s) for the participant as free-text (e.g., Down syndrome, Fragile X syndrome).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_genetic_syndromes_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_hl": {
+        "description": "Whether the child has ever been diagnosed with hearing loss or has required hearing aids (Yes/No).",
+        "question": {
+          "en": "Has your child ever been diagnosed with hearing loss or required hearing aids?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hl",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_hl_specified": {
+        "description": "Free-text field to specify details about the participant\u2019s hearing loss, such as type (sensorineural vs. conductive), severity, onset, and which ear(s) are affected.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hl_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_hospitalized": {
+        "description": "Indicates whether the child has ever been hospitalized for a medical condition (response options: Yes or No).",
+        "question": {
+          "en": "Has your child ever been hospitalized for a medical condition?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hospitalized",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_hospitalized_specified": {
+        "description": "Free-text field to specify details about the participant's hospitalization (e.g., reason for hospitalization, relevant dates, or other pertinent particulars).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hospitalized_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_hw_voice_2_w": {
+        "description": "Whether the child has ever had a hoarse or weak voice that lasted for more than two weeks (response: Yes/No).",
+        "question": {
+          "en": "Has your child ever had a hoarse or weak voice for more than two weeks?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hw_voice_2_w",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_hw_voice_2_w_specified": {
+        "description": "Free-text field for specifying the pediatric medical condition when \"Other\" was selected, capturing the condition name and any brief details.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hw_voice_2_w_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_language": {
+        "description": "Language in which the pediatric medical conditions questionnaire was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Peds Medical Conditions Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "peds_mc_lingual_tonsillectomy": {
+        "description": "Indicates whether the participant has ever undergone a lingual tonsillectomy (response options: Yes, No, or Unknown/Not sure).",
+        "question": {
+          "en": "Have they had a lingual tonsillectomy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_lingual_tonsillectomy",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_lingual_tonsillectomy_date": {
+        "description": "Date when the lingual tonsillectomy was performed (record as a calendar date, e.g., YYYY-MM-DD).",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_lingual_tonsillectomy_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_meds": {
+        "description": "Whether the child is currently taking any medications that could affect voice, breathing, or swallowing (Yes/No; if Yes, provide medication names and doses if known).",
+        "question": {
+          "en": "Is your child currently taking any medications that could affect voice, breathing, or swallowing?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_meds",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_meds_specified": {
+        "description": "Free-text field to list any medications taken for the participant\u2019s medical conditions, including medication names and dosage/frequency when known.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_meds_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_nasal_fractures": {
+        "description": "Indicates whether the child has ever had one or more broken bones of the nose (nasal fracture), typically recorded as yes/no (with possible unknown or prefer-not-to-answer options).",
+        "question": {
+          "en": "Does your child have a history of nasal fractures?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_nasal_fractures",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neck_mass": {
+        "description": "Indicates whether the child has a history of a neck mass, with multiple selectable options to specify type or cause (e.g., congenital cyst, enlarged lymph node, tumor) or responses such as none/unknown.",
+        "question": {
+          "en": "Does your child have a history of a neck mass? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroglossal duct cyst"
+            },
+            "value": "thyroglossal_duct_cyst"
+          },
+          {
+            "name": {
+              "en": "Branchial Cleft Cyst"
+            },
+            "value": "branchial_cleft_cyst"
+          },
+          {
+            "name": {
+              "en": "Dermoid cyst"
+            },
+            "value": "dermoid_cyst"
+          },
+          {
+            "name": {
+              "en": "Thyroid nodule or cancer"
+            },
+            "value": "thyroid_nodule_or_cancer"
+          },
+          {
+            "name": {
+              "en": "Enlarged lymph node"
+            },
+            "value": "enlarged_lymph_node"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "peds_mc_neck_mass_branchial_cleft_cyst_surgery": {
+        "description": "Indicates whether the participant has ever undergone surgical treatment for a branchial cleft cyst neck mass (Yes/No).",
+        "question": {
+          "en": "Have they had a surgery for this?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_branchial_cleft_cyst_surgery",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neck_mass_branchial_cleft_cyst_surgery_date": {
+        "description": "Date of the surgical procedure to remove a branchial cleft cyst (neck mass), recorded as a date in YYYY-MM-DD format.",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_branchial_cleft_cyst_surgery_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_neck_mass_dermoid_cyst_surgery": {
+        "description": "Indicates whether the participant has undergone surgery to treat a neck mass or dermoid cyst (Yes/No).",
+        "question": {
+          "en": "Have they had a surgery for this?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_dermoid_cyst_surgery",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neck_mass_dermoid_cyst_surgery_date": {
+        "description": "Date (YYYY-MM-DD) of the surgical procedure to excise the neck mass diagnosed as a dermoid cyst.",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_dermoid_cyst_surgery_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_neck_mass_enlarged_lymph_node_surgery": {
+        "description": "Indicates whether the child has ever undergone surgery to remove or treat a neck mass or enlarged lymph node (responses: Yes/No/Unknown).",
+        "question": {
+          "en": "Have they had a surgery for this?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_enlarged_lymph_node_surgery",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neck_mass_enlarged_lymph_node_surgery_date": {
+        "description": "Date of the surgery to treat or remove the neck mass/enlarged lymph node, recorded as a calendar date (YYYY-MM-DD).",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_enlarged_lymph_node_surgery_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_neck_mass_hyroid_nodule_or_cancer_surgery": {
+        "description": "Indicates whether the participant has ever had surgery to remove or treat a neck mass, thyroid nodule, or related cancer (response options: Yes/No/Unknown).",
+        "question": {
+          "en": "Have they had a surgery for this?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_hyroid_nodule_or_cancer_surgery",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neck_mass_hyroid_nodule_or_cancer_surgery_date": {
+        "description": "Date when the participant underwent surgery for a neck mass, thyroid nodule, or thyroid cancer, recorded as a calendar date (e.g., YYYY-MM-DD).",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_hyroid_nodule_or_cancer_surgery_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_neck_mass_other": {
+        "description": "Free-text description of any neck mass condition not covered by the predefined options, entered as a brief, plain-language note.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neck_mass_thyroglossal_duct_cyst_surgery": {
+        "description": "Whether the participant has ever had surgery to treat a thyroglossal duct cyst (a congenital neck mass), recorded as Yes or No.",
+        "question": {
+          "en": "Have they had a surgery for this?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_thyroglossal_duct_cyst_surgery",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neck_mass_thyroglossal_duct_cyst_surgery_date": {
+        "description": "Date of the surgical procedure to remove or treat a thyroglossal duct cyst (enter as a calendar date, e.g., YYYY-MM-DD).",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass_thyroglossal_duct_cyst_surgery_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_neurological_disorders": {
+        "description": "Indicates whether the child has a history of neurological disorders (e.g., cerebral palsy, muscular dystrophy), recorded as Yes/No with an option to specify diagnosis details if present.",
+        "question": {
+          "en": "Does your child have any history of neurological disorders (e.g., cerebral palsy, muscular dystrophy)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neurological_disorders",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_neurological_disorders_specified": {
+        "description": "Free-text field to list the participant\u2019s pediatric neurological disorder(s) (text entry), for example epilepsy, cerebral palsy, or other diagnosed neurological conditions.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neurological_disorders_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_no_surgeries": {
+        "description": "Whether the child has ever had neurological or orthopedic surgery that could affect breathing or speech (response: Yes/No).",
+        "question": {
+          "en": "Has your child ever had any neurological or orthopedic surgeries that could affect breathing or speech?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_no_surgeries",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_no_surgeries_procedure": {
+        "description": "Free-text field recording the name and brief details of the surgical or medical procedure performed.",
+        "question": {
+          "en": "Please specify which procedure"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_no_surgeries_procedure",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_no_surgeries_procedure_date": {
+        "description": "The calendar date when the surgical procedure occurred, recorded in ISO 8601 format (YYYY-MM-DD).",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_no_surgeries_procedure_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_origin": {
+        "description": "Origin of pediatric medical conditions data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Peds Medical Conditions Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_ox_sup": {
+        "description": "Whether the child has ever required respiratory support, including supplemental oxygen, endotracheal intubation, mechanical ventilation, or a tracheostomy (Yes/No).",
+        "question": {
+          "en": "Has your child ever required oxygen support, intubation, a ventilator, or a tracheostomy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_ox_sup",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_ox_sup_specified": {
+        "description": "If applicable, free-text description of the participant\u2019s oxygen support, including device type (e.g., nasal cannula, CPAP) and any parameters such as flow rate (L/min) or oxygen concentration (%).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_ox_sup_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_psych_disorders_other": {
+        "description": "Free-text field to specify any pediatric psychiatric disorder(s) not listed among the standard response options (enter the condition name(s)).",
+        "question": {
+          "en": "Please Specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_reflux": {
+        "description": "Whether the child has ever been diagnosed with gastroesophageal reflux disease (GERD) or has ever taken medication for acid reflux (response: Yes/No).",
+        "question": {
+          "en": "Has your child ever been diagnosed with reflux (GERD) or required medication for acid reflux?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_reflux",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_reflux_specified": {
+        "description": "Free-text field to specify details about the participant's reflux condition (e.g., type of reflux, diagnosis, treatments or medications, age at onset, and severity).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_reflux_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_session_id": {
+        "description": "Unique alphanumeric identifier for the participant session (study visit) used to link and distinguish session-specific records.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_snoring_apnea_had_sleep_study_oahi": {
+        "description": "Obstructive apnea\u2013hypopnea index (oAHI) from the participant's sleep study, reported as the number of obstructive apneas and hypopneas per hour (events/hour).",
+        "question": {
+          "en": "What was the oAHI on the sleep study\n(to be competed by research assistant)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_snoring_apnea_had_sleep_study_oahi",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_started_at": {
+        "description": "Date and time when the pediatric medical conditions questionnaire was started, recorded as an ISO 8601 datetime (e.g., YYYY-MM-DDThh:mm:ss, with timezone if available).",
+        "question": {
+          "en": "Questionnaire Started At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_started_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_stridor": {
+        "description": "Whether the child has ever experienced noisy breathing (stridor) or episodes of difficulty breathing, recorded as Yes or No.",
+        "question": {
+          "en": "Has your child ever had a history of noisy breathing (stridor) or difficulty breathing?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_stridor",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_stridor_specified": {
+        "description": "If stridor is present, a free-text description of the child's stridor including characteristics such as onset, severity, timing (inspiratory/expiratory/biphasic), and any suspected cause.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_stridor_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_surgery_t_vc_a": {
+        "description": "Indicates whether the child has ever undergone surgery on the throat, vocal cords, or airway (response: Yes/No).",
+        "question": {
+          "en": "Has your child ever had surgery involving the throat, vocal cords, or airway?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_surgery_t_vc_a",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_surgery_t_vc_a_specified": {
+        "description": "Free-text field to specify details of the pediatric surgery (e.g., procedure name and any relevant details such as date, laterality, or complications).",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_surgery_t_vc_a_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_tonsillectomy": {
+        "description": "Whether the participant has ever had a tonsillectomy (surgical removal of the tonsils), typically recorded as Yes or No.",
+        "question": {
+          "en": "Have they had a tonsillectomy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_tonsillectomy",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_tonsillectomy_date": {
+        "description": "Date of the participant's tonsillectomy surgery, recorded as a calendar date in YYYY-MM-DD format.",
+        "question": {
+          "en": "What was the date of the surgery?"
+        },
+        "datatype": [
+          "xsd:date"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_tonsillectomy_date",
+        "valueType": [
+          "xsd:date"
+        ]
+      },
+      "peds_mc_v_dis": {
+        "description": "Indicates whether the child has ever been diagnosed with a voice disorder or speech delay (response options typically: Yes, No, or Unknown/Unsure).",
+        "question": {
+          "en": "Has your child ever been diagnosed with a voice disorder or speech delay?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_v_dis",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_v_dis_specified": {
+        "description": "Free-text field to enter the specific pediatric medical condition when \"Other\"/\"Please specify\" is selected in the medical conditions list.",
+        "question": {
+          "en": "Please specify"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_v_dis_specified",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_via": {
+        "description": "Whether the pediatric medical conditions questionnaire was completed by a data collector (dataCollector) or directly (participant); populated automatically.",
+        "question": {
+          "en": "Peds Medical Conditions via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_mc_breathing_conditions___airway_surgery": {
+        "description": "Indicates whether the respondent reported that the child has a history of airway surgery (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Airway Surgery"
+            },
+            "value": "airway_surgery"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___asthma": {
+        "description": "Binary flag indicating whether \"Asthma\" was selected as a breathing/airway condition for the child (selected = 1, not selected = 0).",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Asthma"
+            },
+            "value": "asthma"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___bronchiolitis": {
+        "description": "Indicates whether the participant selected \"Bronchiolitis\" as a reported history of a child\u2019s breathing or airway condition (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Bronchiolitis"
+            },
+            "value": "bronchiolitis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___chronic_cough": {
+        "description": "Indicates whether the caregiver selected \"Chronic Cough\" as one of the child's breathing or airway conditions (checkbox: selected or not selected).",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Chronic Cough"
+            },
+            "value": "chronic_cough"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___intubated": {
+        "description": "Indicates whether the parent reported that the child has ever been intubated (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Has your child ever been intubated?"
+            },
+            "value": "intubated"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___recurrent_croup": {
+        "description": "Checkbox indicating the parent reported the child has recurrent croup, defined as more than three episodes in a year.",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Recurrent Croup (>3 episodes per year)"
+            },
+            "value": "recurrent_croup"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___rsv": {
+        "description": "Indicates whether the caregiver selected respiratory syncytial virus (RSV) as a past breathing or airway condition for the child (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "RSV"
+            },
+            "value": "rsv"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___subglottic_stenosis": {
+        "description": "Binary indicator denoting whether the caregiver reported the child has a history of subglottic stenosis (selected = yes; not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Subglottic Stenosis"
+            },
+            "value": "subglottic_stenosis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___tracheostomy": {
+        "description": "Indicates whether the child has a tracheostomy (a surgically created opening in the neck to assist breathing), recorded as present if this option was selected and absent if not.",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Does your child have a tracheostomy?"
+            },
+            "value": "tracheostomy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_breathing_conditions___vocal_cord_webs": {
+        "description": "Indicates whether the child has a history of vocal cord webs (a thin membrane between the vocal cords), recorded as checked = yes or unchecked = no.",
+        "question": {
+          "en": "Does your child have a history of a breathing or airway conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal Cord Webs"
+            },
+            "value": "vocal_cord_webs"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_breathing_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___congenital_heart_disease": {
+        "description": "Indicates whether the caregiver selected \"Congenital heart disease\" as one of their child's medical conditions (checked = condition reported, unchecked = not reported).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Congenital heart disease"
+            },
+            "value": "congenital_heart_disease"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___cystic_fibrosis": {
+        "description": "Binary indicator showing whether the caregiver reported that the child has cystic fibrosis (checkbox: checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cystic fibrosis"
+            },
+            "value": "cystic_fibrosis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___esophageal_atresia": {
+        "description": "Indicates whether the caregiver reported that their child has esophageal atresia (checked = condition present, unchecked = not reported).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Esophageal atresia"
+            },
+            "value": "esophageal_atresia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___granulomatosis_with_polyangitis": {
+        "description": "Indicates whether the caregiver reported that the child has Granulomatosis with polyangiitis (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Granulomatosis with polyangitis"
+            },
+            "value": "granulomatosis_with_polyangitis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___mucopolysaccharidosis": {
+        "description": "Indicates whether the parent reported that their child has mucopolysaccharidosis (a group of inherited metabolic disorders); recorded as a checkbox (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Mucopolysaccharidosis"
+            },
+            "value": "mucopolysaccharidosis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___osteogenesis_imperfecta": {
+        "description": "Indicates whether the parent/caregiver reported that their child has osteogenesis imperfecta (recorded as selected if present, not selected if absent).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Osteogenesis imperfecta"
+            },
+            "value": "osteogenesis_imperfecta"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___other": {
+        "description": "Indicates whether the respondent selected \"Other\" to report a medical condition for the child that was not listed among the provided options (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___prematurity": {
+        "description": "Indicates whether the parent reported that the child was born prematurely (checkbox: selected = yes, unselected = no).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Prematurity"
+            },
+            "value": "prematurity"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___rheumatoid_arthritis": {
+        "description": "Indicates whether the respondent selected \"Rheumatoid arthritis\" as a reported medical condition for the child (selected = yes; not selected = no).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Rheumatoid arthritis"
+            },
+            "value": "rheumatoid_arthritis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___tracheoesophageal_fistula": {
+        "description": "Indicates whether the child has a tracheoesophageal fistula (checkbox: checked = yes/present, unchecked = no/absent).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Tracheoesophageal fistula"
+            },
+            "value": "tracheoesophageal_fistula"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_conditions___trisomy21": {
+        "description": "Indicates whether the respondent reported that the child has Trisomy 21 (Down's syndrome); recorded as a checkbox (selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have any of the following conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Trisomy 21 (Down's Syndrome)"
+            },
+            "value": "trisomy21"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_conditions",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___cholesteatoma": {
+        "description": "Indicates whether the respondent reported that the child has a history of cholesteatoma (a benign keratinizing growth in the middle ear associated with hearing loss); checkbox selected = yes, not selected = no.",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cholesteatoma"
+            },
+            "value": "cholesteatoma"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___cmv": {
+        "description": "Indicates whether the caregiver reported cytomegalovirus (CMV) as a history or associated condition for the child's hearing loss (yes if selected, no if not selected).",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "CMV (cytomegalovirus)"
+            },
+            "value": "cmv"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___cochlear_implantation_bilateral": {
+        "description": "Indicates that the child has received cochlear implants in both ears (bilateral cochlear implantation).",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cochlear implantation (Bilateral)"
+            },
+            "value": "cochlear_implantation_bilateral"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___cochlear_implantation_unilateral": {
+        "description": "Indicates whether the child has undergone a unilateral cochlear implantation (cochlear implant in one ear); recorded as checked (yes) or unchecked (no).",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cochlear implantation (Unilateral)"
+            },
+            "value": "cochlear_implantation_unilateral"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___deafness": {
+        "description": "Indicates whether the caregiver selected \"Deafness\" as a reported hearing-loss condition for the child (checkbox: selected = yes, unselected = no).",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Deafness"
+            },
+            "value": "deafness"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___ear_tubes": {
+        "description": "Indicates whether the child has a history of ear tube placement (tympanostomy/ventilation tubes) for middle ear problems; recorded as a checked box if selected.",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Ear tubes"
+            },
+            "value": "ear_tubes"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___hearing_loss": {
+        "description": "Indicates whether the caregiver selected \"Hearing loss\" to report that the child has a history of hearing loss or related conditions (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Hearing loss"
+            },
+            "value": "hearing_loss"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___mild_hearing_loss": {
+        "description": "Indicates whether the caregiver reported the child has mild hearing loss (checkbox selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Mild Hearing loss"
+            },
+            "value": "mild_hearing_loss"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___tympanic_membrane_perforation": {
+        "description": "Indicates whether the caregiver reported the child has a tympanic membrane perforation (perforated eardrum), recorded as selected (checked) or not selected.",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Tympanic Membrane Perforation"
+            },
+            "value": "tympanic_membrane_perforation"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_hearing_loss___vocal_cord_webs": {
+        "description": "Indicates whether the caregiver reported that the child has vocal cord webs (checkbox selected = yes; not selected = no).",
+        "question": {
+          "en": "Does your child have a history of hearing loss or associated conditions? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal cord webs"
+            },
+            "value": "vocal_cord_webs"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_hearing_loss",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___croup": {
+        "description": "Indicates whether the caregiver reported the child had croup in the past 2 weeks (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Croup"
+            },
+            "value": "croup"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___dry_cough": {
+        "description": "Indicates the caregiver reported that the child experienced a dry cough during the past two weeks (option selected if symptom present).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Dry cough"
+            },
+            "value": "dry_cough"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___ear_infection": {
+        "description": "Indicates whether the parent reported their child had an ear infection in the past two weeks (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Ear infection"
+            },
+            "value": "ear_infection"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___nasal_congestion": {
+        "description": "Indicates whether the caregiver reported that the child experienced nasal congestion in the past 2 weeks (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Nasal congestion"
+            },
+            "value": "nasal_congestion"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___sneezing": {
+        "description": "Indicates whether the caregiver reported the child had sneezing in the past 2 weeks (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Sneezing"
+            },
+            "value": "sneezing"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___sorethroat_or_tonsillitis": {
+        "description": "Indicates whether the caregiver reported the child had a sore throat or tonsillitis in the past 2 weeks (selected = yes, not selected = no).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Sorethroat/tonsillitis"
+            },
+            "value": "sorethroat_or_tonsillitis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___stridor": {
+        "description": "Indicates whether the caregiver reported the child experienced stridor (a high\u2011pitched, noisy breathing sound) in the past 2 weeks; recorded as present (checked) or absent (unchecked).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Stridor"
+            },
+            "value": "stridor"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___wet_productive_cough": {
+        "description": "Indicates whether the caregiver reported the child had a wet, productive (phlegm-producing) cough in the past 2 weeks (selected vs not selected).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Wet, productive cough"
+            },
+            "value": "wet_productive_cough"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_l2w___wheezing_or_trouble_breathing": {
+        "description": "Boolean flag indicating whether the caregiver reported the child had wheezing or trouble breathing in the past two weeks (selected = yes, not selected = no).",
+        "question": {
+          "en": "Has your child had any of the following in the 2 weeks? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Wheezing or trouble breathing"
+            },
+            "value": "wheezing_or_trouble_breathing"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_l2w",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_neck_mass___branchial_cleft_cyst": {
+        "description": "Indicates whether the caregiver selected \"Branchial Cleft Cyst\" as a type of neck mass the child has or had (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a neck mass? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroglossal duct cyst"
+            },
+            "value": "thyroglossal_duct_cyst"
+          },
+          {
+            "name": {
+              "en": "Branchial Cleft Cyst"
+            },
+            "value": "branchial_cleft_cyst"
+          },
+          {
+            "name": {
+              "en": "Dermoid cyst"
+            },
+            "value": "dermoid_cyst"
+          },
+          {
+            "name": {
+              "en": "Thyroid nodule or cancer"
+            },
+            "value": "thyroid_nodule_or_cancer"
+          },
+          {
+            "name": {
+              "en": "Enlarged lymph node"
+            },
+            "value": "enlarged_lymph_node"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "peds_mc_neck_mass___dermoid_cyst": {
+        "description": "Indicates whether the child has a history of a dermoid cyst in the neck (checkbox: selected = yes/present, not selected = no/absent).",
+        "question": {
+          "en": "Does your child have a history of a neck mass? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroglossal duct cyst"
+            },
+            "value": "thyroglossal_duct_cyst"
+          },
+          {
+            "name": {
+              "en": "Branchial Cleft Cyst"
+            },
+            "value": "branchial_cleft_cyst"
+          },
+          {
+            "name": {
+              "en": "Dermoid cyst"
+            },
+            "value": "dermoid_cyst"
+          },
+          {
+            "name": {
+              "en": "Thyroid nodule or cancer"
+            },
+            "value": "thyroid_nodule_or_cancer"
+          },
+          {
+            "name": {
+              "en": "Enlarged lymph node"
+            },
+            "value": "enlarged_lymph_node"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "peds_mc_neck_mass___enlarged_lymph_node": {
+        "description": "Indicates whether the caregiver reported an enlarged lymph node as a type of neck mass for the child (selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a neck mass? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroglossal duct cyst"
+            },
+            "value": "thyroglossal_duct_cyst"
+          },
+          {
+            "name": {
+              "en": "Branchial Cleft Cyst"
+            },
+            "value": "branchial_cleft_cyst"
+          },
+          {
+            "name": {
+              "en": "Dermoid cyst"
+            },
+            "value": "dermoid_cyst"
+          },
+          {
+            "name": {
+              "en": "Thyroid nodule or cancer"
+            },
+            "value": "thyroid_nodule_or_cancer"
+          },
+          {
+            "name": {
+              "en": "Enlarged lymph node"
+            },
+            "value": "enlarged_lymph_node"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "peds_mc_neck_mass___other": {
+        "description": "Indicates whether the respondent checked \"Other\" (yes = checked, no = unchecked) as an additional response to the multi-select question asking about the child's history of a neck mass, typically implying a free-text specification was provided.",
+        "question": {
+          "en": "Does your child have a history of a neck mass? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroglossal duct cyst"
+            },
+            "value": "thyroglossal_duct_cyst"
+          },
+          {
+            "name": {
+              "en": "Branchial Cleft Cyst"
+            },
+            "value": "branchial_cleft_cyst"
+          },
+          {
+            "name": {
+              "en": "Dermoid cyst"
+            },
+            "value": "dermoid_cyst"
+          },
+          {
+            "name": {
+              "en": "Thyroid nodule or cancer"
+            },
+            "value": "thyroid_nodule_or_cancer"
+          },
+          {
+            "name": {
+              "en": "Enlarged lymph node"
+            },
+            "value": "enlarged_lymph_node"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "peds_mc_neck_mass___thyroglossal_duct_cyst": {
+        "description": "Indicates whether the caregiver reported the child has a history of a thyroglossal duct cyst (a congenital midline neck mass); recorded as selected (yes) or not selected (no).",
+        "question": {
+          "en": "Does your child have a history of a neck mass? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroglossal duct cyst"
+            },
+            "value": "thyroglossal_duct_cyst"
+          },
+          {
+            "name": {
+              "en": "Branchial Cleft Cyst"
+            },
+            "value": "branchial_cleft_cyst"
+          },
+          {
+            "name": {
+              "en": "Dermoid cyst"
+            },
+            "value": "dermoid_cyst"
+          },
+          {
+            "name": {
+              "en": "Thyroid nodule or cancer"
+            },
+            "value": "thyroid_nodule_or_cancer"
+          },
+          {
+            "name": {
+              "en": "Enlarged lymph node"
+            },
+            "value": "enlarged_lymph_node"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "peds_mc_neck_mass___thyroid_nodule_or_cancer": {
+        "description": "Indicates whether the caregiver reported that the child\u2019s history of a neck mass was due to a thyroid nodule or thyroid cancer (binary: yes/no).",
+        "question": {
+          "en": "Does your child have a history of a neck mass? (Select all that apply)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Thyroglossal duct cyst"
+            },
+            "value": "thyroglossal_duct_cyst"
+          },
+          {
+            "name": {
+              "en": "Branchial Cleft Cyst"
+            },
+            "value": "branchial_cleft_cyst"
+          },
+          {
+            "name": {
+              "en": "Dermoid cyst"
+            },
+            "value": "dermoid_cyst"
+          },
+          {
+            "name": {
+              "en": "Thyroid nodule or cancer"
+            },
+            "value": "thyroid_nodule_or_cancer"
+          },
+          {
+            "name": {
+              "en": "Enlarged lymph node"
+            },
+            "value": "enlarged_lymph_node"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_neck_mass",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___adhd": {
+        "description": "Indicates whether the respondent selected ADHD (attention-deficit/hyperactivity disorder) as a reported psychological disorder for the child; recorded as selected or not selected.",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "ADHD"
+            },
+            "value": "adhd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___anxiety_disorder": {
+        "description": "Indicates whether the caregiver selected \"Anxiety disorder\" to report that their child has a history of an anxiety disorder (binary indicator: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Anxiety disorder"
+            },
+            "value": "anxiety_disorder"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___asd": {
+        "description": "Indicates whether Autism Spectrum Disorder (ASD) was selected as a reported psychological disorder for the child (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Autism Spectrum Disorder (ASD)"
+            },
+            "value": "asd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___depression": {
+        "description": "Indicates whether the caregiver reported that the child has a history of depression (Major Depressive Disorder) \u2014 i.e., whether this option was selected (yes/ no) in the multi\u2011select list.",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Depression or Major Depressive Disorder"
+            },
+            "value": "depression"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___eating_disorder": {
+        "description": "Indicates whether the respondent reported the child has a history of an Eating Disorder (ED); stored as a binary checkbox (selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Eating Disorder (ED)"
+            },
+            "value": "eating_disorder"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___insomnia_or_sleep_disorder": {
+        "description": "Indicates whether the caregiver reported that the child has a history of insomnia or another sleep disorder (checkbox; 1 = selected, 0 = not selected).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Insomnia/sleep Disorder"
+            },
+            "value": "insomnia_or_sleep_disorder"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___ocd": {
+        "description": "Binary indicator denoting whether the caregiver reported Obsessive\u2013Compulsive Disorder (OCD) for the child as part of the multi-select psychological disorders question (1 = selected, 0 = not selected).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Obsessive-Compulsive Disorder (OCD)"
+            },
+            "value": "ocd"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___other": {
+        "description": "Indicates whether the caregiver selected \"Other psychiatric disorders\" for the child's history of psychological or mood problems (checkbox: 1 = selected/checked, 0 = not selected/unchecked).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other psychiatric disorders"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___panic": {
+        "description": "Indicates whether the caregiver selected \"Panic Disorder\" as one of the child's psychological disorders in the multi-select question (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Panic Disorder"
+            },
+            "value": "panic"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_psych_disorders___social_anxiety_disorder": {
+        "description": "Indicates whether the caregiver reported that the child has a history of Social Anxiety Disorder (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a psychological disorders or mood problems? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Social Anxiety Disorder"
+            },
+            "value": "social_anxiety_disorder"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_psych_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_snoring_apnea___gasping": {
+        "description": "Indicates whether the caregiver/parent endorsed the symptom \"Gasping for air at night\" for the child's history of snoring or obstructive sleep apnea (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have a history of a snoring or obstructive sleep apnea? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Gasping for air at night"
+            },
+            "value": "gasping"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_snoring_apnea",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_snoring_apnea___had_sleep_study": {
+        "description": "Indicates whether the parent reported that their child has had a sleep study as part of evaluation for snoring or obstructive sleep apnea (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a snoring or obstructive sleep apnea? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Has your child had a sleep study?"
+            },
+            "value": "had_sleep_study"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_snoring_apnea",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_snoring_apnea___obstructive_sleep_apnea": {
+        "description": "Indicates that the respondent selected \"Obstructive Sleep apnea (diagnosed on a sleep study)\" for the child, i.e., a sleep\u2011study\u2013confirmed diagnosis is present (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have a history of a snoring or obstructive sleep apnea? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Obstructive Sleep apnea (diagnosed on a sleep study)"
+            },
+            "value": "obstructive_sleep_apnea"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_snoring_apnea",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_snoring_apnea___snoring": {
+        "description": "Indicates whether the caregiver reported that the child has a history of snoring (yes/no).",
+        "question": {
+          "en": "Does your child have a history of a snoring or obstructive sleep apnea? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Snoring"
+            },
+            "value": "snoring"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_snoring_apnea",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_voice_disorders___acid_reflux_disease": {
+        "description": "Indicates whether the caregiver selected \"Acid reflux disease (GERD)\" as a reported voice disorder for the child (present if checked, absent if unchecked).",
+        "question": {
+          "en": "Does your child have a history of a voice disorder? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Acid reflux disease (GERD)"
+            },
+            "value": "acid_reflux_disease"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_voice_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_voice_disorders___airway_stenosis": {
+        "description": "Indicates the caregiver selected airway stenosis (e.g., bilateral vocal fold paralysis or laryngeal stenosis) as a voice disorder the child has.",
+        "question": {
+          "en": "Does your child have a history of a voice disorder? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Airway stenosis (bilateral vocal fold paralysis laryngeal stenosis)"
+            },
+            "value": "airway_stenosis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_voice_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_voice_disorders___bilateral_vocal_cord_paralysis": {
+        "description": "Indicates whether the child has a history of bilateral vocal cord paralysis (paralysis of both vocal cords), recorded as selected if present or unselected if absent.",
+        "question": {
+          "en": "Does your child have a history of a voice disorder? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Bilateral vocal cord paralysis"
+            },
+            "value": "bilateral_vocal_cord_paralysis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_voice_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_voice_disorders___scarring": {
+        "description": "Indicates whether the child has scarring of the larynx or vocal cords from disease or prior surgery (checkbox: checked = present, unchecked = absent).",
+        "question": {
+          "en": "Does your child have a history of a voice disorder? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Scarring of the larynx or vocal cords from disease or previous surgery"
+            },
+            "value": "scarring"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_voice_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_voice_disorders___unilateral_vocal_cord_paralysis": {
+        "description": "Indicates whether the child has a history of unilateral vocal cord paralysis (paralysis of one vocal cord); recorded as a checked box if present and unchecked if absent.",
+        "question": {
+          "en": "Does your child have a history of a voice disorder? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Unilateral vocal cord paralysis"
+            },
+            "value": "unilateral_vocal_cord_paralysis"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_voice_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_voice_disorders___vocal_cord_webs": {
+        "description": "Indicates whether the caregiver reported that the child has vocal cord webs as a type of voice disorder (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Does your child have a history of a voice disorder? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal cord webs"
+            },
+            "value": "vocal_cord_webs"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_voice_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "peds_mc_voice_disorders___vocal_nodules_or_polyps": {
+        "description": "Indicates whether the child has a reported history of vocal nodules or vocal fold polyps (selected = yes, not selected = no).",
+        "question": {
+          "en": "Does your child have a history of a voice disorder? (Select all that apply)"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Vocal nodules or polyps"
+            },
+            "value": "vocal_nodules_or_polyps"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_medical_conditions/items/peds_mc_voice_disorders",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "participant": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/subjectparticipant_basic_information_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "Unique alphanumeric identifier assigned to each participant record to link and match their deidentified data across files.",
+        "question": {
+          "en": "Record ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/record_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "participant_data_collection_origins": {
+        "description": "Multi-select field recording the origin(s) of data collection for this participant \u2014 Bridge2AI mobile app (app) and/or web app (website).",
+        "question": {
+          "en": "Data Collection Origin(s)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/participant_data_collection_origins",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "participant_data_collection_via": {
+        "description": "Multi-select field indicating whether participant data was collected by a data collector and/or directly by the participant.",
+        "question": {
+          "en": "Data Collection via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "data_collector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/participant_data_collection_via",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "selected_language": {
+        "description": "Participant's primary or preferred language for communication, recorded as the language name (e.g., English, Spanish).",
+        "question": {
+          "en": "Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "French"
+            },
+            "value": 2
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/selected_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "selected_language_2": {
+        "description": "The participant\u2019s preferred language for the session or assessment, recorded as the name of the language (e.g., English, Spanish, Mandarin).",
+        "question": {
+          "en": "Language"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": "en-US"
+          },
+          {
+            "name": {
+              "en": "French"
+            },
+            "value": "fr-CA"
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": "es-419"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/selected_language_2",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "participant_data_collection_origins___app": {
+        "description": "Flag indicating the participant's data was collected at least in part via the Bridge2AI mobile app.",
+        "question": {
+          "en": "Data Collection Origin(s)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/participant_data_collection_origins",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "participant_data_collection_origins___website": {
+        "description": "Flag indicating the participant's data was collected at least in part via the Bridge2AI web app.",
+        "question": {
+          "en": "Data Collection Origin(s)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/participant_data_collection_origins",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "participant_data_collection_via___data_collector": {
+        "description": "Flag indicating that a data collector completed data entry on behalf of this participant.",
+        "question": {
+          "en": "Data Collection via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "data_collector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/participant_data_collection_via",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "participant_data_collection_via___participant": {
+        "description": "Flag indicating that the participant directly completed their own data entry.",
+        "question": {
+          "en": "Data Collection via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "data_collector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/subjectparticipant_basic_information/items/participant_data_collection_via",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      }
+    }
+  }
+}

@@ -1,0 +1,1989 @@
+{
+  "parkinsons_disease": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/d_neuro_parkinsons_disease_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "diagnosis_parkinsons_current_treatment_obtained": {
+        "description": "Binary (Yes/No) indicator of whether the participant is currently receiving any treatment for Parkinson's disease (e.g., medication, surgery, or other therapeutic interventions).",
+        "question": {
+          "en": "Is the participant currently undergoing any treatment for Parkinson's disease?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes": {
+        "description": "Indicates whether information about the participant\u2019s current Parkinson\u2019s disease treatment was obtained (Yes/No).",
+        "question": {
+          "en": "Yes"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          },
+          {
+            "name": {
+              "en": "Non-pharmacological interventions"
+            },
+            "value": "npi"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_medications": {
+        "description": "Names of the Parkinson's disease medications the participant is currently taking (free-text list, optionally including dose and dosing schedule).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Levodopa"
+            },
+            "value": "levodopa"
+          },
+          {
+            "name": {
+              "en": "Dopamine agonists"
+            },
+            "value": "dopamine_agonists"
+          },
+          {
+            "name": {
+              "en": "MAO-B inhibitors"
+            },
+            "value": "mao_b"
+          },
+          {
+            "name": {
+              "en": "Amantadine"
+            },
+            "value": "amantadine"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_medications",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_medications_other": {
+        "description": "Name(s) of any other Parkinson\u2019s medication(s) the participant is currently taking, entered as free text when \"Other\" was selected.",
+        "question": {
+          "en": "If you selected \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_medications_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi": {
+        "description": "Indicates whether information about the participant\u2019s current non\u2011pharmacological interventions for Parkinson\u2019s disease (e.g., physical therapy, speech therapy, exercise programs) was obtained (Yes/No).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          },
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          },
+          {
+            "name": {
+              "en": "Focused ultrasound"
+            },
+            "value": "focused_ultrasound"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs": {
+        "description": "The anatomical target(s) of the participant\u2019s current deep brain stimulation (DBS) therapy (e.g., subthalamic nucleus [STN], globus pallidus interna [GPi], ventral intermediate nucleus [VIM]).",
+        "question": {
+          "en": "What targets?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Left STN (sub-thalamic nucleus)"
+            },
+            "value": "left_stn"
+          },
+          {
+            "name": {
+              "en": "Right STN (sub-thalamic nucleus)"
+            },
+            "value": "right_stn"
+          },
+          {
+            "name": {
+              "en": "Left GPI (globus pallidus internus)"
+            },
+            "value": "left_gpi"
+          },
+          {
+            "name": {
+              "en": "Right GPI (globus pallidus internus)"
+            },
+            "value": "right_gpi"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs_other": {
+        "description": "Free-text entry to specify any \"Other\" current Parkinson's treatment reported by the participant (e.g., a specific procedure, device, or therapy such as deep brain stimulation).",
+        "question": {
+          "en": "If you selected \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_other": {
+        "description": "Free-text field for participants to specify any current Parkinson\u2019s disease treatment not covered by the predefined options (entered when \"Other\" was selected).",
+        "question": {
+          "en": "If you selected \"Other\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_disease_subtype": {
+        "description": "Participant's Parkinson's disease subtype (for example: tremor-dominant, postural instability/gait difficulty [PIGD], mixed, or a specific genetic subtype).",
+        "question": {
+          "en": "Specify the subtype of Parkinson's Disease in the participant:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Idiopathic Parkinson's Disease (IPD)"
+            },
+            "value": "ipd"
+          },
+          {
+            "name": {
+              "en": "Multiple System Atrophy (MSA)"
+            },
+            "value": "msa"
+          },
+          {
+            "name": {
+              "en": "Progressive Supranuclear Palsy (PSP)"
+            },
+            "value": "psp"
+          },
+          {
+            "name": {
+              "en": "Corticobasal Degeneration (CBD)"
+            },
+            "value": "cbd"
+          },
+          {
+            "name": {
+              "en": "Dementia with Lewy Bodies (DLB)"
+            },
+            "value": "dlb"
+          },
+          {
+            "name": {
+              "en": "Other Parkinsonism or Atypical Parkinsonism"
+            },
+            "value": "other"
+          },
+          {
+            "name": {
+              "en": "Not Sure / Undetermined"
+            },
+            "value": "notSure"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_disease_subtype",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_disease_subtype_other": {
+        "description": "Free-text entry specifying the particular subtype of Parkinsonism when \"Other Parkinsonism or Atypical Parkinsonism\" was selected (e.g., multiple system atrophy, progressive supranuclear palsy).",
+        "question": {
+          "en": "If you selected \"Other Parkinsonism or Atypical Parkinsonism\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_disease_subtype_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_ds": {
+        "description": "Hoehn and Yahr stage indicating current Parkinson's disease severity on an ordinal 0\u20135 scale (may include intermediate values such as 1.5 and 2.5), with higher numbers reflecting greater motor disability.",
+        "question": {
+          "en": "What is the current stage/severity of Parkinson's disease in the participant?\n\u2022\tHoehn and Yahr Scale:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Stage 1 (Unilateral involvement only)"
+            },
+            "value": "stage1"
+          },
+          {
+            "name": {
+              "en": "Stage 2 (Bilateral involvement without impairment of balance)"
+            },
+            "value": "stage2"
+          },
+          {
+            "name": {
+              "en": "Stage 3 (Bilateral involvement with mild to moderate impairment of balance)"
+            },
+            "value": "stage3"
+          },
+          {
+            "name": {
+              "en": "Stage 4 (Severe disability but still able to walk or stand unassisted)"
+            },
+            "value": "stage4"
+          },
+          {
+            "name": {
+              "en": "Stage 5 (Wheelchair-bound or bedridden unless aided)"
+            },
+            "value": "stage5"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_ds",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_etiology": {
+        "description": "Suspected or known cause of the participant\u2019s Parkinson\u2019s disease (e.g., idiopathic/sporadic, genetic/familial, drug\u2011induced, vascular, post\u2011encephalitic, other, or unknown).",
+        "question": {
+          "en": "What is the suspected or known etiology of Parkinson's disease in the participant?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Idiopathic (unknown cause)"
+            },
+            "value": "idiopathic"
+          },
+          {
+            "name": {
+              "en": "Familial Parkinson's Disease"
+            },
+            "value": "familialParkinsonsDisease"
+          },
+          {
+            "name": {
+              "en": "Environmental factors"
+            },
+            "value": "environmentalFactors"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_etiology",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_etiology_ef": {
+        "description": "Free-text description of any known environmental factors thought to have contributed to the Parkinson's disease diagnosis (e.g., pesticide or solvent exposure, heavy metals, head trauma).",
+        "question": {
+          "en": "If you selected \"Environmental Factors\", please specify if known:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_etiology_ef",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_etiology_fpd": {
+        "description": "Free-text field to record the genetic mutation associated with familial Parkinson\u2019s disease (gene and variant, e.g., LRRK2 G2019S), if known.",
+        "question": {
+          "en": "If you selected \"Familial Parkinson's Disease\", please specify the genetic mutation if known:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_etiology_fpd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis": {
+        "description": "Indicates whether the participant has a diagnosis of Parkinson's disease (parkinsonism), typically recorded as \"Yes\", \"No\", or \"Unknown/Not reported\".",
+        "question": {
+          "en": "Does the participant have Parkinson's Disease (Parkinsonism)?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          },
+          {
+            "name": {
+              "en": "Not certain"
+            },
+            "value": "notCertain"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_calculation": {
+        "description": "Calculated score used in assessing Parkinson\u2019s disease diagnosis, recorded as a numeric (unitless) value representing the result of the GSD calculation used to inform diagnostic classification.",
+        "question": null,
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_calculation",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_1_calculation": {
+        "description": "Calculated categorical variable indicating Parkinson's disease diagnosis status (e.g., \"present\", \"absent\", or \"indeterminate\").",
+        "question": null,
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_1_calculation",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2_calculation": {
+        "description": "Calculated categorical variable indicating a participant's Parkinson's disease diagnostic category (calculation 2), recorded as coded labels or numeric category values representing diagnostic status.",
+        "question": null,
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2_calculation",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_3_calculation": {
+        "description": "Calculated variable indicating whether the participant meets criteria for Parkinson\u2019s disease GSD category 3, recorded as a categorical value (e.g., yes / no / unknown).",
+        "question": null,
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_3_calculation",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_ma_other": {
+        "description": "Name the motor assessment tool used for Parkinson's disease evaluation if it was not listed elsewhere (free-text).",
+        "question": {
+          "en": "If you selected \"Other motor assessment tool\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_ma_other",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_ma_uprds": {
+        "description": "Numeric total score on the Unified Parkinson's Disease Rating Scale (UPDRS), measured in points (typically 0\u2013199 depending on the version), with higher scores indicating more severe Parkinson's symptoms.",
+        "question": {
+          "en": "Unified Parkinson's Disease Rating Scale (UPDRS)"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Part I (Intellectual function, mood, behavior) score"
+            },
+            "value": "partI"
+          },
+          {
+            "name": {
+              "en": "Part II (Activities of daily living) score"
+            },
+            "value": "partII"
+          },
+          {
+            "name": {
+              "en": "Part III (Motor Examination) score"
+            },
+            "value": "partIII"
+          },
+          {
+            "name": {
+              "en": "Part IV (Motor complications) score"
+            },
+            "value": "partIV"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_ma_uprds",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_non_motor_symptoms": {
+        "description": "Indicates whether the participant experiences significant non-motor symptoms of Parkinson's disease (e.g., autonomic dysfunction, sleep problems, mood or cognitive changes), recorded as Yes or No.",
+        "question": {
+          "en": "Are there significant non-motor symptoms associated with Parkinson's disease in the participant?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Yes"
+            },
+            "value": "yes"
+          },
+          {
+            "name": {
+              "en": "No"
+            },
+            "value": "no"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_non_motor_symptoms",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_non_motor_symptoms_yes": {
+        "description": "Free-text field for specifying which Parkinson\u2019s non-motor symptoms are present (e.g., sleep disturbances, constipation, mood or cognitive changes, autonomic or sensory symptoms), entered as a short text description.",
+        "question": {
+          "en": "If you selected \"Yes\", please specify:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_non_motor_symptoms_yes",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes___medications": {
+        "description": "Indicates whether the participant reported receiving medications as a current treatment for Parkinson\u2019s disease (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Yes"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          },
+          {
+            "name": {
+              "en": "Non-pharmacological interventions"
+            },
+            "value": "npi"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes___npi": {
+        "description": "Indicates whether the participant reported using non-pharmacological interventions (e.g., physical, occupational, or speech therapy, exercise programs) as a current treatment for Parkinson\u2019s disease (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Yes"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          },
+          {
+            "name": {
+              "en": "Non-pharmacological interventions"
+            },
+            "value": "npi"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_medications___amantadine": {
+        "description": "Indicates whether the participant reported taking amantadine as a current medication for Parkinson\u2019s disease (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Levodopa"
+            },
+            "value": "levodopa"
+          },
+          {
+            "name": {
+              "en": "Dopamine agonists"
+            },
+            "value": "dopamine_agonists"
+          },
+          {
+            "name": {
+              "en": "MAO-B inhibitors"
+            },
+            "value": "mao_b"
+          },
+          {
+            "name": {
+              "en": "Amantadine"
+            },
+            "value": "amantadine"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_medications",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_medications___dopamine_agonists": {
+        "description": "Binary indicator of whether the participant reported taking dopamine agonist medications as part of their current Parkinson's disease treatment (selected = yes, not selected = no).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Levodopa"
+            },
+            "value": "levodopa"
+          },
+          {
+            "name": {
+              "en": "Dopamine agonists"
+            },
+            "value": "dopamine_agonists"
+          },
+          {
+            "name": {
+              "en": "MAO-B inhibitors"
+            },
+            "value": "mao_b"
+          },
+          {
+            "name": {
+              "en": "Amantadine"
+            },
+            "value": "amantadine"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_medications",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_medications___levodopa": {
+        "description": "Indicates whether the participant reported Levodopa as a current Parkinson\u2019s medication (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Levodopa"
+            },
+            "value": "levodopa"
+          },
+          {
+            "name": {
+              "en": "Dopamine agonists"
+            },
+            "value": "dopamine_agonists"
+          },
+          {
+            "name": {
+              "en": "MAO-B inhibitors"
+            },
+            "value": "mao_b"
+          },
+          {
+            "name": {
+              "en": "Amantadine"
+            },
+            "value": "amantadine"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_medications",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_medications___mao_b": {
+        "description": "Checkbox indicating whether the participant reported taking MAO-B inhibitors (monoamine oxidase B inhibitors) as a current Parkinson\u2019s medication (checked = selected, unchecked = not selected).",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Levodopa"
+            },
+            "value": "levodopa"
+          },
+          {
+            "name": {
+              "en": "Dopamine agonists"
+            },
+            "value": "dopamine_agonists"
+          },
+          {
+            "name": {
+              "en": "MAO-B inhibitors"
+            },
+            "value": "mao_b"
+          },
+          {
+            "name": {
+              "en": "Amantadine"
+            },
+            "value": "amantadine"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_medications",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_medications___other": {
+        "description": "Indicates the participant selected \"Other\" to report a Parkinson's medication that was not listed among the predefined medication options.",
+        "question": {
+          "en": "Medications:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Levodopa"
+            },
+            "value": "levodopa"
+          },
+          {
+            "name": {
+              "en": "Dopamine agonists"
+            },
+            "value": "dopamine_agonists"
+          },
+          {
+            "name": {
+              "en": "MAO-B inhibitors"
+            },
+            "value": "mao_b"
+          },
+          {
+            "name": {
+              "en": "Amantadine"
+            },
+            "value": "amantadine"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_medications",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi___dbs": {
+        "description": "Indicates whether the participant reported receiving Deep Brain Stimulation (DBS) therapy as a non-pharmacological current treatment for Parkinson's disease (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          },
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          },
+          {
+            "name": {
+              "en": "Focused ultrasound"
+            },
+            "value": "focused_ultrasound"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi___focused_ultrasound": {
+        "description": "Indicates whether the participant reported undergoing focused ultrasound as a current non-pharmacological treatment for Parkinson\u2019s disease (yes/no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          },
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          },
+          {
+            "name": {
+              "en": "Focused ultrasound"
+            },
+            "value": "focused_ultrasound"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi___occupational_therapy": {
+        "description": "Indicates whether the participant reported receiving occupational therapy as a current non\u2011pharmacological intervention for Parkinson\u2019s disease (yes/no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          },
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          },
+          {
+            "name": {
+              "en": "Focused ultrasound"
+            },
+            "value": "focused_ultrasound"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi___other": {
+        "description": "Checkbox indicating whether the participant selected \"Other\" as a non-pharmacological intervention for their current Parkinson\u2019s disease treatment (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          },
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          },
+          {
+            "name": {
+              "en": "Focused ultrasound"
+            },
+            "value": "focused_ultrasound"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi___physical_therapy": {
+        "description": "Indicates whether the participant reported receiving physical therapy as a current non\u2011pharmacological treatment for Parkinson\u2019s disease (selected/not selected).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          },
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          },
+          {
+            "name": {
+              "en": "Focused ultrasound"
+            },
+            "value": "focused_ultrasound"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi___speech_therapy": {
+        "description": "Indicates whether the participant selected \"Speech therapy\" as a current non-pharmacological treatment for Parkinson\u2019s disease (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Non-pharmacological interventions:"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          },
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          },
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          },
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          },
+          {
+            "name": {
+              "en": "Focused ultrasound"
+            },
+            "value": "focused_ultrasound"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___left_gpi": {
+        "description": "Indicates whether the participant selected the left globus pallidus internus (GPI) as a deep brain stimulation (DBS) target (checked = yes, unchecked = no).",
+        "question": {
+          "en": "What targets?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Left STN (sub-thalamic nucleus)"
+            },
+            "value": "left_stn"
+          },
+          {
+            "name": {
+              "en": "Right STN (sub-thalamic nucleus)"
+            },
+            "value": "right_stn"
+          },
+          {
+            "name": {
+              "en": "Left GPI (globus pallidus internus)"
+            },
+            "value": "left_gpi"
+          },
+          {
+            "name": {
+              "en": "Right GPI (globus pallidus internus)"
+            },
+            "value": "right_gpi"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___left_stn": {
+        "description": "Indicates whether the participant\u2019s deep brain stimulation target includes the left subthalamic nucleus (Left STN), recorded as selected versus not selected.",
+        "question": {
+          "en": "What targets?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Left STN (sub-thalamic nucleus)"
+            },
+            "value": "left_stn"
+          },
+          {
+            "name": {
+              "en": "Right STN (sub-thalamic nucleus)"
+            },
+            "value": "right_stn"
+          },
+          {
+            "name": {
+              "en": "Left GPI (globus pallidus internus)"
+            },
+            "value": "left_gpi"
+          },
+          {
+            "name": {
+              "en": "Right GPI (globus pallidus internus)"
+            },
+            "value": "right_gpi"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___other": {
+        "description": "Indicates the participant selected \"Other\" to specify a different deep brain stimulation (DBS) target than the listed options and provided that target in the follow-up text.",
+        "question": {
+          "en": "What targets?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Left STN (sub-thalamic nucleus)"
+            },
+            "value": "left_stn"
+          },
+          {
+            "name": {
+              "en": "Right STN (sub-thalamic nucleus)"
+            },
+            "value": "right_stn"
+          },
+          {
+            "name": {
+              "en": "Left GPI (globus pallidus internus)"
+            },
+            "value": "left_gpi"
+          },
+          {
+            "name": {
+              "en": "Right GPI (globus pallidus internus)"
+            },
+            "value": "right_gpi"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___right_gpi": {
+        "description": "Checkbox indicating whether the participant's deep brain stimulation (DBS) target includes the right GPI (globus pallidus internus), recorded as checked (yes) or unchecked (no).",
+        "question": {
+          "en": "What targets?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Left STN (sub-thalamic nucleus)"
+            },
+            "value": "left_stn"
+          },
+          {
+            "name": {
+              "en": "Right STN (sub-thalamic nucleus)"
+            },
+            "value": "right_stn"
+          },
+          {
+            "name": {
+              "en": "Left GPI (globus pallidus internus)"
+            },
+            "value": "left_gpi"
+          },
+          {
+            "name": {
+              "en": "Right GPI (globus pallidus internus)"
+            },
+            "value": "right_gpi"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs___right_stn": {
+        "description": "Indicates whether the right subthalamic nucleus (STN) was selected as a deep brain stimulation (DBS) target (checked = yes, unchecked = no).",
+        "question": {
+          "en": "What targets?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Left STN (sub-thalamic nucleus)"
+            },
+            "value": "left_stn"
+          },
+          {
+            "name": {
+              "en": "Right STN (sub-thalamic nucleus)"
+            },
+            "value": "right_stn"
+          },
+          {
+            "name": {
+              "en": "Left GPI (globus pallidus internus)"
+            },
+            "value": "left_gpi"
+          },
+          {
+            "name": {
+              "en": "Right GPI (globus pallidus internus)"
+            },
+            "value": "right_gpi"
+          },
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_current_treatment_obtained_yes_npi_dbs",
+        "valueType": [
+          "xsd:string"
+        ],
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_1___bradykinesia": {
+        "description": "Checkbox indicating whether the participant reported bradykinesia (slowness of movement) as a Category 1 Parkinsonism symptom; recorded as yes/no.",
+        "question": {
+          "en": "Category 1 - Parkinsonism"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Bradykinesia"
+            },
+            "value": "bradykinesia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_1",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_1___rigidity": {
+        "description": "Indicates whether the participant reported \"Rigidity\" as a Parkinsonism symptom (checkbox: checked = present, unchecked = absent).",
+        "question": {
+          "en": "Category 1 - Parkinsonism"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Rigidity"
+            },
+            "value": "rigidity"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_1",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_1___tremor": {
+        "description": "Indicates whether the participant selected \"Tremor\" as a Category 1 parkinsonism feature (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "Category 1 - Parkinsonism"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Tremor"
+            },
+            "value": "tremor"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_1",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___absence_of_response": {
+        "description": "Checkbox indicating the participant was recorded as having no response to high\u2011dose levodopa despite at least moderate Parkinson disease severity (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Absence of a response to high-dose levodopa despite at least moderate disease severity"
+            },
+            "value": "absence_of_response"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___alternative_condition": {
+        "description": "Checkbox indicating the participant endorsed a diagnosis of an alternative condition that could cause parkinsonism and therefore serve as an exclusion (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Diagnosis of alternative condition causing parkinsonism which could be causing the symptoms"
+            },
+            "value": "alternative_condition"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___bvf_ftd_ppa": {
+        "description": "Checkbox indicating whether the participant reported a diagnosis of behavioral variant frontotemporal dementia (bvFTD) or primary progressive aphasia (PPA) within five years of disease onset (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Diagnosis of behavioral variant of frontotemporal dementia or primary progressive aphasia within 5 years of disease onset"
+            },
+            "value": "bvf_ftd_ppa"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___cerebellar_abnormalities": {
+        "description": "Indicates whether \"Cerebellar abnormalities\" was selected as a Category 2 exclusion criterion for Parkinson's disease (yes = selected, no = not selected).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cerebellar abnormalities"
+            },
+            "value": "cerebellar_abnormalities"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___cortical_sensory_loss": {
+        "description": "Checkbox indicating whether the participant exhibited cortical sensory loss, clear limb ideomotor apraxia, or progressive aphasia (selected = yes, unselected = no).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Cortical sensory loss, clear limb ideomotor apraxia, or progressive aphasia"
+            },
+            "value": "cortical_sensory_loss"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___dat_scan": {
+        "description": "Indicates the participant had a normal dopamine transporter (DAT) functional imaging scan (\"DAT scan\"), recorded as a Category 2 exclusion.",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Normal functional imaging of the dopaminergic system (\"DAT scan\")"
+            },
+            "value": "dat_scan"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___dopamine_treatment": {
+        "description": "Checkbox indicating whether the participant received treatment with a dopamine receptor blocker or a dopamine-depleting agent, consistent with drug-induced parkinsonism (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Treatment with a dopamine receptor blocker or dopamine depleting agent consistent with drug-induced parkinsonism"
+            },
+            "value": "dopamine_treatment"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___lower_limbs": {
+        "description": "Indicates that the participant endorsed parkinsonian features confined to the lower limbs for more than three years (checked = yes, unchecked = no).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Parkinsonian features restricted to the lower limbs for more than 3 years"
+            },
+            "value": "lower_limbs"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_2___supranuclear_gaze_palsy": {
+        "description": "Indicates whether the participant was reported to have supranuclear gaze palsy as a Category 2 exclusion criterion (checkbox: 1 = selected/Yes, 0 = not selected/No).",
+        "question": {
+          "en": "Category 2 - Exclusion criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Supranuclear gaze palsy"
+            },
+            "value": "supranuclear_gaze_palsy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_2",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_3___levodopa_induced_dyskinesia": {
+        "description": "Indicates whether the participant has levodopa-induced dyskinesia (involuntary movements related to levodopa treatment), recorded as checked (present) or unchecked (absent).",
+        "question": {
+          "en": "Category 3 - Supportive criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Presence of levodopa-induced dyskinesia"
+            },
+            "value": "levodopa_induced_dyskinesia"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_3",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_3___mibg": {
+        "description": "Checkbox indicating whether the participant has either olfactory loss or cardiac sympathetic denervation on MIBG scintigraphy (checked = yes, unchecked = no), noting that MIBG testing is rarely performed in current practice.",
+        "question": {
+          "en": "Category 3 - Supportive criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "The presence of either olfactory loss or cardiac sympathetic denervation on MIBG scintigraphy (although the latter is rarely done in current practice)"
+            },
+            "value": "mibg"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_3",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_3___response_dopaminergic_therapy": {
+        "description": "Checkbox indicating whether the participant was reported to have a clear beneficial response to dopaminergic therapy (selected = yes, not selected = no).",
+        "question": {
+          "en": "Category 3 - Supportive criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Clear beneficial response to dopaminergic therapy"
+            },
+            "value": "response_dopaminergic_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_3",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_gold_standard_diagnosis_category_3___rest_tremor": {
+        "description": "Indicates whether the participant exhibits a rest tremor of a limb (a supportive criterion for Parkinson\u2019s disease); recorded as a checkbox where selected = present and unselected = absent.",
+        "question": {
+          "en": "Category 3 - Supportive criteria"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Rest tremor of a limb"
+            },
+            "value": "rest_tremor"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_gsd_category_3",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_ma___other": {
+        "description": "Indicates whether the participant selected \"Other motor assessment tool\" to report a motor assessment not listed among the options (checked/true = selected; unchecked/false = not selected).",
+        "question": {
+          "en": "Please provide scores or results from validated cognitive assessment tools:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other motor assessment tool"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_ma",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_ma___updrs": {
+        "description": "Checkbox indicating whether the participant provided scores or results from the Unified Parkinson's Disease Rating Scale (UPDRS); response is checked (yes) if UPDRS data are available and unchecked (no) if not.",
+        "question": {
+          "en": "Please provide scores or results from validated cognitive assessment tools:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Unified Parkinson's Disease Rating Scale (UPDRS)"
+            },
+            "value": "updrs"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_ma",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes___medications": {
+        "description": "Indicates whether the participant selected \"Medications\" as a treatment they obtained for Parkinson\u2019s disease (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nYes"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Medications"
+            },
+            "value": "medications"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes___npi": {
+        "description": "Deprecated: indicates whether the participant selected \"Non-pharmacological interventions\" (e.g., physical, occupational, or speech therapy) as a Parkinson's disease treatment, recorded as a checkbox (selected = yes, unselected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nYes"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Non-pharmacological interventions"
+            },
+            "value": "npi"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_medications___amantadine": {
+        "description": "Indicates whether the participant selected \"Amantadine\" as a reported Parkinson's disease medication (checkbox: selected vs. not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nMedications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Amantadine"
+            },
+            "value": "amantadine"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_medications___dopamine_agonists": {
+        "description": "Binary indicator specifying whether the participant reported taking \"Dopamine agonists\" as a Parkinson's disease medication (checkbox; typically coded 1 = selected / 0 = not selected).",
+        "question": {
+          "en": "[DEPRECATED]\nMedications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Dopamine agonists"
+            },
+            "value": "dopamine_agonists"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_medications___levodopa": {
+        "description": "Deprecated \u2014 indicates whether the participant selected Levodopa as one of their Parkinson\u2019s disease medications (checkbox: selected = yes, unselected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nMedications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Levodopa"
+            },
+            "value": "levodopa"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_medications___mao_b": {
+        "description": "Deprecated \u2014 checkbox indicating the participant reported taking MAO-B inhibitor medications (e.g., selegiline, rasagiline) for Parkinson\u2019s disease.",
+        "question": {
+          "en": "[DEPRECATED]\nMedications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "MAO-B inhibitors"
+            },
+            "value": "mao_b"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_medications___other": {
+        "description": "Checkbox indicating whether the participant selected \"Other\" to report a medication used to treat Parkinson's disease (i.e., a medication not listed among the predefined options); response is selected (yes) or not selected (no).",
+        "question": {
+          "en": "[DEPRECATED]\nMedications:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_medications",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_npi___dbs": {
+        "description": "Deprecated: indicates whether the participant reported receiving Deep Brain Stimulation (DBS) therapy as a non\u2011pharmacological treatment for Parkinson\u2019s disease, recorded as selected (yes) or not selected (no).",
+        "question": {
+          "en": "[DEPRECATED]\nNon-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Deep Brain Stimulation (DBS) therapy"
+            },
+            "value": "dbs"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_npi___occupational_therapy": {
+        "description": "Deprecated \u2014 Indicates whether the participant reported receiving occupational therapy as a non-pharmacological intervention for Parkinson\u2019s disease; response is a checkbox (checked = yes, unchecked = no).",
+        "question": {
+          "en": "[DEPRECATED]\nNon-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Occupational therapy"
+            },
+            "value": "occupational_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_npi___other": {
+        "description": "Deprecated \u2014 Indicates whether the participant selected \"Other\" for non-pharmacological interventions obtained for Parkinson's disease (checkbox flag: selected = 1, not selected = 0).",
+        "question": {
+          "en": "[DEPRECATED]\nNon-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Other"
+            },
+            "value": "other"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_npi___physical_therapy": {
+        "description": "Deprecated: indicator of whether the participant reported receiving physical therapy as a non\u2011pharmacological treatment for Parkinson\u2019s disease (checkbox \u2014 selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nNon-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Physical therapy"
+            },
+            "value": "physical_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      },
+      "diagnosis_parkinsons_treatment_obtained_yes_npi___speech_therapy": {
+        "description": "Indicates whether the participant reported receiving speech therapy as a non\u2011pharmacological intervention for Parkinson\u2019s disease (checkbox: selected = yes, not selected = no).",
+        "question": {
+          "en": "[DEPRECATED]\nNon-pharmacological interventions:"
+        },
+        "datatype": "xsd:integer",
+        "choices": [
+          {
+            "name": {
+              "en": "Speech therapy"
+            },
+            "value": "speech_therapy"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/d_neuro_parkinsons_disease/items/diagnosis_parkinsons_treatment_obtained_yes_npi",
+        "valueType": "xsd:integer",
+        "multipleChoice": true
+      }
+    }
+  }
+}

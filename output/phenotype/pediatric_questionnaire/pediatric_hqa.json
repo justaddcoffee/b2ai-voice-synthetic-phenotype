@@ -1,0 +1,503 @@
+{
+  "pediatric_hqa": {
+    "description": "Synthetic phenotype table generated from public b2aiprep synthetic data and bundled ReproSchema metadata.",
+    "url": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/pediatric_q_generic_phqa_schema",
+    "data_elements": {
+      "participant_id": {
+        "description": "A unique identifier for the participant.",
+        "question": {
+          "en": "A unique identifier for the participant."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "session_id": {
+        "description": "A normalized identifier for the participant session.",
+        "question": {
+          "en": "A normalized identifier for the participant session."
+        },
+        "datatype": "xsd:string",
+        "valueType": "xsd:string",
+        "choices": null,
+        "termURL": null
+      },
+      "peds_phqa_duration": {
+        "description": "Total time in seconds required to complete the pediatric PHQA questionnaire, measured as the elapsed time from start to finish.",
+        "question": {
+          "en": "Questionnaire Duration (seconds)"
+        },
+        "datatype": [
+          "xsd:decimal"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_duration",
+        "valueType": [
+          "xsd:decimal"
+        ],
+        "minValue": 0
+      },
+      "peds_phqa_feeling_bad_self": {
+        "description": "Self-reported frequency over the past two weeks of feeling bad about yourself (e.g., feeling like a failure or letting yourself or your family down), rated on a 4-point scale: 0=Not at all, 1=Several days, 2=More than half the days, 3=Nearly every day.",
+        "question": {
+          "en": "Feeling bad about yourself - or feeling that you are a failure, or that you have let yourself or your family down?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_feeling_bad_self",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_feeling_depressed": {
+        "description": "Participant-reported frequency of feeling down, depressed, irritable, or hopeless over the past two weeks, recorded on a 4\u2011point scale: Not at all; Several days; More than half the days; Nearly every day.",
+        "question": {
+          "en": "Feeling down, depressed, irritable, or hopeless?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_feeling_depressed",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_language": {
+        "description": "Language in which the pediatric PHQ-A questionnaire was administered (1 = English; 3 = Spanish); populated automatically.",
+        "question": {
+          "en": "Peds PHQ-A Language"
+        },
+        "datatype": [
+          "xsd:integer"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "English"
+            },
+            "value": 1
+          },
+          {
+            "name": {
+              "en": "Spanish"
+            },
+            "value": 3
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_language",
+        "valueType": [
+          "xsd:integer"
+        ]
+      },
+      "peds_phqa_move_speak_slow": {
+        "description": "Participant-reported frequency over the past two weeks of noticeable psychomotor changes (moving or speaking very slowly, or being unusually fidgety/restless), recorded on the PHQ-A frequency scale (e.g., Not at all to Nearly every day).",
+        "question": {
+          "en": "Moving or speaking so slowly that other people could have noticed? Or the opposite - being so fidgety or restless that you were moving around a lot more than usual?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_move_speak_slow",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_no_appetite": {
+        "description": "How often the youth experienced poor appetite, weight loss, or overeating in the past two weeks, recorded on an ordinal frequency scale (e.g., not at all; several days; more than half the days; nearly every day).",
+        "question": {
+          "en": "Poor appetite, weight loss, or overeating?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_no_appetite",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_no_energy": {
+        "description": "Self-reported frequency in the past two weeks of feeling tired or having little energy, rated \"Not at all,\" \"Several days,\" \"More than half the days,\" or \"Nearly every day.\"",
+        "question": {
+          "en": "Feeling tired, or having little energy?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_no_energy",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_no_interest": {
+        "description": "Participant-reported frequency of having little interest or pleasure in doing things over the past two weeks, rated 0\u20133 (0=Not at all, 1=Several days, 2=More than half the days, 3=Nearly every day).",
+        "question": {
+          "en": "Little interest or pleasure in doing things?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_no_interest",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_origin": {
+        "description": "Origin of pediatric PHQ-A data collection \u2014 Bridge2AI app (app) or web app (website); populated automatically.",
+        "question": {
+          "en": "Peds PHQ-A Origin"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Bridge2AI App"
+            },
+            "value": "app"
+          },
+          {
+            "name": {
+              "en": "Bridge2AI Web App"
+            },
+            "value": "website"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_origin",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_session_id": {
+        "description": "Unique alphanumeric identifier for the pediatric PHQA assessment session used to link data collected during the same session across files.",
+        "question": {
+          "en": "Session ID"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_session_id",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_started_at": {
+        "description": "Date and time when the Pediatric PHQ\u2011A questionnaire was started, recorded as a timestamp (ISO 8601 date/time).",
+        "question": {
+          "en": "Questionnaire Started At"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": null,
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_started_at",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_thoughts_death": {
+        "description": "Indicates how often the respondent experienced thoughts of being better off dead or of hurting themselves, with response options such as \"Not at all\", \"Several days\", \"More than half the days\", and \"Nearly every day\".",
+        "question": {
+          "en": "Thoughts that you would be better off dead, or of hurting yourself in some way?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_thoughts_death",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_trouble_concentrate": {
+        "description": "Indicates whether the participant has trouble concentrating on activities like schoolwork, reading, or watching TV, recorded as a categorical response reflecting frequency or severity.",
+        "question": {
+          "en": "Trouble concentrating on things like school work, reading, or watching TV?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_trouble_concentrate",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_trouble_sleeping": {
+        "description": "Self-reported frequency of trouble falling asleep, staying asleep, or sleeping too much, typically rated on a severity/frequency scale (e.g., \"not at all\" to \"nearly every day\").",
+        "question": {
+          "en": "Trouble falling asleep, staying asleep, or sleeping too much?"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Not at all"
+            },
+            "value": "notAtAll"
+          },
+          {
+            "name": {
+              "en": "Several days"
+            },
+            "value": "severalDays"
+          },
+          {
+            "name": {
+              "en": "More than half the days"
+            },
+            "value": "moreThanHalfTheDays"
+          },
+          {
+            "name": {
+              "en": "Nearly every day"
+            },
+            "value": "nearlyEveryDay"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_trouble_sleeping",
+        "valueType": [
+          "xsd:string"
+        ]
+      },
+      "peds_phqa_via": {
+        "description": "Whether the pediatric PHQ-A questionnaire was completed by a data collector (dataCollector) or directly (participant); populated automatically.",
+        "question": {
+          "en": "Peds PHQ-A via"
+        },
+        "datatype": [
+          "xsd:string"
+        ],
+        "choices": [
+          {
+            "name": {
+              "en": "Data Collector"
+            },
+            "value": "dataCollector"
+          },
+          {
+            "name": {
+              "en": "Participant"
+            },
+            "value": "participant"
+          }
+        ],
+        "termURL": "https://raw.githubusercontent.com/sensein/b2ai-redcap2rs/c75186011f238c5b1b47f465dfe0098134d4a88c/activities/pediatric_q_generic_phqa/items/peds_phqa_via",
+        "valueType": [
+          "xsd:string"
+        ]
+      }
+    }
+  }
+}
